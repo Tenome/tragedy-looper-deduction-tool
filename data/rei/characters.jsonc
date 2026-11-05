@@ -104,7 +104,7 @@
                 {
                     "type": "active",
                     "goodwillRank": 3,
-                    "description": "Place 1 :hope: or :despair: counter on any character at this location. If this character has :goodwill: Refusel and at least 1 :goodwill: counter, the Mastermind may use this ability as their own",
+                    "description": "Place 1 :hope: or :dispair: counter on any character at this location. If this character has :goodwill: Refusel and at least 1 :goodwill: counter, the Mastermind may use this ability as their own",
                     "timesPerLoop": 1
                 }
             ]

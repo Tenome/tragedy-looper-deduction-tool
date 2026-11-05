@@ -140,6 +140,28 @@ function checkDuplicateScriptTitles(files: string[]): boolean {
     return !hasDuplicate;
 }
 
+
+// Checks that every :token: used in a text refers to a known id (icon, character, role, incident, ...)
+async function checkKeywordTokens(files: string[]): Promise<boolean> {
+    const d = await import('../src/data');
+    const ids = new Set<string>([
+        'paranoia', 'goodwill', 'intrigue', 'hope', 'dispair',
+        ...Object.keys(d.charactersLookup), ...Object.keys(d.incidentsLookup), ...Object.keys(d.rolesLookup),
+        ...Object.keys(d.plotsLookup), ...Object.keys(d.tragedysLookup), ...Object.keys(d.keywordsLookup), ...Object.keys(d.tagsLookup),
+    ]);
+    let ok = true;
+    for (const file of files) {
+        const text = fs.readFileSync(file, 'utf-8');
+        for (const m of text.matchAll(/:([A-Za-z][A-Za-z0-9_]*):/g)) {
+            if (!ids.has(m[1])) {
+                console.error(`❌ Unknown keyword :${m[1]}: in ${path.relative(dataDir, file)}`);
+                ok = false;
+            }
+        }
+    }
+    return ok;
+}
+
 (async () => {
     const files = findDataFiles(dataDir);
     let allValid = true;
@@ -154,6 +176,9 @@ function checkDuplicateScriptTitles(files: string[]): boolean {
         return data && data.$schema && data.$schema.includes('scripts.schema');
     });
     if (!checkDuplicateScriptTitles(scriptFiles)) {
+        allValid = false;
+    }
+    if (!(await checkKeywordTokens(files))) {
         allValid = false;
     }
     if (!allValid) {
