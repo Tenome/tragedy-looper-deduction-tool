@@ -46,9 +46,20 @@
         }
 	}
 
+	.click {
+		touch-action: manipulation; /* no double-tap zoom delay when marking quickly */
+	}
+
 	:global(.touchTarget) .click {
 		font-size: large;
 		min-width: 2rem;
 		min-height: 2rem;
+	}
+
+	@media (max-width: 700px) {
+		:global(.touchTarget) .click {
+			min-width: 1.9rem;
+			min-height: 2.25rem;
+		}
 	}
 </style>

@@ -1,6 +1,13 @@
 <script lang="ts" module>
   const icons = ['paranoia', 'goodwill', 'intrigue', 'hope', 'dispair'] as const;
 
+  /** Human readable name of a resource icon in the given icon set, e.g. 'Unease' for wizKids. */
+  export function iconLabel(set: string, icon: string): string {
+    const textSet = imageSets[(set.endsWith('Text') ? set : `${set}Text`) as keyof typeof imageSets];
+    const entry = textSet?.[icon as (typeof icons)[number]];
+    return entry && entry.type === 'text' ? entry.text : icon;
+  }
+
   export const imageSets = {
     zMan: {
       paranoia: { type: 'icon', imagePath: `${base}/icons/zMan/paranoia.png` },
@@ -142,7 +149,8 @@
         if (placholder.type === 'text') {
           return placholder.text;
         } else if (placholder.type === 'icon') {
-          return `<span class="emoji" title="${$getString(emojiName)}"><img src="${placholder.imagePath}" ></img></span>`;
+          const label = iconLabel(set, emojiName);
+          return `<span class="emoji" title="${label}"><img src="${placholder.imagePath}" alt="${label}"></span>`;
         } else {
           return self.renderToken(tokens, idx, options);
         }

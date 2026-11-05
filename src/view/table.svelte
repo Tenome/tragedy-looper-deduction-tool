@@ -295,10 +295,23 @@
       }),
   ];
 
-  function WriteLiens(cellCollback: (() => string[])[]) {
-    let current = '';
+  // On phones the matrix scrolls horizontally, so the character names must not sit to the right of
+  // all role columns: move the two name columns directly behind the row label.
+  $: narrow = browser && tablet && window.matchMedia('(max-width: 700px)').matches;
 
-    const rows = cellCollback.map((x) => x());
+  function moveNameColumns<T>(row: T[], roleColumns: number): T[] {
+    const copy = [...row];
+    copy.splice(1, 0, ...copy.splice(roleColumns + 1, 2));
+    return copy;
+  }
+
+  function WriteLiens(cellCollback: (() => string[])[], moveNames: boolean) {
+    let current = '';
+    const roleColumns = r.filter((x) => !x.skip).length;
+
+    const rows = cellCollback
+      .map((x) => x())
+      .map((row) => (moveNames ? moveNameColumns(row, roleColumns) : row));
     // check length
     let columns: number | undefined = undefined;
     for (let i = 0; i < rows.length; i++) {
@@ -320,7 +333,7 @@
     return [
       current,
       join(
-        [
+        (moveNames ? (cols: string[]) => moveNameColumns(cols, roleColumns) : (cols: string[]) => cols)([
           'min-content',
           ...r.filter((x) => !x.skip).map(() => 'auto'),
           'auto',
@@ -328,7 +341,7 @@
           ...ince.map(() => 'min-content'),
           'auto',
           '1fr',
-        ],
+        ]),
         // Array.from({ length: (columns ?? 1) - 1 })
         // 	.map(() => 'auto')
         // 	.concat(['1fr']),
@@ -469,7 +482,7 @@
         'rest-2',
         'rest-3',
       ],
-    ]);
+    ], narrow);
   }
 </script>
 
@@ -793,6 +806,23 @@
   :global(.touchTarget) .role-char,
   :global(.touchTarget) .incident-char {
     margin: 0.5em !important;
+  }
+
+  @media (max-width: 700px) {
+    // Phones: keep cells touchable but small enough that the matrix needs little scrolling
+    :global(.touchTarget) .role-char,
+    :global(.touchTarget) .incident-char {
+      margin: 2px !important;
+    }
+    .root.tablet {
+      overflow-x: auto;
+      .table {
+        // let the matrix be as wide as it needs and scroll, instead of clipping it
+        overflow: visible !important;
+        width: max-content !important;
+        min-width: 100% !important;
+      }
+    }
   }
 
   :global(.overflow) {
