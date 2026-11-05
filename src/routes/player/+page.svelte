@@ -25,6 +25,7 @@
   import { generateUrl, getParams } from '../../zipQueryHelper';
 
   let searchParams: URLSearchParams | undefined;
+  let table: Table | undefined;
 
   onMount(() => {
     navigationLanguage.set(navigator.language?.split('-')[0] ?? 'en');
@@ -86,6 +87,15 @@
         </li>
       {/if}
       <li>
+        <button
+          type="button"
+          class="secondary"
+          on:click={() => {
+            if (confirm($getString('Reset all marks on this sheet?'))) table?.resetMarks();
+          }}>{$getString('Reset marks')}</button
+        >
+      </li>
+      <li>
         <input
           list="languageOptions"
           bind:value={$languageOverride}
@@ -100,6 +110,7 @@
     </ul>
   </nav>
   <Table
+    bind:this={table}
     {tragedySet}
     {cast}
     {incidents}

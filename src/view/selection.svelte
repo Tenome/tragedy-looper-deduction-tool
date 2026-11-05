@@ -1,10 +1,22 @@
 <script lang="ts">
+	import type { PlayerAidStore } from '../playerAidState';
+
+	/** Cell identity and store are optional: without them the cell is not persisted. */
+	export let id: string | undefined = undefined;
+	export let marks: PlayerAidStore | undefined = undefined;
+
 	const states = [' ', '❓', '⭕', '❌'];
-	let currentState = 0;
+	let localState = 0;
+
+	$: currentState = id && marks ? ($marks?.[id] ?? 0) : localState;
 
 	function next() {
-		currentState++;
-		currentState %= states.length;
+		const state = (currentState + 1) % states.length;
+		if (id && marks) {
+			marks.setMark(id, state);
+		} else {
+			localState = state;
+		}
 	}
 </script>
 

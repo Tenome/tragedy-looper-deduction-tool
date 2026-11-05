@@ -12,6 +12,7 @@
   import * as data from '../data';
   import { browser } from '$app/environment';
   import Translation from './translation.svelte';
+  import { createPlayerAidStore, playerAidKey } from '../playerAidState';
 
   export let tragedySet: TragedySetName;
   export let cast: readonly CharacterName[];
@@ -20,6 +21,13 @@
 
   export let tablet = true;
   export let touchTarget = false;
+
+  // Marks are stored per script setup, so a reload (or coming back later) keeps them.
+  $: marks = createPlayerAidStore(playerAidKey({ tragedySet, cast, incidents, specialRules }));
+
+  export function resetMarks() {
+    marks.clear();
+  }
 
   onMount(() => {
     layout();
@@ -594,12 +602,12 @@
 
       {#each r.filter((x) => !x.skip) as ri}
         <div class="role-char" style="grid-area: role-char-{cssesc(ri.id)}-{cssesc(ci.id)};">
-          <Selection />
+          <Selection id="role:{ri.id}:{ci.id}" {marks} />
         </div>
       {/each}
       {#each ince as ri}
         <div class="incident-char" style="grid-area: incdent-char-{ri.day}-{cssesc(ci.id)};">
-          <Selection />
+          <Selection id="incident:{ri.day}:{ci.id}" {marks} />
         </div>
       {/each}
     {/each}
