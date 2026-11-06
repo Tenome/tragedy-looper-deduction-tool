@@ -19,6 +19,14 @@
   export let incidents: readonly ScriptIncidentPlayer[];
   export let specialRules: readonly string[];
 
+  // Row/column highlight of the cell under the pointer (or last tapped), to follow wide tables.
+  let hlChar: string | undefined;
+  let hlCol: string | undefined;
+  function highlight(char?: string, col?: string) {
+    hlChar = char;
+    hlCol = col;
+  }
+
   export let tablet = true;
   export let touchTarget = false;
 
@@ -495,6 +503,7 @@
 >
   <div
     class="table page"
+    on:pointerleave={() => highlight()}
     style="grid-template-columns: {gird_template_column} ;grid-template-rows: {gird_template_row} ; grid-template-areas: {gird_template_area ??
       ''};"
   >
@@ -571,7 +580,11 @@
     {#each r.filter((x) => !x.skip) as ri}
       {@const tags = (ri.tags ?? []).filter((x) => x.length > 0)}
       {@const roleids = isRoleName(ri.id) ? singleRolenames(ri.id) : []}
-      <div class="vertical-header role" style="grid-area: role-header-{cssesc(ri.id)};">
+      <div
+        class="vertical-header role"
+        class:hl={hlCol === `role:${ri.id}`}
+        style="grid-area: role-header-{cssesc(ri.id)};"
+      >
         {#each roleids as id, i}
           {#if i > 0}
             <br />
@@ -595,10 +608,18 @@
       <Translation translationKey={'Incidents'} />
     </div>
     {#each ince as i}
-      <div class="vertical-header incident" style="grid-area: incident-header-{i.day};">
+      <div
+        class="vertical-header incident"
+        class:hl={hlCol === `incident:${i.day}`}
+        style="grid-area: incident-header-{i.day};"
+      >
         <Translation translationKey={i.name} /><br />
       </div>
-      <div class="vertical-header incident" style="grid-area: incident-day-{i.day};">
+      <div
+        class="vertical-header incident"
+        class:hl={hlCol === `incident:${i.day}`}
+        style="grid-area: incident-day-{i.day};"
+      >
         {i.day}
       </div>
     {/each}
@@ -607,19 +628,33 @@
       <Translation translationKey={'Characters'} />
     </div>
     {#each chars as ci}
-      <div class="character" style="grid-area: char-header-{cssesc(ci.id)}; ">
+      <div
+        class="character"
+        class:hl={hlChar === ci.id}
+        style="grid-area: char-header-{cssesc(ci.id)}; "
+      >
         <Translation translationKey={ci.name} />
         {#if isCharacterLate(ci.id)}
           <i>(?)</i>{/if}
       </div>
 
       {#each r.filter((x) => !x.skip) as ri}
-        <div class="role-char" style="grid-area: role-char-{cssesc(ri.id)}-{cssesc(ci.id)};">
+        <div
+          class="role-char"
+          class:hl={hlChar === ci.id || hlCol === `role:${ri.id}`}
+          on:pointerenter={() => highlight(ci.id, `role:${ri.id}`)}
+          style="grid-area: role-char-{cssesc(ri.id)}-{cssesc(ci.id)};"
+        >
           <Selection id="role:{ri.id}:{ci.id}" {marks} />
         </div>
       {/each}
       {#each ince as ri}
-        <div class="incident-char" style="grid-area: incdent-char-{ri.day}-{cssesc(ci.id)};">
+        <div
+          class="incident-char"
+          class:hl={hlChar === ci.id || hlCol === `incident:${ri.day}`}
+          on:pointerenter={() => highlight(ci.id, `incident:${ri.day}`)}
+          style="grid-area: incdent-char-{ri.day}-{cssesc(ci.id)};"
+        >
           <Selection id="incident:{ri.day}:{ci.id}" {marks} />
         </div>
       {/each}
@@ -892,6 +927,15 @@
 
   .rules {
     max-width: var(--rule-width);
+  }
+
+  .hl {
+    box-shadow: inset 0 0 0 2px #f5b301;
+  }
+  .role-char.hl,
+  .incident-char.hl {
+    box-shadow: none;
+    filter: brightness(0.9);
   }
 
   .role-char {
