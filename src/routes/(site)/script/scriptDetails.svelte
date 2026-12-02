@@ -34,6 +34,7 @@
   import { linkScriptEdit } from './customScript/+page.svelte';
     import { getPlayedScripts, savePlayedScripts } from '../../../storage';
   import { checkScriptRules } from '../../../model/scriptRules';
+  import ScriptListMenu from './scriptListMenu.svelte';
   export let script: (Script & { local: boolean }) | undefined;
 
   // Game rule problems (not schema problems) of this script, e.g. wrong role counts or a character
@@ -287,6 +288,7 @@ ${btoa(
         <input type="checkbox" bind:group={playedScripts} value={script.title} on:change={()=>{
           savePlayedScripts(playedScripts);
         }} />
+        <ScriptListMenu {script} />
       </h1>
       <small
         >{#if script.local}(<Translation translationKey="local script" />){/if}</small
