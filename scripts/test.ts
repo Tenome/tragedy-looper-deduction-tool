@@ -47,7 +47,12 @@ async function validateFile(filePath: string) {
     }
     let schema;
     try {
-        if (schemaPath.startsWith('http')) {
+        // The data files point at the published schema; validate against the schema generated from this
+        // checkout instead, so new fields can be used before the site is deployed.
+        const localSchema = path.join(dataDir, path.basename(schemaPath));
+        if (schemaPath.startsWith('https://tragedy-looper.github.io/') && fs.existsSync(localSchema)) {
+            schema = JSON.parse(fs.readFileSync(localSchema, 'utf-8'));
+        } else if (schemaPath.startsWith('http')) {
             const res = await fetch(schemaPath);
             schema = await res.json();
         } else {
@@ -176,6 +181,11 @@ async function checkKeywordTokens(files: string[]): Promise<boolean> {
         return data && data.$schema && data.$schema.includes('scripts.schema');
     });
     if (!checkDuplicateScriptTitles(scriptFiles)) {
+        allValid = false;
+    }
+    // Game rules (plot roles, incidents, culprits, ...); known problems are listed in scriptRulesBaseline.json
+    const { checkAllScripts } = await import('./checkScriptRules');
+    if (checkAllScripts() > 0) {
         allValid = false;
     }
     if (!(await checkKeywordTokens(files))) {

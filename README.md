@@ -7,7 +7,8 @@ Its fun. :)
 
 ## So What's this?
 
-This is the code for the website <https://tragedy-looper.github.io/>.
+This is the code for the website <https://tragedy-looper.github.io/>
+(this fork is published at <https://tenome.github.io/tragedy-looper-deduction-tool/>).
 
 It is a tool that generates script specific deduction matrix for the specific
 characters and a checklist for the Mastermind.
@@ -45,6 +46,32 @@ If you add a new incident in an `inident.json` it will only be recognized in the
 You can also use the github editor (hitting <kbd>.</kbd>) to have the expirience of autocomplete and validation. However in that case,
 you can't use new roles or incidents, since the schemas will not be updated.
 
+## Development
+
+```bash
+npm ci            # installs dependencies and generates schemas and data (runs `prepare`)
+npm run dev       # local dev server
+npm test          # validates all data files against their schemas, duplicate scripts and
+                  # unknown :keyword: tokens in texts
+npm run check-scripts  # game rule checks for all scripts (also part of `npm test`)
+npm run check     # svelte-check / TypeScript
+```
+
+Texts in the data files can reference game concepts with `:id:` (e.g. `:paranoia:`, `:shrineMaiden:`,
+`:serialMurder:`). They are rendered as icons or styled, linked names. `npm test` fails if an id does not exist.
+Scripts are also checked against the game rules (plot role counts, incidents on valid days, culprits in the cast,
+no character as culprit of two incidents, ...) by `src/model/scriptRules.ts`. Known problems of existing scripts are listed in
+`scripts/scriptRulesBaseline.json`; `npm test` only fails for new ones. Fix a script and run
+`npx tsx scripts/checkScriptRules.ts --update-baseline` to shrink that list. The same checks are shown on the script overview page.
+
+After changing data files run `npm run prepare` again, otherwise the dev server shows stale data.
+
+The script card SVGs in `static/cards/script cards/` are compressed in place with
+`Compress SVGs.bat` (needs [scour](https://pypi.org/project/scour/)). The `rulebooks/` folder is git-ignored.
+
+On phones the player aid defaults to the touch layout (`?print` forces the print layout). Marks made in the
+player aid are saved in the browser per script.
+
 ## What's Next?
 
 - [x] Fix Character Metadata: start positions and Forbidden Locations are Wrong for almost everyone
@@ -57,7 +84,7 @@ you can't use new roles or incidents, since the schemas will not be updated.
   Culprit of many incidents (not only for serial murder). Or a Script may have
   the wrong roles. This would brake some Another Horizon Scripts (which is a good
   thing I guess)
-- [ ] Persist Player Aid Choices, so an accidental reload will not delete every thing…
+- [x] Persist Player Aid Choices, so an accidental reload will not delete every thing…
 - [ ] Better Localization, with placeholders, so there would be less text overall and it is the same for the same actions.
 
 Not sure when or if I will do anything of this, It is good enough for now I guess.

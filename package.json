@@ -11,7 +11,8 @@
 		"prepare": "npx tsx scripts/generateTragedysSchema.ts && npx tsx scripts/perBulid.ts && svelte-kit sync ",
 		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
-		"test": "npx tsx scripts/test.ts"
+		"test": "npx tsx scripts/test.ts",
+		"check-scripts": "npx tsx scripts/checkScriptRules.ts"
 	},
 	"devDependencies": {
 		"@apideck/better-ajv-errors": "^0.3.6",
