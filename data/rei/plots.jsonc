@@ -114,7 +114,7 @@
                     "timing": [
                         "Always"
                     ],
-                    "description": "All types of :goodwill: Refusel become Puppeted :goodwill: Refusel (including mandatory :goodwill: Refusel and that granted by :despair: counters)."
+                    "description": "All types of :goodwill: Refusel become Puppeted :goodwill: Refusel (including mandatory :goodwill: Refusel and that granted by :dispair: counters)."
                 }
             ]
         },
@@ -145,7 +145,7 @@
                         "Loop Start"
                     ],
                     "prerequisite": "The loop is even numbered.",
-                    "description": "The Mastermind adds \":despair: +1\" to hand."
+                    "description": "The Mastermind adds \":dispair: +1\" to hand."
                 },
                 {
                     "type": "Mandatory",

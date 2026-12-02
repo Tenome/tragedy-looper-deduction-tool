@@ -5,6 +5,7 @@
     "scripts": [
         {
             "title": "Secret Cat Walk",
+            "catalogNumber": "BTX-042",
             "creator": "GEnd",
             "set": [
                 {
@@ -65,6 +66,7 @@
         },
         {
             "title": "Master Thief Seven Tails",
+            "catalogNumber": "HSA-001",
             "creator": "BakaFire",
             "set": [
                 {
@@ -122,6 +124,7 @@
         },
         {
             "title": "Vamp",
+            "catalogNumber": "HSA-003",
             "creator": "ENTEI",
             "set": [
                 {
@@ -182,6 +185,7 @@
         },
         {
             "title": "Zombi Hero",
+            "catalogNumber": "HSA-004",
             "creator": "GEnd",
             "set": [
                 {
@@ -253,6 +257,7 @@
         },
         {
             "title": "Ultimate Halloween",
+            "catalogNumber": "HSA-006",
             "creator": "BakaFire",
             "set": [
                 {
@@ -342,6 +347,7 @@
         },
         {
             "title": "Banquet School Life",
+            "catalogNumber": "WM-001",
             "creator": "BakaFire",
             "set": [
                 {
@@ -400,6 +406,7 @@
         },
         {
             "title": "Eyes Without Vision",
+            "catalogNumber": "WM-002",
             "creator": "Nightly Moonfire Group",
             "set": [
                 {
@@ -461,6 +468,7 @@
         },
         {
             "title": "Bella Stellarum",
+            "catalogNumber": "WM-003",
             "creator": "Gaijin",
             "set": [
                 {
@@ -536,6 +544,7 @@
         },
         {
             "title": "An Ordinary Day In Misuka City",
+            "catalogNumber": "WM-005",
             "creator": "Rokirusu",
             "set": [
                 {
@@ -601,6 +610,7 @@
         },
         {
             "title": "Cosmic Insignificance",
+            "catalogNumber": "WM-006",
             "creator": "M. Hydromel and her automatons",
             "set": [
                 {

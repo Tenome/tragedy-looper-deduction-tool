@@ -127,7 +127,7 @@
                         "Loop Start"
                     ],
                     "prerequisite": "If this character was dead at the end of the previous loop",
-                    "description": "The Mastermind adds \":despair: +1\" to hand."
+                    "description": "The Mastermind adds \":dispair: +1\" to hand."
                 },
                 {
                     "type": "Mandatory",
@@ -186,7 +186,7 @@
                     "timing": [
                         "On character death"
                     ],
-                    "description": "Place 1 :despair: counter on a character at this character’s location, and you may trigger a Warp."
+                    "description": "Place 1 :dispair: counter on a character at this character’s location, and you may trigger a Warp."
                 }
             ]
         }

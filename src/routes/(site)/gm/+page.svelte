@@ -45,10 +45,33 @@
   }
 </script>
 
-<h1><Translation translationKey={'Mastermind Aid'} /></h1>
+<div class="gm-page">
+<div class="hide-on-print" style="display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap;">
+  <h1 style="margin: 0;"><Translation translationKey={'Mastermind Aid'} /></h1>
+  <button class="outline" style="width: auto;" on:click={() => window.print()}>
+    {$getString('Print')}
+  </button>
+</div>
 
 {#if selectedScript}
   <GmHelper {selectedScript} />
 {:else}
   No Script
 {/if}
+</div>
+
+<style>
+  @media print {
+    :global(body:has(.gm-page) nav),
+    :global(.gm-page .hide-on-print) {
+      display: none !important;
+    }
+    :global(body:has(.gm-page)) {
+      background: white;
+      color: black;
+    }
+    :global(.gm-page tr) {
+      break-inside: avoid;
+    }
+  }
+</style>

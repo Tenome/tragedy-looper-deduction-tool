@@ -26,7 +26,8 @@
     inlineEdit: false,
     editLocals: false,
     shortenUrlsWithZip: true,
-    iconSet: 'zManText' as keyof typeof imageSets,
+    iconSet: 'zMan' as keyof typeof imageSets,
+    settingsVersion: 2,
   };
 
   export let enableTranslationUi = $state(defaultSettings);
@@ -71,6 +72,11 @@
     if (browser) {
       const settings = JSON.parse(window.localStorage.getItem('tragedy_looper_settings') ?? '{}');
       if (settings) {
+        // Settings saved before version 2 contain the old text-only icon default; use the new default.
+        if ((settings.settingsVersion ?? 1) < 2) {
+          delete settings.iconSet;
+          settings.settingsVersion = 2;
+        }
         for (const key in settings) {
           enableTranslationUi[key as keyof typeof enableTranslationUi] = settings[key];
         }

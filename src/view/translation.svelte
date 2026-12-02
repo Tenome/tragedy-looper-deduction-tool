@@ -1,6 +1,13 @@
 <script lang="ts" module>
   const icons = ['paranoia', 'goodwill', 'intrigue', 'hope', 'dispair'] as const;
 
+  /** Human readable name of a resource icon in the given icon set, e.g. 'Unease' for wizKids. */
+  export function iconLabel(set: string, icon: string): string {
+    const textSet = imageSets[(set.endsWith('Text') ? set : `${set}Text`) as keyof typeof imageSets];
+    const entry = textSet?.[icon as (typeof icons)[number]];
+    return entry && entry.type === 'text' ? entry.text : icon;
+  }
+
   export const imageSets = {
     zMan: {
       paranoia: { type: 'icon', imagePath: `${base}/icons/zMan/paranoia.png` },
@@ -142,7 +149,8 @@
         if (placholder.type === 'text') {
           return placholder.text;
         } else if (placholder.type === 'icon') {
-          return `<span class="emoji" title="${$getString(emojiName)}"><img src="${placholder.imagePath}" ></img></span>`;
+          const label = iconLabel(set, emojiName);
+          return `<span class="emoji" title="${label}"><img src="${placholder.imagePath}" alt="${label}"></span>`;
         } else {
           return self.renderToken(tokens, idx, options);
         }
@@ -153,63 +161,31 @@
       if ($getAlternative(emojiName)) {
         alternativeName = $getAlternative(emojiName);
       }
-      if (isCharacterId(emojiName)) {
-        const character = charactersLookup[emojiName];
-        const name = alternativeName ?? $getString(character.name);
-        if (link) {
-          return `<a href="${base}/wiki/character/${character.id}"><span class="emoji" title="${name}">${name}</span></a>`;
-        }
-        return name;
-      } else if (isIncidentName(emojiName)) {
-        const incident = incidentsLookup[emojiName];
-        const name = alternativeName ?? $getString(incident.name);
-        if (link) {
-          return `<a href="${base}/wiki/incident/${incident.id}"><span class="emoji" title="${name}">${name}</span></a>`;
-        }
-        return name;
-      } else if (isRoleName(emojiName)) {
-        const roleNames = singleRolenames(emojiName);
+      // Every reference gets the same markup: <span class="kw kw-KIND"> (inside a link when requested)
+      const reference = (kind: string, id: string, rawName: string) => {
+        const name = alternativeName ?? $getString(rawName);
+        const chip = `<span class="kw kw-${kind}" title="${name}">${name}</span>`;
+        return link ? `<a class="kw-link" href="${base}/wiki/${kind}/${id}">${chip}</a>` : chip;
+      };
 
-        return roleNames
-          .map((roleName) => {
-            const role = rolesLookup[roleName];
-            const name = alternativeName ?? $getString(role.name);
-            if (link) {
-              return `<a href="${base}/wiki/role/${role.id}"><span class="emoji" title="${name}">${name}</span></a>`;
-            }
-            return name;
-          })
+      if (isCharacterId(emojiName)) {
+        return reference('character', emojiName, charactersLookup[emojiName].name);
+      } else if (isIncidentName(emojiName)) {
+        return reference('incident', emojiName, incidentsLookup[emojiName].name);
+      } else if (isRoleName(emojiName)) {
+        return singleRolenames(emojiName)
+          .map((roleName) => reference('role', roleName, rolesLookup[roleName].name))
           .join(', ');
       } else if (isPlotId(emojiName)) {
-        const plot = plotsLookup[emojiName];
-        const name = alternativeName ?? $getString(plot.name);
-        if (link) {
-          return `<a href="${base}/wiki/plot/${plot.id}"><span class="emoji" title="${name}">${name}</span></a>`;
-        }
-        return name;
+        return reference('plot', emojiName, plotsLookup[emojiName].name);
       } else if (isTragedySetName(emojiName)) {
-        const tragedy = tragedysLookup[emojiName];
-        const name = alternativeName ?? $getString(tragedy.name);
-        if (link) {
-          return `<a href="${base}/wiki/tragedy/${tragedy.id}"><span class="emoji" title="${name}">${name}</span></a>`;
-        }
-        return name;
+        return reference('tragedy', emojiName, tragedysLookup[emojiName].name);
       } else if (isKeywordId(emojiName)) {
-        const keyword = keywordsLookup[emojiName];
-        const name = alternativeName ?? $getString(keyword.name);
-        if (link) {
-          return `<a href="${base}/wiki/keyword/${keyword.id}"><span class="emoji" title="${name}">${name}</span></a>`;
-        }
-        return name;
+        return reference('keyword', emojiName, keywordsLookup[emojiName].name);
       } else if (isTagId(emojiName)) {
-        const tag = tagsLookup[emojiName];
-        const name = alternativeName ?? $getString(tag.name);
-        if (link) {
-          return `<a href="${base}/wiki/tag/${tag.id}"><span class="emoji" title="${name}">${name}</span></a>`;
-        }
-        return name;
+        return reference('tag', emojiName, tagsLookup[emojiName].name);
       }
-      return `EMOCO: ${emojiName}`;
+      return `<span class="kw kw-unknown" title="Unknown keyword">${emojiName}</span>`;
       return self.renderToken(tokens, idx, options);
     };
 
@@ -294,6 +270,22 @@
 {/if}
 
 <style>
+  /* Keywords written as :likeThis: in texts. Global, because the markup comes from {@html}. */
+  :global(.kw) {
+    font-weight: 600;
+    border-bottom: 2px solid var(--kw-color, currentColor);
+  }
+  :global(.kw-character) { --kw-color: #b0531e; }
+  :global(.kw-role) { --kw-color: #612503; }
+  :global(.kw-incident) { --kw-color: #ffa978; }
+  :global(.kw-plot) { --kw-color: #18738f; }
+  :global(.kw-tragedy) { --kw-color: #18738f; }
+  :global(.kw-keyword), :global(.kw-tag) { --kw-color: #888; border-bottom-style: dotted; }
+  /* Card artwork keeps plain text */
+  :global(.card .kw) { border-bottom: none; font-weight: inherit; }
+  :global(.kw-unknown) { --kw-color: red; border-bottom-style: wavy; font-style: italic; }
+  :global(a.kw-link) { text-decoration: none; color: inherit; }
+  :global(a.kw-link:hover .kw) { background: color-mix(in srgb, var(--kw-color) 25%, transparent); }
   .missingTranslation {
     /* Style for missing translations with squiggly red underline */
     text-decoration: underline wavy var(--pico-mark-background-color);

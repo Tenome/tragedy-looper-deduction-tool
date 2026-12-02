@@ -5,6 +5,7 @@
   "scripts": [
     {
       "title": "孤独ノ隠レンボ (Lonely Hide and Seek)",
+      "catalogNumber": "HS-013",
       "creator": "siro_xx",
       "set": [
         {
@@ -61,6 +62,7 @@
     },
     {
       "title": "ジブン観察日記 (Self-Observation Diary)",
+      "catalogNumber": "HS-010",
       "creator": "siro_xx",
       "set": [
         {
@@ -117,6 +119,7 @@
     },
     {
       "title": "ニセモノ注意報 (Imposter Advisory)",
+      "catalogNumber": "HS-011",
       "creator": "siro_xx",
       "set": [
         {
@@ -173,6 +176,7 @@
     },
     {
       "title": "完全犯罪ラブレター (Perfect Crime Love Letter)",
+      "catalogNumber": "HS-014",
       "creator": "siro_xx",
       "set": [
         {
@@ -229,6 +233,7 @@
     },
     {
       "title": "猿マネ椅子盗りゲーム (Aimless Imitation Musical Chairs)",
+      "catalogNumber": "HS-016",
       "creator": "siro_xx",
       "set": [
         {
@@ -295,6 +300,7 @@
     },
     {
       "title": "代行天使 (Proxy Angel)",
+      "catalogNumber": "HS-012",
       "creator": "Translated by megakun",
       "set": [
         {
@@ -361,6 +367,7 @@
     },
     {
       "title": "蘇る幻影（マボロシ） (Reviving illusion)",
+      "catalogNumber": "HS-017",
       "creator": "Translated by megakun",
       "set": [
         {
@@ -430,6 +437,7 @@
     },
     {
       "title": "幻想は都市で死ぬ (illusions Die in the City)",
+      "catalogNumber": "HS-015",
       "creator": "Translated by megakun",
       "set": [
         {

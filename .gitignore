@@ -17,3 +17,6 @@ src/data-translations.ts
 *.schema.json
 src/data-ui-strings.ts
 *.g.ts
+
+# Copyrighted rulebook PDFs, kept locally for reference only
+rulebooks/

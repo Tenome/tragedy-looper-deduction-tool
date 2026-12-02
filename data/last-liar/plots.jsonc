@@ -36,7 +36,7 @@
                         "Day End"
                     ],
                     "prerequisite": "2+ :intrigue: on the Shrine.",
-                    "description": "When counting :intrigue: on a Location, count :hope: and :despair: on Characters in the same Location as :intrigue:."
+                    "description": "When counting :intrigue: on a Location, count :hope: and :dispair: on Characters in the same Location as :intrigue:."
                 }
             ]
         },
@@ -151,7 +151,7 @@
                     ],
                     
                     "description": "Protagonist C wins.",
-                    "prerequisite": "Victory Condition C: Immediately before the Final Guess, Protagonist C correctly identifies the culprit of each :incident:."
+                    "prerequisite": "Victory Condition C: Immediately before the Final Guess, Protagonist C correctly identifies the culprit of each incident."
                 }
             ]
         },
@@ -164,7 +164,7 @@
             "rules": [
                 {
                     "type": "Script creation",
-                    "description": "The Secretkeeper gains :Goodwill: Refusal. If there is no Secretkeeper during script creation, instead add an additional :killer:, :brain:, or :fragment: to the script. (It does not count as a Role specified by this Plot.)"
+                    "description": "The Secretkeeper gains :goodwill: Refusal. If there is no Secretkeeper during script creation, instead add an additional :killer:, :brain:, or :fragment: to the script. (It does not count as a Role specified by this Plot.)"
                 }
             ]
         },

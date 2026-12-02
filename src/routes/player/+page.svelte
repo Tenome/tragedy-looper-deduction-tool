@@ -20,16 +20,52 @@
   import './dialog.css';
   import { getString, languageOverride, navigationLanguage } from '../(site)/+layout.svelte';
   import { getDeployedLanguage } from '../../translations';
-  import Translation from '../../view/translation.svelte';
+  import Translation, { iconLabel } from '../../view/translation.svelte';
   import { base } from '$app/paths';
+  import { enableTranslationUi } from '../+layout.svelte';
   import { generateUrl, getParams } from '../../zipQueryHelper';
+  import { createTrackerStore, playerAidKey, type TrackerStore } from '../../playerAidState';
 
   let searchParams: URLSearchParams | undefined;
+  let table: Table | undefined;
+
+  // Loop / day tracker, kept per script like the marks
+  let tracker: TrackerStore | undefined;
+  let trackerKey: string | undefined;
+  $: if (tragedySet && cast && incidents && specialRules) {
+    const key = playerAidKey({ tragedySet, cast, incidents, specialRules });
+    if (key !== trackerKey) {
+      trackerKey = key;
+      tracker = createTrackerStore(key);
+    }
+  }
+
+  // Dark mode: follows the system until the user picks one
+  let dark = false;
+  const darkStorageKey = 'tragedyLooperPlayerAidDark';
+  function toggleDark() {
+    dark = !dark;
+    window.localStorage.setItem(darkStorageKey, dark ? '1' : '0');
+  }
 
   onMount(() => {
     navigationLanguage.set(navigator.language?.split('-')[0] ?? 'en');
 
+    const savedDark = window.localStorage.getItem(darkStorageKey);
+    dark = savedDark !== null ? savedDark === '1' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+
     searchParams = new URLSearchParams(document.location.search);
+
+    // The print layout is a fixed A4 page and unusable on a phone: default to the touch-friendly
+    // tablet layout unless the user explicitly asked for the print view (?print).
+    if (window.innerWidth < 700 && !searchParams.has('tablet') && !searchParams.has('print')) {
+      const params = new URLSearchParams(searchParams);
+      params.append('tablet', '');
+      params.append('touchTarget', '');
+      window.location.replace(`?${params.toString()}`);
+      return;
+    }
+
     const pushState = history.pushState;
     history.pushState = function (data: any, unused: string, url?: string | URL | null) {
       pushState.apply(history, [data, unused, url]);
@@ -53,7 +89,10 @@
       reversedTablet = new URLSearchParams(searchParams);
       if (searchParams.has('tablet')) {
         reversedTablet.delete('tablet');
+        reversedTablet.delete('touchTarget');
+        reversedTablet.set('print', '');
       } else {
+        reversedTablet.delete('print');
         reversedTablet.append('tablet', '');
       }
       reversedTouchTarget = new URLSearchParams(searchParams);
@@ -79,12 +118,59 @@
       {#if tablet}
         <li>
           <a href="?{reversedTouchTarget?.toString()}" data-sveltekit-reload>
-            {#if touchTarget}<Translation translationKey={'Compakt View'} />{:else}{$getString(
+            {#if touchTarget}<Translation translationKey={'Compact View'} />{:else}{$getString(
                 'Touch optimized View'
               )}{/if}</a
           >
         </li>
       {/if}
+      {#if tracker}
+        <li>
+          <div class="tracker">
+            <button type="button" class="secondary" aria-label={$getString('Previous Day')} on:click={() => tracker?.previousDay()}>◀</button>
+            <span>{$getString('Loop')} {$tracker?.loop} · {$getString('Day')} {$tracker?.day}</span>
+            <button type="button" class="secondary" aria-label={$getString('Next Day')} on:click={() => tracker?.nextDay()}>▶</button>
+            <button type="button" class="secondary" on:click={() => tracker?.nextLoop()}>{$getString('New loop')}</button>
+          </div>
+        </li>
+      {/if}
+      <li>
+        <button type="button" class="secondary" on:click={() => table?.undo()}>{$getString('Undo')}</button>
+      </li>
+      <li>
+        <button type="button" class="secondary" aria-pressed={dark} on:click={toggleDark}>
+          {dark ? $getString('Light mode') : $getString('Dark mode')}
+        </button>
+      </li>
+      <li>
+        <details class="legend">
+          <summary role="button">{$getString('Legend')}</summary>
+          <div class="legend-panel">
+            <p>{$getString('Tap a cell to cycle through the marks.')}</p>
+            <div class="legend-list">
+              <div><span class="mark">❓</span> {$getString('Unsure')}</div>
+              <div><span class="mark">⭕</span> {$getString('Yes')}</div>
+              <div><span class="mark">❌</span> {$getString('No')}</div>
+            </div>
+            {#if !enableTranslationUi.iconSet.endsWith('Text')}
+              <div class="legend-list">
+                {#each ['paranoia', 'goodwill', 'intrigue', 'hope', 'dispair'] as icon}
+                  <div><Translation translationKey={`:${icon}:`} /> {iconLabel(enableTranslationUi.iconSet, icon)}</div>
+                {/each}
+              </div>
+            {/if}
+          </div>
+        </details>
+      </li>
+      <li>
+        <button
+          type="button"
+          class="secondary"
+          on:click={() => {
+            if (confirm($getString('Reset all marks on this sheet?'))) table?.resetMarks();
+          }}>{$getString('Reset marks')}</button
+        >
+      </li>
       <li>
         <input
           list="languageOptions"
@@ -100,7 +186,10 @@
     </ul>
   </nav>
   <Table
+    bind:this={table}
     {tragedySet}
+    {tracker}
+    {dark}
     {cast}
     {incidents}
     {specialRules}
@@ -167,6 +256,54 @@
     --transition: 0.2s ease-in-out;
     --modal-overlay-backdrop-filter: blur(0.25rem);
 
+    .tracker {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      color: black;
+      white-space: nowrap;
+      button {
+        margin: 0;
+        width: auto;
+      }
+    }
+
+    .legend {
+      position: relative;
+      margin: 0;
+      summary {
+        margin: 0;
+        padding: var(--form-element-spacing-vertical) var(--form-element-spacing-horizontal);
+        list-style: none;
+        &::after {
+          display: none;
+        }
+      }
+      .legend-panel {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        z-index: 999;
+        min-width: 14rem;
+        margin-top: 0.5rem;
+        padding: 0.75rem 1rem;
+        background: var(--background);
+        border: 1px solid lightgray;
+        border-radius: var(--border-radius);
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+        color: black;
+      }
+      .legend-list {
+        display: grid;
+        gap: 0.25rem;
+        margin-top: 0.5rem;
+      }
+      .mark {
+        display: inline-block;
+        width: 1.5em;
+      }
+    }
+
     ul {
       list-style: none;
       padding: 0px;
@@ -215,6 +352,40 @@
               0 0 0 var(--outline-width) var(--pico-primary-focus);
           }
         }
+      }
+    }
+
+    @media (max-width: 700px) {
+      position: static; /* on a phone the nav would take a quarter of the screen */
+      width: 100%;
+      padding: 0.4rem;
+      border-right: none;
+      border-bottom-right-radius: 0;
+      --form-element-spacing-vertical: 0.4rem;
+      --form-element-spacing-horizontal: 0.6rem;
+
+      ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.4rem;
+        margin: 0;
+      }
+      a,
+      button,
+      summary,
+      input {
+        font-size: 0.85rem;
+        margin: 0;
+      }
+      input {
+        width: 9rem;
+      }
+      .legend .legend-panel {
+        position: fixed;
+        left: 0.5rem;
+        right: 0.5rem;
+        top: auto;
+        min-width: 0;
       }
     }
   }

@@ -12,14 +12,44 @@
   import * as data from '../data';
   import { browser } from '$app/environment';
   import Translation from './translation.svelte';
+  import { createPlayerAidStore, playerAidKey, type TrackerStore } from '../playerAidState';
 
   export let tragedySet: TragedySetName;
   export let cast: readonly CharacterName[];
   export let incidents: readonly ScriptIncidentPlayer[];
   export let specialRules: readonly string[];
 
+  // Row/column highlight of the cell under the pointer (or last tapped), to follow wide tables.
+  let hlChar: string | undefined;
+  let hlCol: string | undefined;
+  function highlight(char?: string, col?: string) {
+    hlChar = char;
+    hlCol = col;
+  }
+
+  export let dark = false;
   export let tablet = true;
   export let touchTarget = false;
+
+  // Marks are stored per script setup, so a reload (or coming back later) keeps them.
+  $: marks = createPlayerAidStore(playerAidKey({ tragedySet, cast, incidents, specialRules }));
+
+  export function resetMarks() {
+    marks.clear();
+  }
+  function roleLabel(id: string, translate: (key: string) => string): string {
+    return (isRoleName(id) ? singleRolenames(id) : [])
+      .map((x) => translate(data.rolesLookup[x].name))
+      .join(' / ');
+  }
+
+  export function undo() {
+    marks.undo();
+  }
+
+  /** Optional: highlights the incident of the current day. */
+  export let tracker: TrackerStore | undefined = undefined;
+  $: today = tracker ? $tracker?.day : undefined;
 
   onMount(() => {
     layout();
@@ -43,6 +73,19 @@
 
     const newPageTemplate = document.getElementById('newPage') as HTMLTemplateElement;
     const root = document.getElementById('root') as HTMLElement;
+    const flow = document.getElementById('rules-flow') as HTMLElement | null;
+    flow?.replaceChildren();
+    if (tablet && narrow && flow) {
+      // Phones: the rule cards flow below the matrix, in the width of the screen, instead of being
+      // squeezed into the (horizontally scrolling) grid.
+      [3, 2, 1].forEach((x) => document.getElementById(`rest-${x}`)?.replaceChildren());
+      Array.from(tragedyRulesTemplate.content.children)
+        .concat(Array.from(incidentTemplate.content.children))
+        .concat(Array.from(roleTemplate.content.children))
+        .filter((x) => x.tagName != 'DIV')
+        .forEach((card) => flow.appendChild(card.cloneNode(true)));
+      return;
+    }
     if (tablet) {
       const containers: HTMLElement[] = [3, 2, 1]
         .map((x) => `rest-${x}`)
@@ -287,10 +330,23 @@
       }),
   ];
 
-  function WriteLiens(cellCollback: (() => string[])[]) {
-    let current = '';
+  // On phones the matrix scrolls horizontally, so the character names must not sit to the right of
+  // all role columns: move the two name columns directly behind the row label.
+  $: narrow = browser && tablet && window.matchMedia('(max-width: 700px)').matches;
 
-    const rows = cellCollback.map((x) => x());
+  function moveNameColumns<T>(row: T[], roleColumns: number): T[] {
+    const copy = [...row];
+    copy.splice(1, 0, ...copy.splice(roleColumns + 1, 2));
+    return copy;
+  }
+
+  function WriteLiens(cellCollback: (() => string[])[], moveNames: boolean) {
+    let current = '';
+    const roleColumns = r.filter((x) => !x.skip).length;
+
+    const rows = cellCollback
+      .map((x) => x())
+      .map((row) => (moveNames ? moveNameColumns(row, roleColumns) : row));
     // check length
     let columns: number | undefined = undefined;
     for (let i = 0; i < rows.length; i++) {
@@ -312,7 +368,7 @@
     return [
       current,
       join(
-        [
+        (moveNames ? (cols: string[]) => moveNameColumns(cols, roleColumns) : (cols: string[]) => cols)([
           'min-content',
           ...r.filter((x) => !x.skip).map(() => 'auto'),
           'auto',
@@ -320,7 +376,7 @@
           ...ince.map(() => 'min-content'),
           'auto',
           '1fr',
-        ],
+        ]),
         // Array.from({ length: (columns ?? 1) - 1 })
         // 	.map(() => 'auto')
         // 	.concat(['1fr']),
@@ -461,7 +517,7 @@
         'rest-2',
         'rest-3',
       ],
-    ]);
+    ], narrow);
   }
 </script>
 
@@ -469,11 +525,13 @@
   class="root"
   class:touchTarget
   class:tablet
+  class:dark
   id="root"
   style=" scrollbar-gutter: stable both-edges;"
 >
   <div
     class="table page"
+    on:pointerleave={() => highlight()}
     style="grid-template-columns: {gird_template_column} ;grid-template-rows: {gird_template_row} ; grid-template-areas: {gird_template_area ??
       ''};"
   >
@@ -550,7 +608,11 @@
     {#each r.filter((x) => !x.skip) as ri}
       {@const tags = (ri.tags ?? []).filter((x) => x.length > 0)}
       {@const roleids = isRoleName(ri.id) ? singleRolenames(ri.id) : []}
-      <div class="vertical-header role" style="grid-area: role-header-{cssesc(ri.id)};">
+      <div
+        class="vertical-header role"
+        class:hl={hlCol === `role:${ri.id}`}
+        style="grid-area: role-header-{cssesc(ri.id)};"
+      >
         {#each roleids as id, i}
           {#if i > 0}
             <br />
@@ -574,10 +636,20 @@
       <Translation translationKey={'Incidents'} />
     </div>
     {#each ince as i}
-      <div class="vertical-header incident" style="grid-area: incident-header-{i.day};">
+      <div
+        class="vertical-header incident"
+        class:hl={hlCol === `incident:${i.day}`}
+        class:today={today === i.day}
+        style="grid-area: incident-header-{i.day};"
+      >
         <Translation translationKey={i.name} /><br />
       </div>
-      <div class="vertical-header incident" style="grid-area: incident-day-{i.day};">
+      <div
+        class="vertical-header incident"
+        class:hl={hlCol === `incident:${i.day}`}
+        class:today={today === i.day}
+        style="grid-area: incident-day-{i.day};"
+      >
         {i.day}
       </div>
     {/each}
@@ -586,20 +658,43 @@
       <Translation translationKey={'Characters'} />
     </div>
     {#each chars as ci}
-      <div class="character" style="grid-area: char-header-{cssesc(ci.id)}; ">
+      <div
+        class="character"
+        class:hl={hlChar === ci.id}
+        style="grid-area: char-header-{cssesc(ci.id)}; "
+      >
         <Translation translationKey={ci.name} />
         {#if isCharacterLate(ci.id)}
           <i>(?)</i>{/if}
       </div>
 
       {#each r.filter((x) => !x.skip) as ri}
-        <div class="role-char" style="grid-area: role-char-{cssesc(ri.id)}-{cssesc(ci.id)};">
-          <Selection />
+        <div
+          class="role-char"
+          class:hl={hlChar === ci.id || hlCol === `role:${ri.id}`}
+          on:pointerenter={() => highlight(ci.id, `role:${ri.id}`)}
+          style="grid-area: role-char-{cssesc(ri.id)}-{cssesc(ci.id)};"
+        >
+          <Selection
+            id="role:{ri.id}:{ci.id}"
+            {marks}
+            label="{$getString(ci.name)} – {roleLabel(ri.id, $getString)}"
+          />
         </div>
       {/each}
       {#each ince as ri}
-        <div class="incident-char" style="grid-area: incdent-char-{ri.day}-{cssesc(ci.id)};">
-          <Selection />
+        <div
+          class="incident-char"
+          class:hl={hlChar === ci.id || hlCol === `incident:${ri.day}`}
+          class:today={today === ri.day}
+          on:pointerenter={() => highlight(ci.id, `incident:${ri.day}`)}
+          style="grid-area: incdent-char-{ri.day}-{cssesc(ci.id)};"
+        >
+          <Selection
+            id="incident:{ri.day}:{ci.id}"
+            {marks}
+            label="{$getString(ci.name)} – {$getString(ri.name)} ({$getString('Day')} {ri.day})"
+          />
         </div>
       {/each}
     {/each}
@@ -649,6 +744,8 @@
 		/> -->
   </div>
 </div>
+
+<div id="rules-flow" class="rules-flow"></div>
 
 <template id="newPage">
   <div class="page overflow"></div>
@@ -787,6 +884,26 @@
     margin: 0.5em !important;
   }
 
+  @media (max-width: 700px) {
+    // Phones: keep cells touchable but small enough that the matrix needs little scrolling
+    :global(.touchTarget) .role-char,
+    :global(.touchTarget) .incident-char {
+      margin: 2px !important;
+    }
+    .root.tablet {
+      overflow-x: auto;
+      .table {
+        // let the matrix be as wide as it needs and scroll, instead of clipping it
+        overflow: visible !important;
+        width: max-content !important;
+        min-width: 100% !important;
+      }
+      .rules {
+        max-width: 16rem;
+      }
+    }
+  }
+
   :global(.overflow) {
     display: flex;
     flex-wrap: wrap;
@@ -854,6 +971,58 @@
 
   .rules {
     max-width: var(--rule-width);
+  }
+
+  /* the incident column of the day the group is currently on */
+  .today {
+    outline: 3px solid #e53935;
+    outline-offset: -3px;
+  }
+  /* Dark mode. Printing always uses the light colors. */
+  @media screen {
+    .root.dark {
+      --background: #14181f;
+      --table-background: #14181f;
+      --color: #e8e8e8;
+      --character-background-color-light: #3b2c25;
+      --incident-background-color-light: #4a3a2c;
+      --role-background-color: #3d1a04;
+      --character-background-color: #8a4118;
+      --incident-background-color: #c47e55;
+      --plot-sub-background-color: #5a8aa0;
+      --plot-main-background-color: #124f63;
+      color: var(--color);
+      background: var(--background);
+
+      :global(.page) {
+        background: var(--background);
+      }
+      :global(article) {
+        background: #1d232d;
+        color: var(--color);
+      }
+    }
+  }
+
+  .rules-flow {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+    gap: 4px;
+    margin: 4px;
+
+    :global(article) {
+      width: auto;
+      min-width: 0;
+    }
+  }
+
+  .hl {
+    box-shadow: inset 0 0 0 2px #f5b301;
+  }
+  .role-char.hl,
+  .incident-char.hl {
+    box-shadow: none;
+    filter: brightness(0.9);
   }
 
   .role-char {

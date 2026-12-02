@@ -34,7 +34,7 @@
                     "timing": [
                         "Incident step"
                     ],
-                    "description": "When determining whether \":serialMurde:,\" or \":suicide:\" triggers, count :intrigue: counters also as :paranoia: counters."
+                    "description": "When determining whether \":serialMurder:,\" or \":suicide:\" triggers, count :intrigue: counters also as :paranoia: counters."
                 }
             ]
         },

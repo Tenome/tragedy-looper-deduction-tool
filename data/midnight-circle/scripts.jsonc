@@ -5,6 +5,7 @@
     "scripts": [
         {
             "title": "Machina Solar Cogwheel",
+            "catalogNumber": "BTX-009",
             "creator": "M.Hydromel",
             "set": [
                 {
@@ -69,6 +70,7 @@
         },
         {
             "title": "Traditional Ensemble Murder",
+            "catalogNumber": "BTX-010",
             "creator": "BakaFire",
             "set": [
                 {
@@ -138,6 +140,7 @@
         },
         {
             "title": "The Future Assassin",
+            "catalogNumber": "BTX-003",
             "creator": "unun",
             "set": [
                 {
@@ -198,6 +201,7 @@
         },
         {
             "title": "Romance Antithesis",
+            "catalogNumber": "MZ-001",
             "creator": "BakaFire",
             "set": [
                 {
@@ -256,6 +260,7 @@
         },
         {
             "title": "In the Hands of Evil Fate",
+            "catalogNumber": "MZ-002",
             "creator": "Bodogetta",
             "set": [
                 {
@@ -324,6 +329,7 @@
         },
         {
             "title": "Singer of the Heretic Idol",
+            "catalogNumber": "MZ-003",
             "creator": "Satoshi Sawamura",
             "set": [
                 {
@@ -402,6 +408,7 @@
         },
         {
             "title": "Spinning Duplicate Spiral",
+            "catalogNumber": "MZ-005",
             "creator": "Gaijin",
             "set": [
                 {
@@ -463,6 +470,7 @@
         },
         {
             "title": "Obsession Detection",
+            "catalogNumber": "MC-001",
             "creator": "BakaFire",
             "set": [
                 {
@@ -523,6 +531,7 @@
         },
         {
             "title": "The Temple of Poisoned Loneliness",
+            "catalogNumber": "MC-002",
             "creator": "GEnd",
             "set": [
                 {
@@ -593,6 +602,7 @@
         },
         {
             "title": "The Unknowns of the Tragedies in the Academic City",
+            "catalogNumber": "MC-006",
             "creator": "Izayoi",
             "set": [
                 {
@@ -659,6 +669,7 @@
         },
         {
             "title": "The Festival of Fools",
+            "catalogNumber": "MC-010",
             "creator": "Satoshi Sawamura",
             "set": [
                 {
@@ -719,7 +730,8 @@
             "mastermindHints": "See Tragedy Looper: Midnight Circle Mastermind Handbook"
         },
         {
-          "title": "Bag of Risks",
+        "title": "Bag of Risks",
+        "catalogNumber": "MC-F-043",
           "creator": "Mew2mi",
           "difficultySets": [
             {
@@ -805,6 +817,7 @@
         },
         {
             "title": "Milestone",
+            "catalogNumber": "MC-012",
             "creator": "AKITAGAWA Detective Bureau",
             "set": [
                 {

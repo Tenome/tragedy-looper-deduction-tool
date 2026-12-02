@@ -22,7 +22,7 @@
             "name": "The Light of Hope",
             "effect": [
                 {
-                    "description": "The Leader chooses a character. Place 1 :Hope: counter on that character. When determining if this Incident triggers, refer to the number of :Goodwill: counters on the culprit instead of the original type of counter."
+                    "description": "The Leader chooses a character. Place 1 :hope: counter on that character. When determining if this Incident triggers, refer to the number of :goodwill: counters on the culprit instead of the original type of counter."
                 }
             ]
         }

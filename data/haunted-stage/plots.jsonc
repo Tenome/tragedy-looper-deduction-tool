@@ -98,7 +98,7 @@
                     "timing": [
                         "Always"
                     ],
-                    "description": "A corpse whose original role does not have :afterDeath: activity will be changed to a :zombie: as long as it has at least 1 :intrigue:."
+                    "description": "A corpse whose original role does not have :afterdeath: activity will be changed to a :zombie: as long as it has at least 1 :intrigue:."
                 }
             ]
         },

@@ -16,8 +16,8 @@
                     "timing": [
                         "Incident trigger"
                     ],
-                    "prerequisite": "In the same Location as an Incident triggered by a living Character who has 1+ :despair:",
-                    "description": "The :incident: always triggers, regardless of what other counters the Character has."
+                    "prerequisite": "In the same Location as an Incident triggered by a living Character who has 1+ :dispair:",
+                    "description": "The incident always triggers, regardless of what other counters the Character has."
                 }
             ]
         },

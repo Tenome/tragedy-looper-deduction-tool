@@ -3,7 +3,7 @@
 
   const noop = () => { };
 
-  export let difSet: Writable<readonly { numberOfLoops: number; difficulty: number }[]>;
+  export let difSet: Writable<readonly { numberOfLoops: number; difficulty?: number }[]>;
 
   let selectedNumber = 1;
 
@@ -25,13 +25,13 @@
       }
     }
   }
-  function updateFromStor(data: readonly { numberOfLoops: number; difficulty: number }[]) {
+  function updateFromStor(data: readonly { numberOfLoops: number; difficulty?: number }[]) {
     const size = data.length;
     selectedNumber = size;
     update(size);
     for (let i = 0; i < size; i++) {
       const element = data[i];
-      difficulty[i] = element.difficulty;
+      difficulty[i] = element.difficulty ?? 1;
       loops[i] = element.numberOfLoops;
     }
     difficulty.splice(size);

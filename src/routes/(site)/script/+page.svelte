@@ -40,6 +40,48 @@
     ownScripts = await loadAllLocalScripts();
   });
 
+  // Search and filters for the built-in scripts
+  let query = $state('');
+  let difficulty = $state('');
+  let hidePlayed = $state(false);
+
+  const difficulties = distinct(
+    scripts.flatMap((s) => s.difficultySets?.map((d) => d.difficulty) ?? []).filter((d): d is number => d !== undefined)
+  ).sort((a, b) => a - b);
+
+  // Scripts are sorted by catalog number (natural order: MC-F-009 before MC-F-010), scripts without one by title at the end.
+  const byCatalog = (a: Script, b: Script) =>
+    a.catalogNumber && b.catalogNumber
+      ? a.catalogNumber.localeCompare(b.catalogNumber, 'en', { numeric: true })
+      : a.catalogNumber
+        ? -1
+        : b.catalogNumber
+          ? 1
+          : a.title.localeCompare(b.title);
+
+  let visible = $derived.by(() => {
+    const words = query.toLowerCase().split(/\s+/).filter((w) => w.length > 0);
+    return scripts.filter((s) => {
+      if (hidePlayed && playedScripts.includes(s.title)) return false;
+      if (
+        difficulty !== '' &&
+        !s.difficultySets?.some((d) => d.difficulty?.toString() === difficulty)
+      )
+        return false;
+      const haystack = [
+        s.title,
+        s.creator,
+        s.translator,
+        s.catalogNumber,
+        ...(s.set?.map((x) => x.name) ?? []),
+        s.tragedySet ? tragedysLookup[s.tragedySet]?.name : '',
+      ]
+        .join(' ')
+        .toLowerCase();
+      return words.every((w) => haystack.includes(w));
+    });
+  });
+
   const tabs = ['own', 'set', 'tragedy'] as const;
 
   let tab = $derived.by(() => {
@@ -101,6 +143,20 @@
 
   <a role="button" href={`${base}/script/customScript/`}>Create your own</a>
   <h1>…or use other Scripts</h1>
+  <div class="filters">
+    <input type="search" placeholder="Search title, author, box…" bind:value={query} />
+    <select bind:value={difficulty} aria-label="Difficulty">
+      <option value="">Any difficulty</option>
+      {#each difficulties as d}
+        <option value={d.toString()}>Difficulty {d}</option>
+      {/each}
+    </select>
+    <label class="played">
+      <input type="checkbox" bind:checked={hidePlayed} />
+      Hide played
+    </label>
+    <small>{visible.length} / {scripts.length}</small>
+  </div>
   <header>
     <nav>
       <ul>
@@ -139,7 +195,7 @@
             <Translation translationKey={s.title} /> by {s.creator} [<Translation
               translationKey={tragedysLookup[s.tragedySet!]?.name}
             />] <Translation translationKey={'difficulty'} />
-            {join(s.difficultySets?.map((x) => x.difficulty.toString()) ?? [], ' / ')}</a
+            {join(s.difficultySets?.map((x) => x.difficulty?.toString()).filter((x) => x !== undefined) ?? [], ' / ')}</a
           >
           <button
             aria-label="Delete Script"
@@ -170,7 +226,7 @@
     </article>
   {/if}
   <div class:hide={tab != 'tragedy'}>
-    {#each distinct(scripts
+    {#each distinct(visible
         .map((key) => key.tragedySet)
         .filter((x) => x != undefined)
         .sort( (a, b) => (a == undefined ? (b == undefined ? 0 : -1) : b == undefined ? 1 : a.localeCompare(b)) )) as set}
@@ -178,9 +234,9 @@
         <header>
           <h2><Translation translationKey={tragedysLookup[set].name} /></h2>
         </header>
-        {#each scripts
+        {#each visible
           .filter((x) => x.tragedySet == set)
-          .sort((a, b) => a.title.localeCompare(b.title)) as s}
+          .sort(byCatalog) as s}
           {#if s}
             {@render scriptEntry(s)}
           {/if}
@@ -205,9 +261,9 @@
           {/if}
           <h2>{set ?? 'Independent'}</h2>
         </header>
-        {#each scripts
+        {#each visible
           .filter((x) => x.set?.some((x) => x?.name == set))
-          .sort((a, b) => (a.set?.filter((x) => x.name == set)[0]?.number ?? 0) - (b.set?.filter((x) => x.name == set)[0]?.number ?? 0)) as s}
+          .sort((a, b) => (a.set?.filter((x) => x.name == set)[0]?.number ?? 0) - (b.set?.filter((x) => x.name == set)[0]?.number ?? 0) || byCatalog(a, b)) as s}
           {#if s}
             {@render scriptEntry(s)}
           {/if}
@@ -237,6 +293,7 @@
 
 {#snippet scriptEntry(s: Script)}
   <div style="margin-bottom: 0.5em;">
+    {#if s.catalogNumber}<code class="catalog" title="Catalog number">{s.catalogNumber}</code>{/if}
     <a href={linkOverview({ title: s.title })}>
       <Translation translationKey={s.title} /> <Translation translationKey={'by'} /> {s.creator}</a
     >
@@ -271,9 +328,9 @@
       {/if}
     </strong>
 
-    {#if s.difficultySets && s.difficultySets.length > 0}
+    {#if s.difficultySets?.some((x) => x.difficulty !== undefined)}
       difficulty {join(
-        s.difficultySets.map((x) => x.difficulty.toString()),
+        s.difficultySets.map((x) => x.difficulty?.toString()).filter((x) => x !== undefined),
         ' / '
       )}
     {/if}
@@ -299,8 +356,40 @@
 {/snippet}
 
 <style>
+  .catalog {
+    font-size: 0.75em;
+    padding: 0.1em 0.4em;
+    margin-right: 0.3em;
+    white-space: nowrap;
+  }
   .hide {
     display: none;
+  }
+
+  .filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: var(--pico-spacing);
+
+    input[type='search'],
+    select {
+      width: auto;
+      flex: 1 1 14rem;
+      margin: 0;
+    }
+    label.played {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      margin: 0;
+    }
+    /* the generic "label > input" rule below hides radio inputs; keep this checkbox */
+    label.played > input {
+      display: inline-block;
+      margin: 0;
+    }
   }
 
   label > input {
