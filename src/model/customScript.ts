@@ -536,7 +536,7 @@ export class CustomScript {
     public readonly title: Writable<string>
     public readonly creator: Writable<string>
     public readonly set: Writable<{ name: string, number: number } | undefined>
-    public readonly difficultySets: Writable<readonly { numberOfLoops: number, difficulty: number, }[]>
+    public readonly difficultySets: Writable<readonly { numberOfLoops: number, difficulty?: number, }[]>
     public readonly specialRules: Writable<string>
     public readonly victoryConditions: Writable<string>
     public readonly story: Writable<string>

@@ -129,7 +129,7 @@
               <Translation translationKey="No Set" />
             {/each}
             {s.title} by {s.creator} [{s.tragedySet}] difficulty {join(
-              s.difficultySets?.map((x) => x.difficulty.toString()) ?? [],
+              s.difficultySets?.map((x) => x.difficulty?.toString()).filter((x) => x !== undefined) ?? [],
               ' / '
             )}
             {s.local ? '(local script)' : ''}</a

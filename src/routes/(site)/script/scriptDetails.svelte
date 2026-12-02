@@ -33,7 +33,12 @@
   import { linkPlayerAid } from '../../player/+page.svelte';
   import { linkScriptEdit } from './customScript/+page.svelte';
     import { getPlayedScripts, savePlayedScripts } from '../../../storage';
+  import { checkScriptRules } from '../../../model/scriptRules';
   export let script: (Script & { local: boolean }) | undefined;
+
+  // Game rule problems (not schema problems) of this script, e.g. wrong role counts or a character
+  // that is the culprit of two incidents.
+  $: ruleIssues = script ? checkScriptRules(script) : [];
 
   let playedScripts: string[] = [];
 
@@ -127,11 +132,28 @@
   let message: { message: string; link: string } | undefined;
 
   function generateDataUrl(link: string): string {
-    const qr = qrcode(0, 'L');
-    qr.addData(link);
-    qr.make();
-    return qr.createDataURL(4);
+    if (!link) return '';
+    try {
+      const qr = qrcode(0, 'L');
+      qr.addData(link);
+      qr.make();
+      return qr.createDataURL(4);
+    } catch (error) {
+      // the link is longer than a QR code can hold (long scripts)
+      console.error('QR code generation failed', error);
+      return '';
+    }
   }
+
+  /** Shows the link as QR code, e.g. so the players at the table can scan the player aid. */
+  function showQr(link: string, what: string) {
+    message = {
+      link,
+      message: `Scan this code to open the ${what}, or <a href='${link}' target='_blank'>open the link</a>.`,
+    };
+  }
+
+  $: qrImage = generateDataUrl(message?.link ?? '');
 
   function removeLocal(script: Script & { local?: boolean }): Script {
     const { local, ...rest } = script;
@@ -152,11 +174,11 @@ ${btoa(
 
 <dialog open={message !== undefined}>
   <article style="display: flex; flex-direction: column; gap: 0.5em;">
-    <img
-      src={generateDataUrl(message?.link ?? '')}
-      alt="QR Code for the link"
-      style=" object-fit: cover;"
-    />
+    {#if qrImage}
+      <img src={qrImage} alt="QR Code for the link" style=" object-fit: cover;" />
+    {:else if message}
+      <p><small>This link is too long for a QR code, please share the link itself.</small></p>
+    {/if}
 
     <div>
       {@html message?.message ?? ''}
@@ -200,8 +222,18 @@ ${btoa(
             share(playerAidLink, 'Player Aid', 'A Tragedy Looper Player Aid');
           }
         }}
-        style=" grid-row: 2; grid-column: 1 / span 2"
+        style=" grid-row: 2; grid-column: 1"
         >Share Player Aid
+      </button>
+      <button
+        aria-disabled={script == undefined}
+        class="outline"
+        on:click={() => {
+          if (playerAidLink) showQr(playerAidLink, 'Player Aid');
+        }}
+        style="grid-row: 2; grid-column: 2"
+        title="Show a QR code of the Player Aid, so everybody at the table can scan it"
+        >QR Code
       </button>
       <a
         aria-disabled={script == undefined}
@@ -222,6 +254,23 @@ ${btoa(
         >
       {/if}
     </div>
+    {#if ruleIssues.length > 0}
+      <details class="ruleCheck" open={ruleIssues.some((x) => x.severity === 'error')}>
+        <summary>
+          Rule check: {ruleIssues.filter((x) => x.severity === 'error').length} problem(s),
+          {ruleIssues.filter((x) => x.severity === 'warning').length} hint(s)
+        </summary>
+        <ul>
+          {#each ruleIssues as issue}
+            <li>{issue.severity === 'error' ? '❌' : '⚠️'} {issue.message}</li>
+          {/each}
+        </ul>
+        <small>
+          These checks compare the script with the rules of the game. Scripts with special rules may
+          legitimately break some of them.
+        </small>
+      </details>
+    {/if}
     <!-- <span style="clear: right;"></span> -->
     <!-- <a style="float: right; clear: right;" href={`${base}/player/?${parameter}`} target="_blank"
 		>Link to Script specific Player Aid</a
@@ -229,7 +278,10 @@ ${btoa(
     <!-- <button class="outline" style="float: right; width: fit-content;">Edit</button> -->
 
     <hgroup style="align-self: start; justify-self: start;">
-      <h4>{script.creator}</h4>
+      <h4>
+        {script.creator}
+        {#if script.catalogNumber}<code class="catalog" title="Catalog number">{script.catalogNumber}</code>{/if}
+      </h4>
       <h1>
         <Translation translationKey={script.title} />
         <input type="checkbox" bind:group={playedScripts} value={script.title} on:change={()=>{
@@ -271,23 +323,6 @@ ${btoa(
       {/if}
     </div>
 
-    {#each script.difficultySets ?? [] as e}
-      <div style="align-self: end; justify-self: start;">
-        <Translation
-          translationKey={[
-            'Loops: {numberOfLoops} / difficulty:',
-            { numberOfLoops: e.numberOfLoops },
-          ]}
-        />
-        {#each Array.from({ length: e.difficulty }) as d}
-          <div
-            style="width: 1em; height: 1em; background-color: var(--pico-primary); display: inline-block; border-radius: 1em; border: 1px solid var(--pico-secondary)"
-          ></div>
-        {/each}{#each Array.from({ length: 8 - e.difficulty }) as d}<div
-            style="width: 1em; height: 1em; background-color: transparent; border: 1px solid var(--pico-secondary); display: inline-block; border-radius: 1em;"
-          ></div>{/each} ({e.difficulty})
-      </div>
-    {/each}
   </header>
   <div>
     <strong
@@ -297,6 +332,21 @@ ${btoa(
       />{#if script.incidents.some((x) => x.notTragedySpecified)}+{/if}</strong
     >
   </div>
+  {#each script.difficultySets ?? [] as e}
+    <div>
+      {#each Array.from({ length: e.difficulty ?? 0 }) as d}<div
+          style="width: 1em; height: 1em; background-color: var(--pico-primary); display: inline-block; border-radius: 1em; border: 1px solid var(--pico-secondary)"
+        ></div>{/each}{#each Array.from({ length: 8 - (e.difficulty ?? 0) }) as d}<div
+          style="width: 1em; height: 1em; background-color: transparent; border: 1px solid var(--pico-secondary); display: inline-block; border-radius: 1em;"
+        ></div>{/each} ({e.difficulty ?? "?"})
+    </div>
+  {/each}
+  {#each script.difficultySets ?? [] as e}
+    <div>
+      <strong><Translation translationKey={"Loops"} />:</strong>
+      {e.numberOfLoops}
+    </div>
+  {/each}
   <div>
     <strong><Translation translationKey={'Days per Loop'} /></strong>
     {script.daysPerLoop}

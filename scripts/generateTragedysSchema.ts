@@ -266,6 +266,21 @@ WriteSchema(generateScriptsSchema(names), 'scripts');
 WriteSchema(generateTragedySetsSchema(names), 'tragedys');
 
 // Hilfsfunktion: Alle Dateien mit bestimmtem Namen rekursiv in einem Verzeichnis finden
+/** Files named <type>.json(c), plus any other data file whose $schema is <type>.schema.json (e.g. Promo/chinese-promos.jsonc). */
+function findDataFilesOfType(type: string): string[] {
+    const named = findAllJsonFiles(dataDir, `${type}.json`, `${type}.jsonc`);
+    const schemaName = `${type}.schema.json`;
+    const walk = (dir: string): string[] =>
+        fs.readdirSync(dir).flatMap((f) => {
+            const fp = path.join(dir, f);
+            if (fs.statSync(fp).isDirectory()) return walk(fp);
+            if (!/\.jsonc?$/.test(f) || f.endsWith('.schema.json') || named.includes(fp)) return [];
+            const head = fs.readFileSync(fp, 'utf-8').slice(0, 600);
+            return head.includes(`/${schemaName}"`) ? [fp] : [];
+        });
+    return [...named, ...walk(dataDir)];
+}
+
 function findAllJsonFiles(dir: string, ...filename: string[]): string[] {
 
     let results: string[] = [];
@@ -330,7 +345,7 @@ export function transformJsoncToJSON(text: string): string {
 }
 
 function collectIdsFromJsonFiles(type: string): Set<string> {
-    const files = findAllJsonFiles(dataDir, `${type}.json`, `${type}.jsonc`);
+    const files = findDataFilesOfType(type);
     const names = new Set<string>();
     for (const file of files) {
         const text = fs.readFileSync(file, 'utf-8');
@@ -357,7 +372,7 @@ function collectIdsFromJsonFiles(type: string): Set<string> {
     return names;
 }
 function collectNamesFromJsonFiles(type: string): Set<string> {
-    const files = findAllJsonFiles(dataDir, `${type}.json`, `${type}.jsonc`);
+    const files = findDataFilesOfType(type);
     const names = new Set<string>();
     for (const file of files) {
         const text = fs.readFileSync(file, 'utf-8');
@@ -385,7 +400,7 @@ function collectNamesFromJsonFiles(type: string): Set<string> {
 }
 
 function collectDataFromJsonFiles(type: string): any[] {
-    const files = findAllJsonFiles(dataDir, `${type}.json`, `${type}.jsonc`);
+    const files = findDataFilesOfType(type);
     return files.flatMap((file) => {
         const data = JSON.parse(transformJsoncToJSON(fs.readFileSync(file, 'utf-8')));
         if (Array.isArray(data)) {
@@ -718,6 +733,7 @@ function generateScriptsSchema({ tragedySetNames, plotNames, CharacterData, Rola
                                 "properties": {
                                     "title": { "type": "string" },
                                     "creator": { "type": "string" },
+                                    "catalogNumber": { "type": "string" },
                                     "submitter": { "type": "string" },
                                     "submitDate": {
                                         "type": "string",
@@ -753,10 +769,7 @@ function generateScriptsSchema({ tragedySetNames, plotNames, CharacterData, Rola
                                                 "numberOfLoops": { "type": "number" },
                                                 "difficulty": { "type": "number" },
                                             },
-                                            "required": [
-                                                "numberOfLoops",
-                                                "difficulty",
-                                            ]
+                                            "required": ["numberOfLoops"]
                                         }
                                     },
 
@@ -964,6 +977,8 @@ function generateScriptsSchema({ tragedySetNames, plotNames, CharacterData, Rola
 
                                                 const rolesWithScriptSpecified = Object.values(RolaData).filter(x => x.scriptSpecified?.length > 0).map(x => x.id);
 
+                                                // A plain role is allowed for characters with script specified values (for example when a special
+                                                // rule decides when the Godly Being enters); the rule check warns if no special rule explains it.
                                                 const characterAlwaysScpecyfiedExtra = (CharacterData[character].scriptSpecified?.length ?? 0) > 0;
 
 
@@ -974,7 +989,7 @@ function generateScriptsSchema({ tragedySetNames, plotNames, CharacterData, Rola
                                                             {
                                                                 "type": "string",
                                                                 "enum": Array.from(roleNames).filter(r => !rolesWithScriptSpecified.includes(r))
-                                                            } as const].filter(() => (!characterAlwaysScpecyfiedExtra && Array.from(roleNames).filter(r => !rolesWithScriptSpecified.includes(r)).length > 0)),
+                                                            } as const].filter(() => (Array.from(roleNames).filter(r => !rolesWithScriptSpecified.includes(r)).length > 0)),
                                                         ...[
                                                             {
                                                                 "type": "array",

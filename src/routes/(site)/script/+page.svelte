@@ -46,8 +46,18 @@
   let hidePlayed = $state(false);
 
   const difficulties = distinct(
-    scripts.flatMap((s) => s.difficultySets?.map((d) => d.difficulty) ?? [])
+    scripts.flatMap((s) => s.difficultySets?.map((d) => d.difficulty) ?? []).filter((d): d is number => d !== undefined)
   ).sort((a, b) => a - b);
+
+  // Scripts are sorted by catalog number (natural order: MC-F-009 before MC-F-010), scripts without one by title at the end.
+  const byCatalog = (a: Script, b: Script) =>
+    a.catalogNumber && b.catalogNumber
+      ? a.catalogNumber.localeCompare(b.catalogNumber, 'en', { numeric: true })
+      : a.catalogNumber
+        ? -1
+        : b.catalogNumber
+          ? 1
+          : a.title.localeCompare(b.title);
 
   let visible = $derived.by(() => {
     const words = query.toLowerCase().split(/\s+/).filter((w) => w.length > 0);
@@ -55,13 +65,14 @@
       if (hidePlayed && playedScripts.includes(s.title)) return false;
       if (
         difficulty !== '' &&
-        !s.difficultySets?.some((d) => d.difficulty.toString() === difficulty)
+        !s.difficultySets?.some((d) => d.difficulty?.toString() === difficulty)
       )
         return false;
       const haystack = [
         s.title,
         s.creator,
         s.translator,
+        s.catalogNumber,
         ...(s.set?.map((x) => x.name) ?? []),
         s.tragedySet ? tragedysLookup[s.tragedySet]?.name : '',
       ]
@@ -184,7 +195,7 @@
             <Translation translationKey={s.title} /> by {s.creator} [<Translation
               translationKey={tragedysLookup[s.tragedySet!]?.name}
             />] <Translation translationKey={'difficulty'} />
-            {join(s.difficultySets?.map((x) => x.difficulty.toString()) ?? [], ' / ')}</a
+            {join(s.difficultySets?.map((x) => x.difficulty?.toString()).filter((x) => x !== undefined) ?? [], ' / ')}</a
           >
           <button
             aria-label="Delete Script"
@@ -225,7 +236,7 @@
         </header>
         {#each visible
           .filter((x) => x.tragedySet == set)
-          .sort((a, b) => a.title.localeCompare(b.title)) as s}
+          .sort(byCatalog) as s}
           {#if s}
             {@render scriptEntry(s)}
           {/if}
@@ -252,7 +263,7 @@
         </header>
         {#each visible
           .filter((x) => x.set?.some((x) => x?.name == set))
-          .sort((a, b) => (a.set?.filter((x) => x.name == set)[0]?.number ?? 0) - (b.set?.filter((x) => x.name == set)[0]?.number ?? 0)) as s}
+          .sort((a, b) => (a.set?.filter((x) => x.name == set)[0]?.number ?? 0) - (b.set?.filter((x) => x.name == set)[0]?.number ?? 0) || byCatalog(a, b)) as s}
           {#if s}
             {@render scriptEntry(s)}
           {/if}
@@ -282,6 +293,7 @@
 
 {#snippet scriptEntry(s: Script)}
   <div style="margin-bottom: 0.5em;">
+    {#if s.catalogNumber}<code class="catalog" title="Catalog number">{s.catalogNumber}</code>{/if}
     <a href={linkOverview({ title: s.title })}>
       <Translation translationKey={s.title} /> <Translation translationKey={'by'} /> {s.creator}</a
     >
@@ -316,9 +328,9 @@
       {/if}
     </strong>
 
-    {#if s.difficultySets && s.difficultySets.length > 0}
+    {#if s.difficultySets?.some((x) => x.difficulty !== undefined)}
       difficulty {join(
-        s.difficultySets.map((x) => x.difficulty.toString()),
+        s.difficultySets.map((x) => x.difficulty?.toString()).filter((x) => x !== undefined),
         ' / '
       )}
     {/if}
@@ -344,6 +356,12 @@
 {/snippet}
 
 <style>
+  .catalog {
+    font-size: 0.75em;
+    padding: 0.1em 0.4em;
+    margin-right: 0.3em;
+    white-space: nowrap;
+  }
   .hide {
     display: none;
   }
