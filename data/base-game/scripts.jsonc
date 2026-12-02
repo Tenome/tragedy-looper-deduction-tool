@@ -5,6 +5,7 @@
   "scripts": [
     {
       "title": "The First Script",
+      "catalogNumber": "FS-001",
       "creator": "BakaFire",
       "set": [
         {
@@ -52,6 +53,7 @@
     },
     {
       "title": "The First Script (NT)",
+      "catalogNumber": "FS-001-NT",
       "creator": "BakaFire",
       "set": [
         {
@@ -98,6 +100,7 @@
     },
     {
       "title": "In the Godless Temple",
+      "catalogNumber": "FS-002",
       "creator": "Kaijin",
       "set": [
         {
@@ -149,6 +152,7 @@
     },
     {
       "title": "Prevailing Secrecy",
+      "catalogNumber": "FS-009",
       "creator": "BakaFire",
       "set": [
         {
@@ -205,6 +209,7 @@
     },
     {
       "title": "Young Women’s Battlefield",
+      "catalogNumber": "BTX-045",
       "creator": "Gayusu",
       "set": [
         {
@@ -265,6 +270,7 @@
     },
     {
       "title": "Magical Girls' Superiority",
+      "catalogNumber": "BTX-001",
       "creator": "M.Hydrome",
       "set": [
         {
@@ -326,6 +332,7 @@
     },
     {
       "title": "The Cat Box",
+      "catalogNumber": "BTX-002",
       "creator": "GEnd",
       "set": [
         {
@@ -388,6 +395,7 @@
     },
     {
       "title": "Crushed by the Hospital Building in Doronoki",
+      "catalogNumber": "BTX-004",
       "creator": "ロキルス",
       "set": [
         {
@@ -462,6 +470,7 @@
     },
     {
       "title": "Those with Antibodies (NT)",
+      "catalogNumber": "BTX-005-NT",
       "creator": "Satoru Sawamura",
       "set": [
         {
@@ -531,6 +540,7 @@
     },
     {
       "title": "The Assassin from the Future",
+      "catalogNumber": "BTX-003-NT",
       "creator": "unun",
       "set": [
         {
@@ -595,6 +605,7 @@
     },
     {
       "title": "Un Rerum",
+      "catalogNumber": "BTX-006",
       "creator": "GaRSoBaG",
       "set": [
         {
@@ -669,6 +680,7 @@
     },
     {
       "title": "Lesser of Two Evils",
+      "catalogNumber": "BTX-040",
       "creator": "GEnd",
       "set": [
         {
@@ -734,6 +746,7 @@
     },
     {
       "title": "The Secret That Was Kept",
+      "catalogNumber": "BTX-044",
       "creator": "BakaFire",
       "set": [
         {
@@ -804,6 +817,7 @@
     },
     {
       "title": "The Future of the Gods",
+      "catalogNumber": "BTX-043",
       "creator": "Nightly Moonfire group",
       "set": [
         {
@@ -870,6 +884,7 @@
     },
     {
       "title": "Mirror Passcode",
+      "catalogNumber": "BTX-041",
       "creator": "M. Hydromel",
       "set": [
         {
@@ -935,6 +950,7 @@
     },
     {
       "title": "Those with Antibodies",
+      "catalogNumber": "BTX-005",
       "creator": "Satoshi Sawamura",
       "set": [
         {
@@ -1001,6 +1017,7 @@
     },
     {
       "title": "Prologue",
+      "catalogNumber": "BTX-007",
       "creator": "BakaFire",
       "set": [
         {
@@ -1070,6 +1087,7 @@
     },
     {
       "title": "Neverending Happy & Sad Story",
+      "catalogNumber": "BTX-008",
       "creator": "BF + 3G",
       "set": [
         {
@@ -1155,6 +1173,7 @@
     },
     {
       "title": "The Illusion Under the Cherry Tree",
+      "catalogNumber": "BTX-011",
       "creator": "BakaFire",
       "set": [
         {
@@ -1225,6 +1244,7 @@
     },
     {
       "title": "A Little Friend",
+      "catalogNumber": "BTX-025",
       "creator": "BakaFire+R",
       "set": [
         {
@@ -1303,6 +1323,7 @@
     },
     {
       "title": "Fall-Sakura Gathering",
+      "catalogNumber": "BTX-026",
       "creator": "Kyokei",
       "set": [
         {
@@ -1371,6 +1392,7 @@
     },
     {
       "title": "Thunder in the City",
+      "catalogNumber": "FS-F-006",
       "creator": "Redless",
       "difficultySets": [
         {
@@ -1421,6 +1443,7 @@
     },
     {
       "title": "A Cruel Shrine Maiden's Thesis",
+      "catalogNumber": "FS-F-005",
       "creator": "Redless",
       "difficultySets": [
         {
@@ -1470,6 +1493,7 @@
     },
     {
       "title": "Trouble in Paradise",
+      "catalogNumber": "BTX-F-022",
       "creator": "chewonki",
       "difficultySets": [
         {
@@ -1534,6 +1558,7 @@
     },
     {
       "title": "Tough to Name",
+      "catalogNumber": "BTX-F-080",
       "creator": "Hal",
       "difficultySets": [
         {
@@ -1603,6 +1628,7 @@
     },
     {
       "title": "Was it Just the Wind?",
+      "catalogNumber": "BTX-F-027",
       "creator": "Tuxian",
       "difficultySets": [
         {
@@ -1683,6 +1709,7 @@
       },
     {
       "title": "Tofu Murder Case",
+      "catalogNumber": "FS-F-023",
       "creator": "じーちゃん",
       "source": "https://web.archive.org/web/20171025123847/http://g-chan.dip.jp/square/archives/2015/12/rooper_x_02.html",
       "difficultySets": [
@@ -1735,6 +1762,7 @@
     },
     {
       "title": "I'm Dying to Cause a Tragedy!",
+      "catalogNumber": "BTX-F-067",
       "creator": "RooP",
       "source": "http://asuwa.mistysky.net/rooper/rooper.cgi",
       "difficultySets": [
@@ -1795,6 +1823,7 @@
     },
     {
       "title": "Escort Mission",
+      "catalogNumber": "BTX-F-024",
       "creator": "davidchaeB",
       "difficultySets": [
         {

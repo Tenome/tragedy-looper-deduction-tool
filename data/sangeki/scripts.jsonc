@@ -3,6 +3,7 @@
   "scripts": [
     {
       "title": "The School Tragedy",
+      "catalogNumber": "FS-F-002",
       "creator": "ペンスキー",
       "set": [
         {
@@ -55,6 +56,7 @@
     },
     {
       "title": "Time Traveler on the Run",
+      "catalogNumber": "BTX-F-007",
       "creator": "ペンスキー",
       "set": [
         {
@@ -116,6 +118,7 @@
     },
     {
       "title": "From the Nothing, with Love",
+      "catalogNumber": "BTX-F-018",
       "creator": "Ryo.Shin.",
       "set": [
         {
@@ -176,6 +179,7 @@
     },
     {
       "title": "A Perfect Day for Suicide",
+      "catalogNumber": "BTX-F-010",
       "creator": "竹美香",
       "set": [
         {
@@ -233,7 +237,7 @@
       ],
       "description": "Since I wanted to use the :littleSister:, I made a script in which the :youngGirl: :friend: will definitely die if I didn't utlize her.\n\nThe :littleSister:'s :goodwill: Location restriction seems strict, so I set it up so that she only needs to be in the School with either the :servant: or the :policeOfficer:, and it makes it easier to accumulate :goodwill: at the :sacredTree:.\n\nI improvised this, so I'm not sure about the difficulty!",
       "specialRules": [
-        ":goodwill: actions can't be used. \n\n(Banning Move Diagonal will reduce the difficulty.)"
+        "Forbid Goodwill can't be used. \n\n(Banning Move Diagonal will reduce the difficulty.)"
       ],
       "victory-conditions": "",
       "story": "",
@@ -241,6 +245,7 @@
     },
     {
       "title": "Leave it to Lil' Sis!",
+      "catalogNumber": "BTX-F-020",
       "creator": "れう",
       "set": [
         {
@@ -327,6 +332,7 @@
     },
     {
       "title": "Battle Between Women",
+      "catalogNumber": "BTX-F-031",
       "creator": "ペンスキー",
       "set": [
         {
@@ -385,6 +391,7 @@
     },
     {
       "title": "Spreading Paranoia and Trust",
+      "catalogNumber": "BTX-F-038",
       "creator": "ペンスキー",
       "set": [
         {
@@ -435,6 +442,7 @@
     },
     {
       "title": "Unstable Life",
+      "catalogNumber": "FS-F-001",
       "creator": "Ryo.Shin.",
       "set": [
         {
@@ -487,6 +495,7 @@
     },
     {
       "title": "She's Here",
+      "catalogNumber": "FS-F-003",
       "creator": "Ryo.Shin.",
       "set": [
         {
@@ -550,6 +559,7 @@
     },
     {
       "title": "The Truth Behind the Rumors",
+      "catalogNumber": "BTX-F-035",
       "creator": "ペンスキー",
       "set": [
         {
@@ -614,6 +624,7 @@
     },
     {
       "title": "The Hidden Time Traveler",
+      "catalogNumber": "BTX-F-034",
       "creator": "ペンスキー",
       "set": [
         {
@@ -685,6 +696,7 @@
     },
     {
       "title": "He's a Person",
+      "catalogNumber": "BTX-F-032",
       "creator": "ペンスキー",
       "set": [
         {
@@ -765,6 +777,7 @@
     },
     {
       "title": "A Hideous Cast",
+      "catalogNumber": "FS-F-007",
       "creator": "ペンスキー",
       "set": [
         {
@@ -811,6 +824,7 @@
     },
     {
       "title": "Heresy Prevails in the Classroom",
+      "catalogNumber": "FS-F-004",
       "creator": "Ryo.Shin.",
       "set": [
         {
@@ -870,6 +884,7 @@
     },
     {
       "title": "The Academy Tragedy",
+      "catalogNumber": "BTX-F-012",
       "creator": "れう",
       "set": [
         {
@@ -936,6 +951,7 @@
     },
     {
       "title": "When You Wish Upon A Star",
+      "catalogNumber": "BTX-F-036",
       "creator": "ペンスキー",
       "set": [
         {
@@ -1008,6 +1024,7 @@
     },
     {
       "title": "A Will.",
+      "catalogNumber": "BTX-F-011",
       "creator": "比良坂右京",
       "set": [
         {
@@ -1074,6 +1091,7 @@
     },
     {
       "title": "Antivirus Friendship Front",
+      "catalogNumber": "BTX-F-015",
       "creator": "れう",
       "set": [
         {
@@ -1139,6 +1157,7 @@
     },
     {
       "title": "What if a Man Fell into the World of Yuri?",
+      "catalogNumber": "BTX-F-009",
       "creator": "白獅子のケイ",
       "set": [
         {
@@ -1219,6 +1238,7 @@
     },
     {
       "title": "The Assassin Blade's Target",
+      "catalogNumber": "BTX-F-008",
       "creator": "ペンスキー",
       "set": [
         {
@@ -1279,6 +1299,7 @@
     },
     {
       "title": "Overcoming the Death of a Friend",
+      "catalogNumber": "BTX-F-019",
       "creator": "ペンスキー",
       "set": [
         {
@@ -1346,6 +1367,7 @@
     },
     {
       "title": "100-Friends Plan",
+      "catalogNumber": "BTX-F-016",
       "creator": "白獅子のケイ",
       "set": [
         {
@@ -1422,6 +1444,7 @@
     },
     {
       "title": "Those Who Overwhelm",
+      "catalogNumber": "BTX-F-005",
       "creator": "ペンスキー",
       "set": [
         {
@@ -1492,6 +1515,7 @@
     },
     {
       "title": "Wings Slithering on the Ground",
+      "catalogNumber": "BTX-F-013",
       "creator": "ぶー太郎",
       "set": [
         {
@@ -1547,6 +1571,7 @@
     },
     {
       "title": "A Businessman Wanders into a Place Full of Women",
+      "catalogNumber": "BTX-F-006",
       "creator": "yurei(ʘᴗʘ✿)",
       "set": [
         {
@@ -1601,6 +1626,7 @@
     },
     {
       "title": "Scathing Report",
+      "catalogNumber": "BTX-F-037",
       "creator": "ペンスキー",
       "set": [
         {
@@ -1687,6 +1713,7 @@
     },
     {
       "title": "The Devotion of Mastermind X",
+      "catalogNumber": "BTX-F-021",
       "creator": "Lapras-hst@パーソン",
       "set": [
         {
@@ -1769,6 +1796,7 @@
     },
     {
       "title": "Unrivaled ★ Little Sister",
+      "catalogNumber": "BTX-F-017",
       "creator": "KM(キャクホンカミナライ)",
       "set": [
         {
@@ -1840,6 +1868,7 @@
     },
     {
       "title": "Script Maker",
+      "catalogNumber": "BTX-F-004",
       "creator": "Lapras-hst@パーソン",
       "set": [
         {
@@ -1906,6 +1935,7 @@
     },
     {
       "title": "Everyone Gathers to Bully the Tofu-Minded",
+      "catalogNumber": "BTX-F-014",
       "creator": "Lapras-hst@パーソン",
       "set": [
         {
@@ -1972,6 +2002,7 @@
     },
     {
       "title": "KILL BOSS: The Looper",
+      "catalogNumber": "BTX-F-003",
       "creator": "Ryo.Shin.",
       "set": [
         {
@@ -2036,6 +2067,7 @@
     },
     {
       "title": "Evil Contaminated Realm",
+      "catalogNumber": "BTX-F-033",
       "creator": "ペンスキー",
       "set": [
         {
