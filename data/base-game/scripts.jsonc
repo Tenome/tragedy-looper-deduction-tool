@@ -366,7 +366,8 @@
         "blackCat": "factor",
         "richStudent": "person",
         "popIdol": "person",
-        "soldier": "person"
+        "soldier": "person",
+        "mysteryBoy": "conspiracyTheorist"
       },
       "incidents": [
         {
