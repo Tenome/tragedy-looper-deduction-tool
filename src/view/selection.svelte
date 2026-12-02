@@ -4,8 +4,11 @@
 	/** Cell identity and store are optional: without them the cell is not persisted. */
 	export let id: string | undefined = undefined;
 	export let marks: PlayerAidStore | undefined = undefined;
+	/** What this cell is about, e.g. "Nurse – Friend", for screen readers. */
+	export let label = '';
 
 	const states = [' ', '❓', '⭕', '❌'];
+	const stateNames = ['not marked', 'unsure', 'yes', 'no'];
 	let localState = 0;
 
 	$: currentState = id && marks ? ($marks?.[id] ?? 0) : localState;
@@ -20,7 +23,11 @@
 	}
 </script>
 
-<button class="click hide-on-print" on:click={() => next()}>
+<button
+	class="click hide-on-print"
+	aria-label="{label ? label + ': ' : ''}{stateNames[currentState]}"
+	on:click={() => next()}
+>
 	<div>
 		{states[currentState]}
 	</div>

@@ -24,12 +24,35 @@
   import { base } from '$app/paths';
   import { enableTranslationUi } from '../+layout.svelte';
   import { generateUrl, getParams } from '../../zipQueryHelper';
+  import { createTrackerStore, playerAidKey, type TrackerStore } from '../../playerAidState';
 
   let searchParams: URLSearchParams | undefined;
   let table: Table | undefined;
 
+  // Loop / day tracker, kept per script like the marks
+  let tracker: TrackerStore | undefined;
+  let trackerKey: string | undefined;
+  $: if (tragedySet && cast && incidents && specialRules) {
+    const key = playerAidKey({ tragedySet, cast, incidents, specialRules });
+    if (key !== trackerKey) {
+      trackerKey = key;
+      tracker = createTrackerStore(key);
+    }
+  }
+
+  // Dark mode: follows the system until the user picks one
+  let dark = false;
+  const darkStorageKey = 'tragedyLooperPlayerAidDark';
+  function toggleDark() {
+    dark = !dark;
+    window.localStorage.setItem(darkStorageKey, dark ? '1' : '0');
+  }
+
   onMount(() => {
     navigationLanguage.set(navigator.language?.split('-')[0] ?? 'en');
+
+    const savedDark = window.localStorage.getItem(darkStorageKey);
+    dark = savedDark !== null ? savedDark === '1' : window.matchMedia('(prefers-color-scheme: dark)').matches;
 
     searchParams = new URLSearchParams(document.location.search);
 
@@ -95,12 +118,30 @@
       {#if tablet}
         <li>
           <a href="?{reversedTouchTarget?.toString()}" data-sveltekit-reload>
-            {#if touchTarget}<Translation translationKey={'Compakt View'} />{:else}{$getString(
+            {#if touchTarget}<Translation translationKey={'Compact View'} />{:else}{$getString(
                 'Touch optimized View'
               )}{/if}</a
           >
         </li>
       {/if}
+      {#if tracker}
+        <li>
+          <div class="tracker">
+            <button type="button" class="secondary" aria-label={$getString('Previous Day')} on:click={() => tracker?.previousDay()}>◀</button>
+            <span>{$getString('Loop')} {$tracker?.loop} · {$getString('Day')} {$tracker?.day}</span>
+            <button type="button" class="secondary" aria-label={$getString('Next Day')} on:click={() => tracker?.nextDay()}>▶</button>
+            <button type="button" class="secondary" on:click={() => tracker?.nextLoop()}>{$getString('New loop')}</button>
+          </div>
+        </li>
+      {/if}
+      <li>
+        <button type="button" class="secondary" on:click={() => table?.undo()}>{$getString('Undo')}</button>
+      </li>
+      <li>
+        <button type="button" class="secondary" aria-pressed={dark} on:click={toggleDark}>
+          {dark ? $getString('Light mode') : $getString('Dark mode')}
+        </button>
+      </li>
       <li>
         <details class="legend">
           <summary role="button">{$getString('Legend')}</summary>
@@ -147,6 +188,8 @@
   <Table
     bind:this={table}
     {tragedySet}
+    {tracker}
+    {dark}
     {cast}
     {incidents}
     {specialRules}
@@ -212,6 +255,18 @@
     --form-label-font-weight: var(--font-weight);
     --transition: 0.2s ease-in-out;
     --modal-overlay-backdrop-filter: blur(0.25rem);
+
+    .tracker {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      color: black;
+      white-space: nowrap;
+      button {
+        margin: 0;
+        width: auto;
+      }
+    }
 
     .legend {
       position: relative;
@@ -301,6 +356,7 @@
     }
 
     @media (max-width: 700px) {
+      position: static; /* on a phone the nav would take a quarter of the screen */
       width: 100%;
       padding: 0.4rem;
       border-right: none;

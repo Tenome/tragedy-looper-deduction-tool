@@ -806,4 +806,49 @@
     border-color: var(--pico-primary);
     --border-width: 3px;
   }
+  // Phones: a 5 column table does not fit, so show every row as a small card.
+  @media (max-width: 700px) {
+    table {
+      display: block;
+    }
+    thead {
+      display: none;
+    }
+    tbody {
+      display: block;
+    }
+    tr {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border-bottom: 1px solid var(--pico-muted-border-color);
+      padding: 0.5rem 0;
+    }
+    td {
+      display: block;
+      border: 0;
+      padding: 0.15rem 0.25rem;
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+    td:nth-child(1) {
+      font-weight: bold;
+    }
+    td:nth-child(3),
+    td:nth-child(4),
+    td:nth-child(5) {
+      grid-column: 1 / -1;
+    }
+    td:nth-child(3) {
+      font-style: italic;
+    }
+    td:nth-child(5) {
+      color: var(--pico-muted-color);
+      font-size: 0.85em;
+    }
+    td[colspan] {
+      grid-column: 1 / -1;
+      border-bottom: 3px solid var(--pico-primary);
+      padding-top: calc(2 * var(--pico-spacing));
+    }
+  }
 </style>

@@ -12,7 +12,7 @@
   import * as data from '../data';
   import { browser } from '$app/environment';
   import Translation from './translation.svelte';
-  import { createPlayerAidStore, playerAidKey } from '../playerAidState';
+  import { createPlayerAidStore, playerAidKey, type TrackerStore } from '../playerAidState';
 
   export let tragedySet: TragedySetName;
   export let cast: readonly CharacterName[];
@@ -27,6 +27,7 @@
     hlCol = col;
   }
 
+  export let dark = false;
   export let tablet = true;
   export let touchTarget = false;
 
@@ -36,6 +37,19 @@
   export function resetMarks() {
     marks.clear();
   }
+  function roleLabel(id: string, translate: (key: string) => string): string {
+    return (isRoleName(id) ? singleRolenames(id) : [])
+      .map((x) => translate(data.rolesLookup[x].name))
+      .join(' / ');
+  }
+
+  export function undo() {
+    marks.undo();
+  }
+
+  /** Optional: highlights the incident of the current day. */
+  export let tracker: TrackerStore | undefined = undefined;
+  $: today = tracker ? $tracker?.day : undefined;
 
   onMount(() => {
     layout();
@@ -59,6 +73,19 @@
 
     const newPageTemplate = document.getElementById('newPage') as HTMLTemplateElement;
     const root = document.getElementById('root') as HTMLElement;
+    const flow = document.getElementById('rules-flow') as HTMLElement | null;
+    flow?.replaceChildren();
+    if (tablet && narrow && flow) {
+      // Phones: the rule cards flow below the matrix, in the width of the screen, instead of being
+      // squeezed into the (horizontally scrolling) grid.
+      [3, 2, 1].forEach((x) => document.getElementById(`rest-${x}`)?.replaceChildren());
+      Array.from(tragedyRulesTemplate.content.children)
+        .concat(Array.from(incidentTemplate.content.children))
+        .concat(Array.from(roleTemplate.content.children))
+        .filter((x) => x.tagName != 'DIV')
+        .forEach((card) => flow.appendChild(card.cloneNode(true)));
+      return;
+    }
     if (tablet) {
       const containers: HTMLElement[] = [3, 2, 1]
         .map((x) => `rest-${x}`)
@@ -498,6 +525,7 @@
   class="root"
   class:touchTarget
   class:tablet
+  class:dark
   id="root"
   style=" scrollbar-gutter: stable both-edges;"
 >
@@ -611,6 +639,7 @@
       <div
         class="vertical-header incident"
         class:hl={hlCol === `incident:${i.day}`}
+        class:today={today === i.day}
         style="grid-area: incident-header-{i.day};"
       >
         <Translation translationKey={i.name} /><br />
@@ -618,6 +647,7 @@
       <div
         class="vertical-header incident"
         class:hl={hlCol === `incident:${i.day}`}
+        class:today={today === i.day}
         style="grid-area: incident-day-{i.day};"
       >
         {i.day}
@@ -645,17 +675,26 @@
           on:pointerenter={() => highlight(ci.id, `role:${ri.id}`)}
           style="grid-area: role-char-{cssesc(ri.id)}-{cssesc(ci.id)};"
         >
-          <Selection id="role:{ri.id}:{ci.id}" {marks} />
+          <Selection
+            id="role:{ri.id}:{ci.id}"
+            {marks}
+            label="{$getString(ci.name)} – {roleLabel(ri.id, $getString)}"
+          />
         </div>
       {/each}
       {#each ince as ri}
         <div
           class="incident-char"
           class:hl={hlChar === ci.id || hlCol === `incident:${ri.day}`}
+          class:today={today === ri.day}
           on:pointerenter={() => highlight(ci.id, `incident:${ri.day}`)}
           style="grid-area: incdent-char-{ri.day}-{cssesc(ci.id)};"
         >
-          <Selection id="incident:{ri.day}:{ci.id}" {marks} />
+          <Selection
+            id="incident:{ri.day}:{ci.id}"
+            {marks}
+            label="{$getString(ci.name)} – {$getString(ri.name)} ({$getString('Day')} {ri.day})"
+          />
         </div>
       {/each}
     {/each}
@@ -705,6 +744,8 @@
 		/> -->
   </div>
 </div>
+
+<div id="rules-flow" class="rules-flow"></div>
 
 <template id="newPage">
   <div class="page overflow"></div>
@@ -857,6 +898,9 @@
         width: max-content !important;
         min-width: 100% !important;
       }
+      .rules {
+        max-width: 16rem;
+      }
     }
   }
 
@@ -927,6 +971,49 @@
 
   .rules {
     max-width: var(--rule-width);
+  }
+
+  /* the incident column of the day the group is currently on */
+  .today {
+    outline: 3px solid #e53935;
+    outline-offset: -3px;
+  }
+  /* Dark mode. Printing always uses the light colors. */
+  @media screen {
+    .root.dark {
+      --background: #14181f;
+      --table-background: #14181f;
+      --color: #e8e8e8;
+      --character-background-color-light: #3b2c25;
+      --incident-background-color-light: #4a3a2c;
+      --role-background-color: #3d1a04;
+      --character-background-color: #8a4118;
+      --incident-background-color: #c47e55;
+      --plot-sub-background-color: #5a8aa0;
+      --plot-main-background-color: #124f63;
+      color: var(--color);
+      background: var(--background);
+
+      :global(.page) {
+        background: var(--background);
+      }
+      :global(article) {
+        background: #1d232d;
+        color: var(--color);
+      }
+    }
+  }
+
+  .rules-flow {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+    gap: 4px;
+    margin: 4px;
+
+    :global(article) {
+      width: auto;
+      min-width: 0;
+    }
   }
 
   .hl {
