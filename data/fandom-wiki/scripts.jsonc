@@ -8340,7 +8340,7 @@
             ],
             "translator": "Claude (machine translation, unreviewed)",
             "specialRules": [
-                "After the Protagonist Ability Phase each day, an extra Incident Phase is inserted. The incident of every extra Incident Phase is fixed to Portent, and these incidents are also assigned culprits as normal when the script is made. If the Portent incident occurs that day, all characters gain the Obstinate ability until the end of that Loop's turn. After this Incident Phase, the game proceeds to the normal Incident Phase.",
+                "After the Protagonist Ability Phase each day, an extra Incident Phase is inserted. The incident of every extra Incident Phase is fixed to Portent, and these incidents are also assigned culprits as normal when the script is made. If the Portent incident occurs that day, all characters gain the Obstinate ability until the end of that turn. After this Incident Phase, the game proceeds to the normal Incident Phase.",
                 "The Mastermind cannot use Action Cards."
             ]
         },
@@ -8446,7 +8446,7 @@
             "description": "A script in which two different worlds (Light and Dark, switched by the parity of the Extra Gauge) each use their own full set of plots and Role assignment. Difficulty on Sangeki: Special.",
             "translator": "Claude (machine translation, unreviewed)",
             "specialRules": [
-                "The Light World and the Dark World each use their own \"no overlap\" Role assignment (UNSURE, see notes).",
+                "The Light World and the Dark World each use their own \"no overlap\" Role assignment.",
                 "In the Final Guess the Protagonists must guess all Roles of both the Light World and the Dark World.",
                 "Abilities that trigger at the start of a Loop look at the situation at the end of the previous Loop.",
                 "There is no Godly Being and no Transfer Student.",
@@ -11095,7 +11095,8 @@
             "translator": "Claude (machine translation, unreviewed)",
             "specialRules": [
                 "On Day 1 of every loop, the Mastermind must place fixed Action Cards on fixed targets exactly as the script prescribes, identical in every loop.",
-                "The Little Sister starts in the Hospital."
+                "The Little Sister starts in the Hospital.",
+                "The script uses the unofficial character Uploader."
             ]
         },
         {
@@ -11838,7 +11839,7 @@
             "specialRules": [
                 "The script may use the unofficial characters Sennin and Uploader.",
                 "The script uses the Faraway rule.",
-                "Only the boards and areas other than the locations of the Office Worker, the Patient and the Uploader are hidden from the Protagonists, including the counters and Action Cards placed on them. If a Character card or board is not shown to the Protagonists, they cannot choose it as the target of an Action Card. It still exists, and the Mastermind makes declarations about it as usual if needed (for example Puppet Refusal, Friend, Closed Circle, etc.).",
+                "Only the boards and areas other than the locations of the Office Worker, the Patient and the Uploader are hidden from the Protagonists, including the counters and Action Cards placed on them. If a Character card or board is not shown to the Protagonists, they cannot choose it as the target of an Action Card. It still exists, and the Mastermind makes declarations about it as usual if needed (for example Marionette's Goodwill Refusal, Friend, Closed Circle, etc.).",
                 "In the Ability Phase, if the Protagonists' first declaration of a given Goodwill ability or trait is illegal, the Mastermind does not say that the declaration is illegal. Instead the Mastermind does nothing; they may declare a refusal (or not), and no effect occurs. The ability or trait the Protagonists declared still has its use count consumed (even if that ability or trait does not actually exist, it still counts as used this turn), and it cannot be declared again this turn. Afterwards, the Protagonists cannot declare that same ability or trait again in this phase.",
                 "The Mastermind strictly places fixed Action Cards in order on fixed targets exactly as the script prescribes, and this is the same in every Loop. If the prescribed Action Card is not in hand, or the target Character is dead / not on the board / already has a Mastermind Action Card, or the target is forbidden by the rules, or in any other case where the card cannot be placed under the general rules, that card is not played instead and the Mastermind plays one card fewer this turn. The Mastermind may play fewer than 3 Action Cards in the Action Phase.",
                 "Once-per-Loop Action Cards the Mastermind has used are not placed face-up in front of the Mastermind but returned to the Mastermind's hand; they still cannot be used again in the same Loop."
