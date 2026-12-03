@@ -164,18 +164,61 @@ export function checkScriptRules(script: LooseScript): RuleIssue[] {
     }
   }
 
-  const count = (roles: string[]) =>
-    castRoles.filter((c) => roles.includes(c.role) || roles.join('|') === c.role).length;
+  // Which requirement slots a cast member can fill. A plain role fills the slot of that role (or an
+  // "a|b" slot that lists it). A dual role of the cast ("a|b") fills its own slot and the plain slot
+  // of either role, because the character has that role in one of the worlds. A plain "person" may
+  // fill a slot like person|serialKiller, but there can be any number of them, so they need not.
+  const slotsOf = (role: string): string[] =>
+    [...requirements.entries()]
+      .filter(([key, req]) => {
+        if (key === role) return true;
+        if (role.includes('|')) return !key.includes('|') && role.split('|').includes(key);
+        return req.alternatives.includes(role);
+      })
+      .map(([key]) => key);
+  const members = castRoles
+    .map((c) => ({ slots: slotsOf(c.role), optional: c.role === 'person' }))
+    .filter((m) => m.slots.length > 0);
+  const slotKeys = [...requirements.keys()];
+  // Every member that can fill a slot has to fill one (otherwise the plots get too many of that
+  // role), and every slot needs its minimum.
+  const feasible = (() => {
+    const used = new Map<string, number>(slotKeys.map((k) => [k, 0]));
+    const assign = (i: number): boolean => {
+      if (i === members.length) {
+        return slotKeys.every((k) => used.get(k)! >= requirements.get(k)!.min);
+      }
+      if (members[i].optional && assign(i + 1)) return true;
+      for (const slot of members[i].slots) {
+        if (used.get(slot)! >= requirements.get(slot)!.max) continue;
+        used.set(slot, used.get(slot)! + 1);
+        const ok = assign(i + 1);
+        used.set(slot, used.get(slot)! - 1);
+        if (ok) return true;
+      }
+      return false;
+    };
+    return assign(0);
+  })();
+  const count = (key: string) => castRoles.filter((c) => slotsOf(c.role).includes(key)).length;
   const required = new Set<string>();
-  for (const [key, req] of requirements) {
+  for (const req of requirements.values()) {
     req.alternatives.forEach((a) => required.add(a));
-    const n = count(req.alternatives);
-    if (n < req.min || n > req.max) {
+  }
+  if (!feasible) {
+    let reported = false;
+    for (const [key, req] of requirements) {
+      const n = count(key);
+      if (n >= req.min && n <= req.max) continue;
+      reported = true;
       add(
         'error',
         'role-count',
         `Plots require ${req.min === req.max ? req.min : `${req.min}-${req.max}`}x ${key}, the cast has ${n}.`
       );
+    }
+    if (!reported) {
+      add('error', 'role-count', 'The roles of the cast do not fit what the plots require.');
     }
   }
 

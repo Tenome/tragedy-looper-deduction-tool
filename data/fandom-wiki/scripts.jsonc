@@ -13630,6 +13630,707 @@
             "specialRules": [
                 "The Mastermind places fixed Action Cards on fixed targets as the script prescribes, and this is the same in every Loop."
             ]
+        },
+        {
+            "title": "The Sound of a Flute Flying Towards Heaven",
+            "creator": "Choconut",
+            "catalogNumber": "AHR-F-001",
+            "tragedySet": "anotherHorizonR",
+            "daysPerLoop": 4,
+            "mainPlot": [
+                "intoNothingness"
+            ],
+            "subPlots": [
+                "plaguebringer",
+                "hysteriaVirus"
+            ],
+            "cast": {
+                "uploader": "piedPiper|gossip",
+                "sennin": [
+                    "conspiracyTheorist",
+                    {
+                        "Paranoia Limit": 0
+                    }
+                ],
+                "sectFounder": "brain",
+                "popIdol": "gossip",
+                "ai": "obstinate",
+                "boyStudent": "fragment",
+                "classRep": "marionetteAHR"
+            },
+            "incidents": [
+                {
+                    "day": 1,
+                    "incident": "lastWill",
+                    "culprit": "sennin"
+                },
+                {
+                    "day": 2,
+                    "incident": "lastWill",
+                    "culprit": "boyStudent"
+                },
+                {
+                    "day": 3,
+                    "incident": "dimensionalDistortion",
+                    "culprit": "ai"
+                },
+                {
+                    "day": 4,
+                    "incident": "phantasmalIncident",
+                    "culprit": "sectFounder"
+                }
+            ],
+            "specialRules": [
+                "The Mastermind can only play cards on characters specified by the Script. There is no Final Guess.",
+                "The Sennin starts in the Hospital."
+            ]
+        },
+        {
+            "title": "The Three Wishes of the Otherworldly Visitor",
+            "creator": "α聆弦",
+            "catalogNumber": "AHR-F-003",
+            "tragedySet": "anotherHorizonR",
+            "daysPerLoop": 4,
+            "mainPlot": [
+                "dimensionalMerger"
+            ],
+            "subPlots": [
+                "throughLookingGlass",
+                "puppeteersStrings"
+            ],
+            "cast": {
+                "transferStudent": [
+                    "shifter",
+                    {
+                        "enters on day": 4
+                    }
+                ],
+                "youngGirl": "alice",
+                "girlStudent": "person|serialKiller",
+                "ai": "storyteller",
+                "officeWorker": "fragment",
+                "patient": "fragment",
+                "alien": "gossip",
+                "blackCat": "conspiracyTheorist|serialKiller",
+                "scientist": "person"
+            },
+            "incidents": [
+                {
+                    "day": 1,
+                    "incident": "dimensionalPerversion",
+                    "culprit": "ai"
+                },
+                {
+                    "day": 3,
+                    "incident": "dimensionalDistortion",
+                    "culprit": "youngGirl"
+                },
+                {
+                    "day": 4,
+                    "incident": "crimePassion",
+                    "culprit": "transferStudent"
+                }
+            ],
+            "specialRules": [
+                "Mastermind cannot use Horizontal Movement or Goodwill +1."
+            ]
+        },
+        {
+            "title": "Wandering in the Dimensional Rift",
+            "creator": "α聆弦",
+            "catalogNumber": "AHR-F-004",
+            "tragedySet": "anotherHorizonR",
+            "daysPerLoop": 4,
+            "mainPlot": [
+                "forbiddenFuture"
+            ],
+            "subPlots": [
+                "puppeteersStrings",
+                "unspeakableHorrors"
+            ],
+            "cast": {
+                "patient": "storyteller",
+                "scientist": "conspiracyTheorist|obstinate",
+                "boss": [
+                    "person|serialKiller",
+                    {
+                        "Turf": "Hospital"
+                    }
+                ],
+                "popIdol": "person",
+                "teacher": "marionetteAHR",
+                "classRep": "gossip",
+                "transferStudent": [
+                    "obstinate|keyPerson",
+                    {
+                        "enters on day": 3
+                    }
+                ],
+                "henchman": "fragment",
+                "godlyBeing": [
+                    "person",
+                    {
+                        "enters on loop": 3
+                    }
+                ]
+            },
+            "incidents": [
+                {
+                    "day": 1,
+                    "incident": "phantasmalIncident",
+                    "culprit": "henchman"
+                },
+                {
+                    "day": 2,
+                    "incident": "dimensionalFracture",
+                    "culprit": "scientist"
+                },
+                {
+                    "day": 3,
+                    "incident": "hospitalIncident",
+                    "culprit": "transferStudent"
+                },
+                {
+                    "day": 4,
+                    "incident": "crimePassion",
+                    "culprit": "classRep"
+                }
+            ],
+            "specialRules": [
+                "1. The Mastermind cannot use \"Forbid Goodwill.\"",
+                "2. The Protagonists cannot use \"Hope +1\" on Day 1 of each Loop."
+            ]
+        },
+        {
+            "title": "Petting a Cat Sent me to Another Dimension",
+            "creator": "α聆弦",
+            "catalogNumber": "AHR-F-005",
+            "tragedySet": "anotherHorizonR",
+            "daysPerLoop": 4,
+            "mainPlot": [
+                "motherGooseMystery"
+            ],
+            "subPlots": [
+                "plaguebringer",
+                "jekyllHyde"
+            ],
+            "cast": {
+                "uploader": "piedPiper|gossip",
+                "nurse": "marionetteAHR",
+                "scientist": "marionetteAHR",
+                "blackCat": "person",
+                "journalist": "person",
+                "informer": "storyteller",
+                "transferStudent": [
+                    "keyPerson|brain",
+                    {
+                        "enters on day": 3
+                    }
+                ]
+            },
+            "incidents": [
+                {
+                    "day": 1,
+                    "incident": "seepingDaylight",
+                    "culprit": "transferStudent"
+                },
+                {
+                    "day": 2,
+                    "incident": "murkDespair",
+                    "culprit": "informer"
+                },
+                {
+                    "day": 3,
+                    "incident": "dimensionalDistortion",
+                    "culprit": "uploader"
+                },
+                {
+                    "day": 4,
+                    "incident": "crimePassion",
+                    "culprit": "scientist"
+                }
+            ],
+            "specialRules": [
+                "The Mastermind cannot use \"Forbid Goodwill.\" During the Protagonists' Ability phase, the Leader can move the Black Cat to any board."
+            ]
+        },
+        {
+            "title": "The Surviving Oracle",
+            "creator": "α聆弦",
+            "catalogNumber": "AHR-F-006",
+            "tragedySet": "anotherHorizonR",
+            "daysPerLoop": 4,
+            "mainPlot": [
+                "fairyTaleMurderer"
+            ],
+            "subPlots": [
+                "jekyllHyde",
+                "unspeakableHorrors"
+            ],
+            "cast": {
+                "officeWorker": "lullaby",
+                "copycat": "keyPerson|brain",
+                "partTimer": "conspiracyTheorist|obstinate",
+                "transferStudent": [
+                    "keyPerson|brain",
+                    {
+                        "enters on day": 4
+                    }
+                ],
+                "nurse": "marionetteAHR",
+                "patient": "keyPerson",
+                "sacredTree": "gossip",
+                "blackCat": "brain"
+            },
+            "incidents": [
+                {
+                    "day": 1,
+                    "incident": "dimensionalDistortion",
+                    "culprit": "copycat"
+                },
+                {
+                    "day": 2,
+                    "incident": "dimensionalDistortion",
+                    "culprit": "patient"
+                },
+                {
+                    "day": 3,
+                    "incident": "dimensionalDistortion",
+                    "culprit": "partTimer"
+                },
+                {
+                    "day": 4,
+                    "incident": "dimensionalDistortion",
+                    "culprit": "transferStudent"
+                }
+            ],
+            "specialRules": [
+                "The Mastermind cannot use any Action cards."
+            ]
+        },
+        {
+            "title": "A Blood-Soaked Fairy Tale Fraught with Danger",
+            "creator": "α聆弦",
+            "catalogNumber": "AHR-F-007",
+            "tragedySet": "anotherHorizonR",
+            "daysPerLoop": 5,
+            "mainPlot": [
+                "fairyTaleMurderer"
+            ],
+            "subPlots": [
+                "jekyllHyde",
+                "hysteriaVirus"
+            ],
+            "cast": {
+                "mysteryBoy": "shifter",
+                "transferStudent": [
+                    "fragment",
+                    {
+                        "enters on day": 4
+                    }
+                ],
+                "sectFounder": "lullaby",
+                "littleSister": "keyPerson",
+                "sacredTree": "keyPerson|brain",
+                "illusion": "person",
+                "boss": [
+                    "brain",
+                    {
+                        "Turf": "Hospital"
+                    }
+                ],
+                "partTimer": "marionetteAHR",
+                "doctor": "gossip",
+                "uploader": "conspiracyTheorist"
+            },
+            "incidents": [
+                {
+                    "day": 1,
+                    "incident": "dimensionalDistortion",
+                    "culprit": "sacredTree"
+                },
+                {
+                    "day": 2,
+                    "incident": "hospitalIncident",
+                    "culprit": "doctor"
+                },
+                {
+                    "day": 3,
+                    "incident": "murkDespair",
+                    "culprit": "littleSister"
+                },
+                {
+                    "day": 4,
+                    "incident": "dimensionalPerversion",
+                    "culprit": "uploader"
+                },
+                {
+                    "day": 5,
+                    "incident": "singularity",
+                    "culprit": "partTimer"
+                }
+            ],
+            "specialRules": [
+                "The Mastermind cannot use Action cards. There is no Final Guess."
+            ]
+        },
+        {
+            "title": "I don’t believe in emotions. But, I can believe in despair.",
+            "creator": "ぶー太郎",
+            "catalogNumber": "AHR-F-009",
+            "tragedySet": "anotherHorizonR",
+            "daysPerLoop": 5,
+            "mainPlot": [
+                "forbiddenFuture"
+            ],
+            "subPlots": [
+                "puppeteersStrings",
+                "crossingWorldLines"
+            ],
+            "cast": {
+                "classRep": "storyteller",
+                "transferStudent": [
+                    "obstinate|keyPerson",
+                    {
+                        "enters on day": 1
+                    }
+                ],
+                "teacher": "marionetteAHR",
+                "godlyBeing": [
+                    "fragment",
+                    {
+                        "enters on loop": 3
+                    }
+                ],
+                "alien": "gossip",
+                "journalist": "person",
+                "informer": "person",
+                "ai": "conspiracyTheorist",
+                "nurse": "person|serialKiller"
+            },
+            "incidents": [
+                {
+                    "day": 1,
+                    "incident": "dimensionalDistortion",
+                    "culprit": "godlyBeing"
+                },
+                {
+                    "day": 2,
+                    "incident": "crimePassion",
+                    "culprit": "transferStudent"
+                },
+                {
+                    "day": 3,
+                    "incident": "murkDespair",
+                    "culprit": "nurse"
+                },
+                {
+                    "day": 4,
+                    "incident": "leftBehind",
+                    "culprit": "teacher"
+                },
+                {
+                    "day": 5,
+                    "incident": "crimePassion",
+                    "culprit": "alien"
+                }
+            ]
+        },
+        {
+            "title": "Fragments are everywhere",
+            "creator": "ペンスキー",
+            "catalogNumber": "AHR-F-010",
+            "tragedySet": "anotherHorizonR",
+            "daysPerLoop": 1,
+            "mainPlot": [
+                "dimensionalMerger"
+            ],
+            "subPlots": [
+                "puppeteersStrings",
+                "hysteriaVirus"
+            ],
+            "cast": {
+                "metaworldDenizen": "shifter",
+                "sacredTree": "fragment",
+                "soldier": "person",
+                "nurse": "gossip",
+                "doctor": "fragment",
+                "journalist": "person|serialKiller",
+                "copycat": "fragment",
+                "youngGirl": "conspiracyTheorist",
+                "boyStudent": "fragment",
+                "transferStudent": [
+                    "storyteller",
+                    {
+                        "enters on day": 1
+                    }
+                ]
+            },
+            "incidents": [
+                {
+                    "day": 1,
+                    "incident": "leftBehind",
+                    "culprit": "youngGirl"
+                }
+            ],
+            "specialRules": [
+                "The Mastermind cannot use Movement Actions, and can only place one Action per day. At the start of each loop, the Leader decides the EX Gauge value."
+            ]
+        },
+        {
+            "title": "How can a fairytale have despair?",
+            "creator": "清尘",
+            "catalogNumber": "AHR-F-011",
+            "tragedySet": "anotherHorizonR",
+            "daysPerLoop": 3,
+            "mainPlot": [
+                "fairyTaleMurderer"
+            ],
+            "subPlots": [
+                "jekyllHyde",
+                "unspeakableHorrors"
+            ],
+            "cast": {
+                "godlyBeing": [
+                    "keyPerson|brain",
+                    {
+                        "enters on loop": 4
+                    }
+                ],
+                "mysteryBoy": "shifter",
+                "transferStudent": [
+                    "marionetteAHR",
+                    {
+                        "enters on day": 3
+                    }
+                ],
+                "ai": "brain",
+                "scientist": "keyPerson|brain",
+                "copycat": "keyPerson|brain",
+                "sennin": [
+                    "lullaby",
+                    {
+                        "Paranoia Limit": 999
+                    }
+                ],
+                "officeWorker": "person",
+                "richStudent": "conspiracyTheorist|obstinate",
+                "blackCat": "gossip"
+            },
+            "incidents": [
+                {
+                    "day": 1,
+                    "incident": "murkDespair",
+                    "culprit": "sennin"
+                },
+                {
+                    "day": 2,
+                    "incident": "dimensionalDistortion",
+                    "culprit": "richStudent"
+                },
+                {
+                    "day": 3,
+                    "incident": "lastWill",
+                    "culprit": "mysteryBoy"
+                }
+            ],
+            "specialRules": [
+                "1. Before each Loop, the Leader can choose one character to place a Goodwill or Paranoia token on.",
+                "2. The target of \"The Murk of Despair\" is decided by the Leader.",
+                "3. The A.I. is Immortal.",
+                "4. The Mastermind's Action cards are fixed."
+            ]
+        },
+        {
+            "title": "Operation Skuld",
+            "creator": "のば@頭くるるーん勢",
+            "source": "https://sangeki.boardgame.work/scenario/173",
+            "catalogNumber": "AHR-F-021",
+            "tragedySet": "anotherHorizonR",
+            "daysPerLoop": 5,
+            "mainPlot": [
+                "forbiddenFuture"
+            ],
+            "subPlots": [
+                "throughLookingGlass",
+                "unspeakableHorrors"
+            ],
+            "cast": {
+                "boyStudent": "storyteller",
+                "girlStudent": "person",
+                "youngGirl": "conspiracyTheorist|serialKiller",
+                "scientist": "obstinate|keyPerson",
+                "officeWorker": "person",
+                "boss": [
+                    "conspiracyTheorist|obstinate",
+                    {
+                        "Turf": "School"
+                    }
+                ],
+                "partTimer": "marionetteAHR",
+                "informer": "gossip",
+                "transferStudent": [
+                    "alice",
+                    {
+                        "enters on day": 1
+                    }
+                ]
+            },
+            "incidents": [
+                {
+                    "day": 1,
+                    "incident": "leftBehind",
+                    "culprit": "girlStudent"
+                },
+                {
+                    "day": 2,
+                    "incident": "dimensionalDistortion",
+                    "culprit": "scientist"
+                },
+                {
+                    "day": 3,
+                    "incident": "lastWill",
+                    "culprit": "partTimer"
+                },
+                {
+                    "day": 4,
+                    "incident": "dimensionalDistortion",
+                    "culprit": "transferStudent"
+                },
+                {
+                    "day": 5,
+                    "incident": "crimePassion",
+                    "culprit": "boss"
+                }
+            ],
+            "story": "Change the outcome without changing the confirmed past.\nThat is the only way to reach Steins;Gate. Good luck.\nEl Psy Kongroo.\n\nAs you can see, this is based on Steins;Gate.\nScientist = Okabe\nGirl Student = Mayuri\nBoy Student = Daru\nTransfer Student = Kurisu\nYoung Girl = Nae\nOffice Worker = Mr. Braun\nInformer = Kiryu\nPart-Timer = Suzuha\nBoss = Nakabachi\nLeft Behind: Mayuri drops the Metal Upa.\nDimensional Distortion (Day 2): to the alpha world line.\nLast Will: \"I failed, I failed...\" (etc.)\nDimensional Distortion (Day 4): from the alpha to the beta world line.\nCrime of Passion: Nakabachi stabs Kurisu.\nIf the Protagonists recognize the source material, they will probably be delighted if you stage the Incidents to follow the original.\nDo not forget that the Young Girl is a Serial Killer in the back world, so killing the Scientist in the back world ends the Loop.",
+            "mastermindHints": "Basically the Mastermind wins unless the Protagonists follow the winning sequence; if they do follow it, the Mastermind generally cannot win.\nThe Dimensional Distortion will almost certainly happen twice.\nThere is no way to kill the Obstinate in the front world.\nThe back world has a Serial Killer, but the culprit of the Dimensional Distortion is Alice, so if she is killed the Loop is lost.\nIf the EX Gauge ends at 2, the Mastermind wins through The Forbidden Future; if it looks like reaching 3 or more, the Protagonists die through Unspeakable Horrors.\nIf the Protagonists put Goodwill and Hope on the Scientist and end the Loop with the EX Gauge at 1, the Mastermind loses. Once the source material is recognized, keep placing Forbid Paranoia on the Scientist.\nEven then, the Mastermind can still win by killing the Scientist with the back-world Serial Killer, or by killing the Transfer Student (Alice) with the Crime of Passion on Day 5, so aim for one of those. In the front world, it is recommended to keep placing Paranoia on the Boss with the Conspiracy Theorist.",
+            "description": "The rules of Another Horizon are difficult, so the difficulty of this script was lowered as far as possible! If you want a difficulty of 2 stars, play it with 5 Loops.",
+            "translator": "Claude (machine translation, unreviewed)",
+            "specialRules": [
+                "The Mastermind cannot use Forbid Goodwill.",
+                "The Scientist starts the script with 1 Intrigue counter."
+            ]
+        },
+        {
+            "title": "The Entrance to Fairy Tales Is…",
+            "creator": "弾濫",
+            "source": "https://sangeki.boardgame.work/scenario/148",
+            "catalogNumber": "AHR-F-022",
+            "tragedySet": "anotherHorizonR",
+            "daysPerLoop": 5,
+            "mainPlot": [
+                "fairyTaleMurderer"
+            ],
+            "subPlots": [
+                "plaguebringer",
+                "puppeteersStrings"
+            ],
+            "cast": {
+                "richStudent": "person",
+                "transferStudent": [
+                    "piedPiper|gossip",
+                    {
+                        "enters on day": 2
+                    }
+                ],
+                "metaworldDenizen": "lullaby",
+                "alien": "brain",
+                "sacredTree": "gossip",
+                "godlyBeing": [
+                    "person|serialKiller",
+                    {
+                        "enters on loop": 2
+                    }
+                ],
+                "popIdol": "fragment",
+                "journalist": "person",
+                "partTimer": "keyPerson",
+                "doctor": "person"
+            },
+            "incidents": [
+                {
+                    "day": 1,
+                    "incident": "dimensionalPerversion",
+                    "culprit": "metaworldDenizen"
+                },
+                {
+                    "day": 4,
+                    "incident": "crimePassion",
+                    "culprit": "popIdol"
+                },
+                {
+                    "day": 5,
+                    "incident": "lastWill",
+                    "culprit": "partTimer"
+                }
+            ],
+            "story": "I didn't think about it much...",
+            "mastermindHints": "On Loop 1, Day 1, if the Metaworld Denizen and the Alien are not moved, place Goodwill on the Metaworld Denizen with the Gossip effect, Paranoia with the Lullaby effect, and Intrigue with the Brain (placing an extra Intrigue +1 on the Metaworld Denizen hides the Brain and covers for the Metaworld Denizen being moved).\nThen the Metaworld Denizen's text makes it misfire: it places a Despair or Hope counter on the Sacred Tree (a Gossip). Because the Sacred Tree becomes the target of the Lullaby's Goodwill ability, it dies, and placing Despair through the Gossip effect lets you kill the Protagonists in the End Phase.\nFrom Loop 2 on, the Metaworld Denizen can be taken care of by moving it horizontally, so now let the Pied Piper run wild. The Metaworld Denizen can place Goodwill by itself, and with a target dying it is easy to create a \"corpse with a Despair counter\" and slip into the back world.\nNext, the Part-Timer dies with 3 counters, and the Dimensional Perversion on Day 1 can be placed outside the same area, so you can place Intrigue on the Part-Timer and kill it (the Dimensional Perversion itself is easily stopped, but Intrigue +1 also works).\nThe Alien is a Brain plus Puppeteer's Strings, so with 4 Goodwill on it you can place Intrigue on someone, kill them and return to the front world.\nOn top of this, you can also aim for the Key Person's Last Will and the Crime of Passion, so escaping the Loop will be a very tough road.\nHowever, four of the seven characters with roles stand out greatly, so you must hide the remaining three. One of them is the Key Person, so if the Protagonists try to stop the Pied Piper, you need to build that into your plan to prevent it.\nThe other two are the back-world Serial Killer and the Fragment, which are very easy to expose.\nFurthermore, the rules themselves are found out early: by around Loop 2, Y and X1 will be known and X2 will be down to three options. Whether you can fully hide the back-world Serial Killer and the Fragment from that point is the core of this script.",
+            "description": "Although its impact is strong, its difficulty is not that high for experienced players (it was said to be a 5 including the AHR adjustment). It may be a good first step for Masterminds who want to try AHR (aside from the official scripts), or a script for Protagonists to get used to AHR.",
+            "translator": "Claude (machine translation, unreviewed)",
+            "specialRules": [
+                "None."
+            ]
+        },
+        {
+            "title": "Fleeting Humans",
+            "creator": "弾濫",
+            "source": "https://sangeki.boardgame.work/scenario/193",
+            "catalogNumber": "AHR-F-026",
+            "tragedySet": "anotherHorizonR",
+            "daysPerLoop": 5,
+            "mainPlot": [
+                "forbiddenFuture"
+            ],
+            "subPlots": [
+                "throughLookingGlass",
+                "unspeakableHorrors"
+            ],
+            "cast": {
+                "classRep": "person",
+                "transferStudent": [
+                    "alice",
+                    {
+                        "enters on day": 2
+                    }
+                ],
+                "youngGirl": "conspiracyTheorist|serialKiller",
+                "illusion": "conspiracyTheorist|obstinate",
+                "metaworldDenizen": "storyteller",
+                "popIdol": "marionetteAHR",
+                "journalist": "gossip",
+                "doctor": "obstinate|keyPerson",
+                "soldier": "person"
+            },
+            "incidents": [
+                {
+                    "day": 2,
+                    "incident": "leftBehind",
+                    "culprit": "doctor"
+                },
+                {
+                    "day": 3,
+                    "incident": "murkDespair",
+                    "culprit": "soldier"
+                },
+                {
+                    "day": 4,
+                    "incident": "crimePassion",
+                    "culprit": "classRep"
+                },
+                {
+                    "day": 5,
+                    "incident": "dimensionalFracture",
+                    "culprit": "illusion"
+                }
+            ],
+            "mastermindHints": "The Pop Idol rarely has Goodwill used on her, and even when she does, there is little need to refuse, so the Marionette is easy to hide. The Metaworld Denizen rarely gets to use the Storyteller ability and the Journalist rarely needs to use the Gossip ability, so those roles are easy to hide. As for the Main Plot, as long as the Doctor's Obstinate/Key Person is hidden, you can disguise it as either Mother Goose Mystery or Dimensional Merger (if the Shifter candidate or the Fragment candidate disappears, the possibility of Dimensional Merger vanishes), so the final battle looks favourable for the Mastermind. Even if the plots are exposed and the breakdown of roles is known, many of the characters are effectively Persons who use no effects at all, so it will be quite hard for the Protagonists to guess them.\nWays for the Mastermind to win during a Loop:\n1. Have the Class Rep or the Young Girl kill the Transfer Student.\n2. End the Loop with an even Gauge.\n3. Cause the Dimensional Fracture while the Illusion has 3 or more types of counters on it.\n4. Get the Gauge to 3 or more.\n5. Have the Class Rep or the Young Girl kill the Doctor in the back world.\nThere are plenty of options, but if the Protagonists reach the last day with the Gauge at 0, activating the Soldier will probably deal with 2, 3 and 4 and the Mastermind will lose. The Young Girl becomes a Serial Killer, so if you can get her alone with the Transfer Student or the Doctor you can win, but the Protagonists can take care of it.\nTo counter this, The Murk of Despair occurs on Day 3, so by placing a Despair counter on the Soldier with it, you can stop the Soldier from being used to survive, unless the Protagonists place a Hope counter on the Soldier.\nOther solutions: set the Gauge to 1 and have the Young Girl or the Class Rep kill the Illusion; with the Gauge at 1, place Hope on the Illusion and send it off the board; activate the Soldier before the Gauge reaches 3 while adjusting so the Loop does not end on an even Gauge; with the Gauge at 0, send the Illusion out of the game and raise the Gauge to 1 before the end of the Loop... These are hard to see but numerous, so against experienced players it may be fine to use this script with 4 Loops.\nEarly on, the Protagonists have almost no motive to raise the Gauge, so if it looks like it will stay at 0, use the Crime of Passion to create a corpse, cause Left Behind (ideally use the Illusion to increase Paranoia counters and hide the Obstinate), and end the Loop at 0 to defeat them. If you have the means, put 3 Intrigue on someone to give a feel of Into Nothingness. In the first Loop you hold Despair +1, so you can place Despair on the Soldier even without The Murk of Despair, and it also counts toward the Intrigue count.\nIf the Protagonists look like raising the Gauge by 1 midway, aim for Alice's death or the Dimensional Fracture. If they raise it by 1 at the very end, aim for Alice's death.\nAgainst Protagonists who actively trigger the Loop 1 Day 1 ability to raise the Gauge, the Storyteller will be exposed, so there is no need to make a Final Guess feint toward Into Nothingness.\nIn any case, early on it is important to kill the Transfer Student with the Crime of Passion where possible, so that the Protagonists do not notice any cause of defeat other than Alice.\nThere is also a route that places Goodwill on the Pop Idol with the Gossip and uses the Marionette effect to avoid a Gauge of 0, but the only role you can then hide is the Storyteller, so use it only when things look really difficult. Even if you can adjust the Gauge that way, if the Illusion dies or disappears you can no longer raise it a second time, so be careful.",
+            "description": "A script that depends heavily on the Gauge, although the Mastermind has few ways to increase it.",
+            "translator": "Claude (machine translation, unreviewed)",
+            "specialRules": [
+                "Remove Forbid Goodwill and Forbid Paranoia from the Mastermind's hand."
+            ]
         }
     ]
 }

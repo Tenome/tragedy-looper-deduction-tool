@@ -100,7 +100,7 @@ function nameMap(lookup: Record<string, Named>, aliases: Record<string, string> 
 const aliases = {
   characters: { 'Girl Student': 'girlStudent', 'Rich Student': 'richStudent', AI: 'ai' } as Record<string, string>,
   roles: {} as Record<string, string>,
-  plots: {} as Record<string, string>,
+  plots: { 'Jekyll and Hyd': 'jekyllHyde' } as Record<string, string>,
   incidents: {} as Record<string, string>,
 };
 
@@ -156,6 +156,28 @@ export function splitParens(cell: string): { name: string; extras: string[] } {
     })
     .trim();
   return { name, extras };
+}
+
+/** Dual role ids ("a|b") that plots ask for. */
+const dualRoleIds = [
+  ...new Set(
+    Object.values(lookups.plots).flatMap((p: any) => Object.keys(p.roles ?? {}).filter((k) => k.includes('|')))
+  ),
+];
+
+/** "Key Person/Brain", "Brain, Key Person" ... → the dual role id the site uses, if a plot defines it. */
+function dualRoleOf(cell: string): string | undefined {
+  const parts = cell.split(/[\/|,]/).map((x) => x.trim()).filter(Boolean);
+  if (parts.length !== 2) return undefined;
+  // "Gossiper" in the sheet is the Gossip role of the Plaguebringer
+  const candidates = parts.map((p) => {
+    const id = maps.roles.get(norm(p));
+    return [id, p.toLowerCase() === 'gossiper' ? 'gossip' : undefined].filter((x): x is string => !!x);
+  });
+  return dualRoleIds.find((d) => {
+    const [a, b] = d.split('|');
+    return (candidates[0].includes(a) && candidates[1].includes(b)) || (candidates[0].includes(b) && candidates[1].includes(a));
+  });
 }
 
 export function rowToScript(row: Row): Generated {
@@ -250,7 +272,7 @@ export function rowToScript(row: Row): Generated {
       else if ((m = extra.match(/^day\s*(\d+)$/i))) params['enters on day'] = Number(m[1]);
       else if ((m = extra.match(/^turf:\s*(.+)$/i)) && locationOf(m[1])) params['Turf'] = locationOf(m[1])!;
       else if ((m = extra.match(/^(?:X\s*=|Paranoia Limit:?)\s*(\d+)$/i)) && specs.includes('Paranoia Limit')) params['Paranoia Limit'] = Number(m[1]);
-      else if (locationOf(extra) && characterId === 'sennin') warn(`Cast ${n}: Sennin's start location "${extra}" cannot be written in a script (put it in the special rules)`);
+      else if (locationOf(extra) && (characterId === 'sennin' || characterId === 'henchman')) warn(`Cast ${n}: ${charName}'s start location "${extra}" cannot be written in a script (put it in the special rules)`);
       else if (locationOf(extra)) {
         if (characterId === 'boss') params['Turf'] = locationOf(extra)!;
         else err(`Cast ${n}: location "${extra}" on ${charName} has no meaning (only the Boss has a turf)`);
@@ -268,8 +290,11 @@ export function rowToScript(row: Row): Generated {
     } else {
       const { name, extras } = splitParens(roleCell);
       extras.forEach((e) => handleExtra(e, true));
-      if (/[\/|]/.test(name)) {
-        err(`Cast ${n}: role "${name}" lists alternatives, which a site script cannot express`);
+      if (/[\/|,]/.test(name)) {
+        // A character that shifts between two roles (Another Horizon R) uses the dual role id of the
+        // plot that asks for it, e.g. "keyPerson|brain".
+        roleId = dualRoleOf(name);
+        if (!roleId) err(`Cast ${n}: role "${name}" lists alternatives, which a site script cannot express`);
       } else if (name.startsWith('SEP')) {
         err(`Cast ${n}: cannot read role "${roleCell}"`);
       } else {
@@ -279,6 +304,7 @@ export function rowToScript(row: Row): Generated {
     }
     if (!roleId) continue;
     if (roleId === 'marionette' && /horizon|ahr/i.test(String(tragedyId))) roleId = 'marionetteAHR';
+    if (roleId === 'gossiper' && /horizon|ahr/i.test(String(tragedyId))) roleId = 'gossip';
     if (characterId in cast) err(`Cast ${n}: ${charName} is in the cast twice`);
 
     for (const spec of lookups.characters[characterId]?.scriptSpecified ?? []) {
