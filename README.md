@@ -1,90 +1,139 @@
-# Tragedy Looper
+# Tragedy Looper Deduction Tool
 
-[Tragedy Looper (惨劇 RoopeR)](https://boardgamegeek.com/boardgame/148319/tragedy-looper)
-is a scenario-based deduction board game where players take the roles of time loopers attempting to prevent a tragedy.
+A free web tool for [Tragedy Looper (惨劇 RoopeR)](https://boardgamegeek.com/boardgame/148319/tragedy-looper),
+the scenario-based deduction game in which the Protagonists loop through the same days to prevent a tragedy.
 
-Its fun. :)
+- Live site: <https://tragedy-looper.github.io/>
+- This fork: <https://tenome.github.io/tragedy-looper-deduction-tool/>
+- Discussion and bug reports: the [BoardGameGeek thread](https://boardgamegeek.com/thread/3066363/website-generate-script-specific-mastermind-and-pl), or a GitHub issue.
 
-## So What's this?
+## What it does
 
-This is the code for the website <https://tragedy-looper.github.io/>
-(this fork is published at <https://tenome.github.io/tragedy-looper-deduction-tool/>).
+Pick a script and the site builds the sheets you need to play it:
 
-It is a tool that generates script specific deduction matrix for the specific
-characters and a checklist for the Mastermind.
+- **Player aid** for the Protagonists: a deduction matrix for the characters in that script, with the
+  plots, roles and incidents that can appear. Your marks are saved in the browser, so an accidental reload
+  loses nothing.
+- **Mastermind aid**: a checklist and script overview for the Mastermind.
+- **Script cards**: printable character and script cards, with translated text where available.
+- **Script library**: the official Z-Man and WizKids scripts plus a large collection of fan-made scripts
+  (Fandom wiki, Sangeki, Tragedy Looper Scripts and others), searchable and filterable.
+- **Wiki pages** for every character, role, incident, plot, tragedy set and keyword.
+- **Languages**: English, German, Japanese, Traditional Chinese and Korean. Script titles, stories,
+  Mastermind hints and special rules are included in their native language when the source has them.
 
-It contains all both Z-Man and WizKids' published scripts, as well as many fan-made scripts. You can also easily make and submit your own.
+## How to use it
 
-Scripts are saved locally (unless you submit them), and can easily be shared with others.
+### Play a published script
 
-## Board Game Geek
+1. Open the **Script** page and choose a script. Use the search and filters to narrow the list.
+2. Open the script's **overview** to check its cast, plots, incidents and difficulty. The overview also shows
+   warnings if the script breaks a game rule.
+3. Open the **Player aid** (Protagonists) or **Mastermind aid** (Mastermind) and print it or use it on screen.
 
-There is also a thread on [Board Game Geek](https://boardgamegeek.com/thread/3066363/website-generate-script-specific-mastermind-and-pl) where you can discuss, (or report bugs if you don't want to create a github account).
+On phones the player aid defaults to a touch layout. Add `?print` to the URL to force the print layout.
 
-## How to add new content?
+### Build your own script
 
-This depends what you want to add.
+Use the button to create a new script on the Script page. Choose the tragedy set, plots, cast, roles and
+incidents. Your script is saved in your browser's local storage, so switching browsers or clearing site data
+removes it. You can also write a script as text in JSON format (see [Adding content](#adding-content)).
 
-### A new Script
+### Custom script lists
 
-You can go to the website and hit the button to create a new script (under choose script). Create a Script and it'll be saved in your browser's local storage (so if you switch browsers or clear your data, you won't have access to it, so be careful).
+You can group scripts into your own lists, for example "Scripts I think are good" or "Next game night".
 
-You can also write the script as text in JSON format (see below).
+1. On the Script page, use the list menu on a script to add it to a list, or to create a new list.
+2. Open the **My Lists** tab to rename a list, reorder or remove its scripts, or delete the list.
+3. Use the share link to copy a link to the list. Anyone who opens it sees your list and can use
+   **Save to my lists** to keep a copy.
 
-### Everything else
+Lists live in your browser. A shared link carries the list name and its scripts, so there is no server
+copy. To keep a list safe, keep its link.
 
-**Prerequirys:**
+### Dual roles (Another Horizon R)
 
-- npm
-- editor that supports JSON schema
+Some Another Horizon R roles switch between two roles, such as Key Person and Brain. In texts they are written
+with a bar: `:keyPerson|brain:`.
 
-Every data is stored a JSON files, and can be extended by just adding more files or extend the existing. Every Type of data resides in its own file. (`characters.json`, `incidents.json`, `plots.json`, `roles.json`, `scripts.json`, `tragedys.json`) And for every type there exists a JSON schema to validate it and enable auto completion.  The JSON schema files will be created when `npm i` is called or `npm run generate-schema`.
+## Adding content
 
-When creating new tragedy sets or scripts, you should be aware that those depend on the others.
-If you add a new incident in an `inident.json` it will only be recognized in the tragedy set after regenerationg the schemas agin (with the above commands) and change to the dev schema at the top of the file.
+Everything is stored in JSON files, so contributing needs no code. Every data type has a JSON schema that
+validates it and gives you autocomplete in an editor that supports JSON schema (for example VS Code).
 
-You can also use the github editor (hitting <kbd>.</kbd>) to have the expirience of autocomplete and validation. However in that case,
-you can't use new roles or incidents, since the schemas will not be updated.
-
-## Development
+**Prerequisites:** Node.js and npm.
 
 ```bash
-npm ci            # installs dependencies and generates schemas and data (runs `prepare`)
-npm run dev       # local dev server
-npm test          # validates all data files against their schemas, duplicate scripts and
-                  # unknown :keyword: tokens in texts
+npm ci                 # install dependencies, generate schemas and data (runs `prepare`)
+npm run dev            # local dev server
+npm run prepare        # regenerate schemas and data after changing data files
+npm test               # validate data files, duplicate scripts and :keyword: tokens in texts
 npm run check-scripts  # game rule checks for all scripts (also part of `npm test`)
-npm run check     # svelte-check / TypeScript
+npm run check          # svelte-check / TypeScript
 ```
 
-Texts in the data files can reference game concepts with `:id:` (e.g. `:paranoia:`, `:shrineMaiden:`,
-`:serialMurder:`). They are rendered as icons or styled, linked names. `npm test` fails if an id does not exist.
-Scripts are also checked against the game rules (plot role counts, incidents on valid days, culprits in the cast,
-no character as culprit of two incidents, ...) by `src/model/scriptRules.ts`. Known problems of existing scripts are listed in
-`scripts/scriptRulesBaseline.json`; `npm test` only fails for new ones. Fix a script and run
-`npx tsx scripts/checkScriptRules.ts --update-baseline` to shrink that list. The same checks are shown on the script overview page.
+After changing data files, run `npm run prepare` again. Otherwise the dev server shows stale data.
 
-After changing data files run `npm run prepare` again, otherwise the dev server shows stale data.
+### Where the data lives
 
-The script card SVGs in `static/cards/script cards/` are compressed in place with
+- `data/<set>/` holds one folder per tragedy set or collection (`base-game`, `another-horizon`, `sangeki`,
+  `fandom-wiki`, ...). Each has files for characters, incidents, plots, roles, scripts and so on.
+- Scripts depend on the other files of their set. If you add a new incident, role or plot, run
+  `npm run prepare` and point the file at the dev schema before the editor recognises it.
+- The GitHub web editor (press <kbd>.</kbd>) gives autocomplete too, but it can't see new roles or
+  incidents because the schemas are not regenerated there.
+
+### Text keywords
+
+Texts can reference game concepts with `:id:`, for example `:paranoia:`, `:shrineMaiden:` or `:serialMurder:`.
+They are shown as icons or as styled, linked names. `npm test` fails if an id does not exist.
+
+The **IDs** page of the site converts plain text to tagged text: paste in a script text or JSON and copy the
+result. It matches whole words, ignores case and ignores text that is already tagged. It is a helper, not a
+perfect tool, so check the output. For example, "Little Sister" is always tagged as the keyword, even
+where the text means the role.
+
+### Rule checks
+
+Scripts are checked against the game rules by `src/model/scriptRules.ts`: role counts per plot, incidents on
+valid days, culprits in the cast, no character as culprit of two incidents, and more. Known problems of
+existing scripts are listed in `scripts/scriptRulesBaseline.json`, and `npm test` only fails for new ones. To
+shrink that list after fixing a script, run:
+
+```bash
+npx tsx scripts/checkScriptRules.ts --update-baseline
+```
+
+### Translations
+
+Translations are in `translations/` (`de.json`, `ja.json`, `zh-TW.json`, `ko.json`). Each file maps the
+English text to its translation. Chinese must be Traditional (`zh-TW`). Korean has a glossary in
+`translations/ko.GLOSSARY.md`. The **Translations** page of the site lists missing translations.
+
+### Script card images
+
+The script card SVGs are in `static/cards/script cards/`. Compress them in place with
 `Compress SVGs.bat` (needs [scour](https://pypi.org/project/scour/)). The `rulebooks/` folder is git-ignored.
 
-On phones the player aid defaults to the touch layout (`?print` forces the print layout). Marks made in the
-player aid are saved in the browser per script.
+### Importing fan scripts from the spreadsheet
 
-## What's Next?
+`static/cards/script cards/Tragedy Looper Scripts Spreadsheet.csv` is the master list of all known scripts.
+`scripts/spreadsheet.ts` converts rows into site scripts and imports scripts from the fan wiki. See
+[`scripts/spreadsheet/README.md`](scripts/spreadsheet/README.md) for the commands and cell conventions.
 
-- [x] Fix Character Metadata: start positions and Forbidden Locations are Wrong for almost everyone
-- [x] Generated Character Cards: The
-  [official Website](http://bakafire.main.jp/rooper/sr_dl_04_sozai.htm) has
-  blank Cards and the Character images. With this we could generate images for
-  cards that contains localization (if available) and use Custom Characters.
-  - Cards will get generated, but needs to be reviewed, especially wording, since a card has only limited space.
-- [ ] Validate Data: Not all Rules are enforced, e.g. A Person can be the
-  Culprit of many incidents (not only for serial murder). Or a Script may have
-  the wrong roles. This would brake some Another Horizon Scripts (which is a good
-  thing I guess)
-- [x] Persist Player Aid Choices, so an accidental reload will not delete every thing…
-- [ ] Better Localization, with placeholders, so there would be less text overall and it is the same for the same actions.
+## Contributing
 
-Not sure when or if I will do anything of this, It is good enough for now I guess.
+1. Fork the repository and create a branch.
+2. Make your change, then run `npm run prepare`, `npm test` and `npm run check-scripts`.
+3. Open a pull request. CI runs the schema tests, and a merge into `master` deploys the site to GitHub Pages.
+
+## Roadmap
+
+- [x] Correct character metadata (start positions, forbidden locations)
+- [x] Generated character and script cards
+- [x] Persistent player aid choices
+- [x] Custom script lists with share links
+- [ ] Enforce more rules in validation, for example scripts with the wrong roles
+- [ ] Better localization with placeholders, so repeated text is translated once
+
+There is no fixed schedule. Issues and pull requests are welcome.
