@@ -14331,6 +14331,142 @@
             "specialRules": [
                 "Remove Forbid Goodwill and Forbid Paranoia from the Mastermind's hand."
             ]
+        },
+        {
+            "title": "Codename: Alice",
+            "creator": "Sora",
+            "catalogNumber": "AHR-F-002",
+            "tragedySet": "anotherHorizonR",
+            "daysPerLoop": 1,
+            "mainPlot": [
+                "forbiddenFuture"
+            ],
+            "subPlots": [
+                "puppeteersStrings",
+                "throughLookingGlass"
+            ],
+            "cast": {
+                "scientist": "obstinate|keyPerson",
+                "journalist": "fragment",
+                "forensicSpecialist": "conspiracyTheorist|serialKiller",
+                "metaworldDenizen": "marionetteAHR",
+                "sacredTree": "gossip",
+                "illusion": "storyteller",
+                "youngGirl": "alice",
+                "uploader": "person|serialKiller",
+                "henchman": "person"
+            },
+            "incidents": [
+                {
+                    "day": 1,
+                    "incident": "crimePassion",
+                    "culprit": "scientist"
+                }
+            ],
+            "specialRules": [
+                "1. The Mastermind chooses a number of cards based on the current EX Gauge at the start of each loop. The Henchman's starting location is also determined by the EX Gauge.",
+                "2. Key Person gains an ability: \"[Forced: End of Loop]: If this person is Dead, the EX Gauge will not be reset at the start of the next Loop.\"",
+                "3. The Henchman starts in the City on Day 1. His starting location depends on the EX Gauge: even starts in the Hospital, odd starts in the City."
+            ]
+        },
+        {
+            "title": "The Dreamy Girl Amidst the Sound of a Magical Flute",
+            "creator": "α聆弦",
+            "catalogNumber": "AHR-F-008",
+            "tragedySet": "anotherHorizonR",
+            "daysPerLoop": 2,
+            "mainPlot": [
+                "intoNothingness"
+            ],
+            "subPlots": [
+                "jekyllHyde",
+                "hysteriaVirus"
+            ],
+            "cast": {
+                "journalist": "marionetteAHR",
+                "copycat": "marionetteAHR",
+                "partTimer": "fragment",
+                "officeWorker": "gossip",
+                "richStudent": "brain",
+                "youngGirl": "obstinate",
+                "girlStudent": "marionetteAHR",
+                "mysteryBoy": "piedPiper",
+                "sacredTree": "conspiracyTheorist",
+                "littleSister": "keyPerson|brain",
+                "blackCat": "person"
+            },
+            "incidents": [
+                {
+                    "day": 1,
+                    "incident": "dimensionalPerversion",
+                    "culprit": "youngGirl"
+                },
+                {
+                    "day": 2,
+                    "incident": "phantasmalIncident",
+                    "culprit": "richStudent"
+                }
+            ],
+            "specialRules": [
+                "The Mastermind can only play predetermined Actions each Day."
+            ]
+        },
+        {
+            "title": "The employee's childhood fantasies",
+            "creator": "清尘",
+            "catalogNumber": "AHR-F-012",
+            "tragedySet": "anotherHorizonR",
+            "daysPerLoop": 3,
+            "mainPlot": [
+                "fairyTaleMurderer"
+            ],
+            "subPlots": [
+                "throughLookingGlass",
+                "unspeakableHorrors"
+            ],
+            "cast": {
+                "officeWorker": "person",
+                "ai": "keyPerson",
+                "scientist": "brain",
+                "sennin": [
+                    "conspiracyTheorist|obstinate",
+                    {
+                        "Paranoia Limit": 0
+                    }
+                ],
+                "illusion": "lullaby",
+                "metaworldDenizen": "gossip",
+                "henchman": "conspiracyTheorist|serialKiller",
+                "transferStudent": [
+                    "alice",
+                    {
+                        "enters on day": 1
+                    }
+                ]
+            },
+            "incidents": [
+                {
+                    "day": 1,
+                    "incident": "hospitalIncident",
+                    "culprit": "sennin"
+                },
+                {
+                    "day": 2,
+                    "incident": "lastWill",
+                    "culprit": "henchman"
+                },
+                {
+                    "day": 3,
+                    "incident": "lastWill",
+                    "culprit": "metaworldDenizen"
+                }
+            ],
+            "specialRules": [
+                "1. Things (boards, characters, counters, Action cards, EX cards, ...) are only placed in the location of the Office Worker and in the Faraway. The Protagonists can't learn anything about the other boards (including the abilities of Marionettes), and can only place Action cards in the Office Worker's area and in the Faraway (skipped if it can't be played).",
+                "2. The Mastermind's card plays and the abilities used in the Mastermind Ability phase, their targets and their order are fixed (skipped if they can't be done), and the Mastermind gets Despair +1 every Loop (the Protagonists are told if Despair +1 is gained at the start of a Loop because of a rule or an ability).",
+                "3. At the start of every Loop the School starts with no characters. In even-numbered Loops the culprits of the first and second Day swap.",
+                "4. The Sennin starts in the Shrine and the Henchman starts in the Hospital."
+            ]
         }
     ]
 }

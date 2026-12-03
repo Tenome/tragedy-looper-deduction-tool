@@ -32,7 +32,7 @@ const names = {
             mainPlotNames: new Set(data.mainPlots),
             subPlotNames: new Set(data.subPlots),
             incidentNames: new Set(data.incidents),
-            roles: new Set<string>([...plotData.filter(p => allPlots.has(p.id)).flatMap(p => Object.keys(p.roles).map(r => r)),
+            roles: new Set<string>([...plotData.filter(p => allPlots.has(p.id)).flatMap(p => Object.keys(p.roles).flatMap(r => [r, ...r.split("|")])),
             ...(data.aditionalRoles ?? []),
             ...['person']
             ]),

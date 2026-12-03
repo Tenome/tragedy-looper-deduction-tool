@@ -58,3 +58,10 @@ the box + set number. It prefers rows with the same tragedy set and creator. It 
    Boss's location, `fakeAs` on an incident marks a faked incident.
 3. `import-wiki script.json` writes the row and immediately validates it against the schema and game rules.
 4. `generate <serial> --append data/fandom-wiki/scripts.jsonc` puts it on the site.
+
+## Checking against the original Chinese scripts
+
+The maintainer keeps the original text files of the Chinese fan scripts (one folder per set, for example
+`ahr`, `btx`, `mz`). When the sheet or wiki data of a script looks wrong or fails the rule checks, compare it
+with that copy. In those files `A\B` in a role means outer world role \ inner world role, which is a dual role
+on the site (`conspiracyTheorist|obstinate`).
