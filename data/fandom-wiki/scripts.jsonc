@@ -1040,7 +1040,7 @@
         {
             "title": "。",
             "creator": "たこす",
-            "source": "https://tragedyrooper.fandom.com/zh/wiki/BTX-50",
+            "source": "https://sangeki.boardgame.work/scenario/179",
             "catalogNumber": "BTX-F-050",
             "tragedySet": "basicTragedy",
             "daysPerLoop": 6,
@@ -1997,7 +1997,7 @@
         {
             "title": "A Game of Hide-and-Seek Between a Cultist and a NEET Serial Killer",
             "creator": "白獅子のケイ",
-            "source": "https://tragedyrooper.fandom.com/zh/wiki/BTX-92",
+            "source": "https://sangeki.boardgame.work/scenario/67",
             "catalogNumber": "BTX-F-092",
             "tragedySet": "basicTragedy",
             "daysPerLoop": 4,
@@ -3475,7 +3475,7 @@
         {
             "title": "Beginner's Script",
             "creator": "ぶー太郎",
-            "source": "https://tragedyrooper.fandom.com/zh/wiki/BTX-116",
+            "source": "https://sangeki.boardgame.work/scenario/208",
             "catalogNumber": "BTX-F-116",
             "tragedySet": "basicTragedy",
             "daysPerLoop": 5,
@@ -5046,7 +5046,7 @@
         {
             "title": "Contaminated Box Garden",
             "creator": "白獅子のケイ",
-            "source": "https://tragedyrooper.fandom.com/zh/wiki/FS-09",
+            "source": "https://sangeki.boardgame.work/scenario/143",
             "catalogNumber": "FS-F-009",
             "tragedySet": "firstSteps",
             "daysPerLoop": 4,
@@ -5463,7 +5463,7 @@
         {
             "title": "Self-Destruct Mode Initiated",
             "creator": "高雷",
-            "source": "https://tragedyrooper.fandom.com/zh/wiki/MC-04",
+            "source": "https://sangeki.boardgame.work/scenario/32",
             "catalogNumber": "MC-F-004",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 4,
@@ -5944,7 +5944,7 @@
         {
             "title": "Evil Eats Away at Itself",
             "creator": "ぶー太郎",
-            "source": "https://tragedyrooper.fandom.com/zh/wiki/MC-10",
+            "source": "https://sangeki.boardgame.work/scenario/64",
             "catalogNumber": "MC-F-010",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 5,
@@ -10535,7 +10535,7 @@
         {
             "title": "My First Prophet",
             "creator": "KM(キャクホンカミナライ)",
-            "source": "https://tragedyrooper.fandom.com/zh/wiki/MZ-06",
+            "source": "https://sangeki.boardgame.work/scenario/14",
             "catalogNumber": "MZ-F-006",
             "tragedySet": "midnightZone",
             "daysPerLoop": 4,
@@ -13683,7 +13683,8 @@
             "specialRules": [
                 "The Mastermind can only play cards on characters specified by the Script. There is no Final Guess.",
                 "The Sennin starts in the Hospital."
-            ]
+            ],
+            "source": "https://tragedyrooper.fandom.com/zh/wiki/AHR-01"
         },
         {
             "title": "The Three Wishes of the Otherworldly Visitor",
@@ -13733,7 +13734,8 @@
             ],
             "specialRules": [
                 "Mastermind cannot use Horizontal Movement or Goodwill +1."
-            ]
+            ],
+            "source": "https://tragedyrooper.fandom.com/zh/wiki/AHR-03"
         },
         {
             "title": "Wandering in the Dimensional Rift",
@@ -13799,7 +13801,8 @@
             "specialRules": [
                 "1. The Mastermind cannot use \"Forbid Goodwill.\"",
                 "2. The Protagonists cannot use \"Hope +1\" on Day 1 of each Loop."
-            ]
+            ],
+            "source": "https://tragedyrooper.fandom.com/zh/wiki/AHR-04"
         },
         {
             "title": "Petting a Cat Sent me to Another Dimension",
@@ -13852,7 +13855,8 @@
             ],
             "specialRules": [
                 "The Mastermind cannot use \"Forbid Goodwill.\" During the Protagonists' Ability phase, the Leader can move the Black Cat to any board."
-            ]
+            ],
+            "source": "https://tragedyrooper.fandom.com/zh/wiki/AHR-05"
         },
         {
             "title": "The Surviving Oracle",
@@ -13906,7 +13910,8 @@
             ],
             "specialRules": [
                 "The Mastermind cannot use any Action cards."
-            ]
+            ],
+            "source": "https://tragedyrooper.fandom.com/zh/wiki/AHR-06"
         },
         {
             "title": "A Blood-Soaked Fairy Tale Fraught with Danger",
@@ -13972,7 +13977,8 @@
             ],
             "specialRules": [
                 "The Mastermind cannot use Action cards. There is no Final Guess."
-            ]
+            ],
+            "source": "https://tragedyrooper.fandom.com/zh/wiki/AHR-07"
         },
         {
             "title": "I don’t believe in emotions. But, I can believe in despair.",
@@ -14034,7 +14040,8 @@
                     "incident": "crimePassion",
                     "culprit": "alien"
                 }
-            ]
+            ],
+            "source": "https://sangeki.boardgame.work/scenario/93"
         },
         {
             "title": "Fragments are everywhere",
@@ -14075,7 +14082,8 @@
             ],
             "specialRules": [
                 "The Mastermind cannot use Movement Actions, and can only place one Action per day. At the start of each loop, the Leader decides the EX Gauge value."
-            ]
+            ],
+            "source": "https://sangeki.boardgame.work/scenario/105"
         },
         {
             "title": "How can a fairytale have despair?",
@@ -14139,7 +14147,8 @@
                 "2. The target of \"The Murk of Despair\" is decided by the Leader.",
                 "3. The A.I. is Immortal.",
                 "4. The Mastermind's Action cards are fixed."
-            ]
+            ],
+            "source": "https://tragedyrooper.fandom.com/zh/wiki/AHR-11"
         },
         {
             "title": "Operation Skuld",
@@ -14367,7 +14376,8 @@
                 "1. The Mastermind chooses a number of cards based on the current EX Gauge at the start of each loop. The Henchman's starting location is also determined by the EX Gauge.",
                 "2. Key Person gains an ability: \"[Forced: End of Loop]: If this person is Dead, the EX Gauge will not be reset at the start of the next Loop.\"",
                 "3. The Henchman starts in the City on Day 1. His starting location depends on the EX Gauge: even starts in the Hospital, odd starts in the City."
-            ]
+            ],
+            "source": "https://tragedyrooper.fandom.com/zh/wiki/AHR-02"
         },
         {
             "title": "The Dreamy Girl Amidst the Sound of a Magical Flute",
@@ -14409,7 +14419,8 @@
             ],
             "specialRules": [
                 "The Mastermind can only play predetermined Actions each Day."
-            ]
+            ],
+            "source": "https://tragedyrooper.fandom.com/zh/wiki/AHR-08"
         },
         {
             "title": "The employee's childhood fantasies",
@@ -14466,7 +14477,8 @@
                 "2. The Mastermind's card plays and the abilities used in the Mastermind Ability phase, their targets and their order are fixed (skipped if they can't be done), and the Mastermind gets Despair +1 every Loop (the Protagonists are told if Despair +1 is gained at the start of a Loop because of a rule or an ability).",
                 "3. At the start of every Loop the School starts with no characters. In even-numbered Loops the culprits of the first and second Day swap.",
                 "4. The Sennin starts in the Shrine and the Henchman starts in the Hospital."
-            ]
+            ],
+            "source": "https://tragedyrooper.fandom.com/zh/wiki/AHR-12"
         }
     ]
 }
