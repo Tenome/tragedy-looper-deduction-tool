@@ -17,7 +17,10 @@
   import Translation from '../../../view/translation.svelte';
   import { getAvialablePackageImages } from '../../+layout.svelte';
   import { linkOverview } from './overview/+page.svelte';
-  import { tragedysLookup } from '../../../data';
+  import { tragedysLookup, scripts as allScripts } from '../../../data';
+  import ScriptListMenu from './scriptListMenu.svelte';
+  import ScriptListsTab from './scriptListsTab.svelte';
+  import { parseSharedList, type ScriptList } from '../../../scriptLists';
 
   const scripts = Object.values(scriptLookup);
 
@@ -28,9 +31,20 @@
   let shouldDeleteScript = $state(undefined as Script | undefined);
 
   let ownScripts: Script[] = $state([]);
+
+  // a list opened from a shared link (?list=… or ?listz=…)
+  let sharedList = $state(undefined as Pick<ScriptList, 'name' | 'scripts'> | undefined);
+  // stays true after the shared list is saved or dismissed, so the lists tab stays open
+  let openedSharedList = $state(false);
+
+  // every script a list may refer to; the record of built-in scripts drops scripts that share a title
+  let listScripts = $derived([...ownScripts, ...(allScripts as unknown as readonly Script[])]);
+
   onMount(async () => {
     playedScripts = getPlayedScripts();
     searchParams = new URLSearchParams(document.location.search);
+    sharedList = parseSharedList(searchParams);
+    openedSharedList = sharedList !== undefined;
     const pushState = history.pushState;
     history.pushState = function (data: any, unused: string, url?: string | URL | null) {
       pushState.apply(history, [data, unused, url]);
@@ -82,11 +96,11 @@
     });
   });
 
-  const tabs = ['own', 'set', 'tragedy'] as const;
+  const tabs = ['own', 'set', 'tragedy', 'lists'] as const;
 
   let tab = $derived.by(() => {
     const defaultTab = ownScripts.length > 0 ? 'own' : 'tragedy';
-    const selected = searchParams?.get('tab') ?? defaultTab;
+    const selected = openedSharedList ? 'lists' : (searchParams?.get('tab') ?? defaultTab);
     return (
       tabs.includes(selected as (typeof tabs)[number]) ? selected : defaultTab
     ) as (typeof tabs)[number];
@@ -180,6 +194,12 @@
             <Translation translationKey={'By Box'} />
           </label>
         </li>
+        <li>
+          <label>
+            <input type="radio" bind:group={tab} value="lists" />
+            <Translation translationKey={'My Lists'} />
+          </label>
+        </li>
       </ul>
     </nav>
   </header>
@@ -224,6 +244,9 @@
         </div>
       {/each}
     </article>
+  {/if}
+  {#if tab == 'lists'}
+    <ScriptListsTab scripts={listScripts} bind:shared={sharedList} entry={scriptEntry} />
   {/if}
   <div class:hide={tab != 'tragedy'}>
     {#each distinct(visible
@@ -305,6 +328,7 @@
         savePlayedScripts(playedScripts);
       }}
     />
+    <ScriptListMenu script={s} />
 
     <br />
 

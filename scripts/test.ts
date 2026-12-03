@@ -157,8 +157,10 @@ async function checkKeywordTokens(files: string[]): Promise<boolean> {
     let ok = true;
     for (const file of files) {
         const text = fs.readFileSync(file, 'utf-8');
-        for (const m of text.matchAll(/:([A-Za-z][A-Za-z0-9_]*):/g)) {
-            if (!ids.has(m[1])) {
+        for (const m of text.matchAll(/:([A-Za-z][A-Za-z0-9_]*(?:\|[A-Za-z][A-Za-z0-9_]*)?):/g)) {
+            // dual roles like :keyPerson|brain: are valid when both parts are roles
+            const parts = m[1].split('|');
+            if (parts.length === 2 ? !parts.every((x) => x in d.rolesLookup) : !ids.has(m[1])) {
                 console.error(`❌ Unknown keyword :${m[1]}: in ${path.relative(dataDir, file)}`);
                 ok = false;
             }

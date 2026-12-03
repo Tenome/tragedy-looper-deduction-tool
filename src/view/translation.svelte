@@ -112,11 +112,22 @@
     enableTranslationUi.iconSet in imageSets ? enableTranslationUi.iconSet : 'zMan'
   );
 
+  // dual roles (two roles separated by '|') used by plots, e.g. keyPerson|brain
+  const dualRoleIds = [
+    ...new Set(
+      Object.values(plotsLookup)
+        .flatMap((plot) => Object.keys((plot as { roles?: Record<string, unknown> }).roles ?? {}))
+        .filter((id) => id.includes('|') && isRoleName(id))
+    ),
+  ];
+
   const defs = Object.fromEntries([
     ...icons.map((icon) => [icon, icon] as const),
     ...Object.keys(charactersLookup).map((char) => [char, char] as const),
     ...Object.keys(incidentsLookup).map((char) => [char, char] as const),
     ...Object.keys(rolesLookup).map((char) => [char, char] as const),
+    // dual roles (e.g. :keyPerson|brain:) used by the plots of Another Horizon R
+    ...dualRoleIds.map((char) => [char, char] as const),
     ...Object.keys(plotsLookup).map((char) => [char, char] as const),
     ...Object.keys(tragedysLookup).map((char) => [char, char] as const),
     ...Object.keys(keywordsLookup).map((char) => [char, char] as const),
@@ -173,9 +184,10 @@
       } else if (isIncidentName(emojiName)) {
         return reference('incident', emojiName, incidentsLookup[emojiName].name);
       } else if (isRoleName(emojiName)) {
+        // a dual role (:keyPerson|brain:) swaps between its two roles: show both
         return singleRolenames(emojiName)
           .map((roleName) => reference('role', roleName, rolesLookup[roleName].name))
-          .join(', ');
+          .join(' / ');
       } else if (isPlotId(emojiName)) {
         return reference('plot', emojiName, plotsLookup[emojiName].name);
       } else if (isTragedySetName(emojiName)) {

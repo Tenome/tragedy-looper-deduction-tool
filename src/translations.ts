@@ -102,22 +102,17 @@ export function translationExists(lang: string, key: string): boolean {
         return true; // English is always available
     }
     const keyTrimed = key.trim();
+    if (/^:[a-zA-Z0-9_]+(\|[a-zA-Z0-9_]+)?:$/.test(keyTrimed)) {
+        // identifier (a dual role like :keyPerson|brain: is translated if both roles are)
+        const identifier = keyTrimed.slice(1, -1);
+        const translation = isIdentifier(identifier, lang);
+        return translation.isIdentifier && translation.translated !== false;
+    }
     if (keyTrimed.includes('|')) {
         return keyTrimed.split('|').every(k => translationExists(lang, k));
     }
     if (translation[lang] && translation[lang][keyTrimed] && translation[lang][keyTrimed].length > 0) {
         return true;
-    }
-
-    if (/^:[a-zA-Z0-9_]+:$/.test(keyTrimed)) {
-        // identifier are translated if the key is translated.
-        const identifier = keyTrimed.match(/:([a-zA-Z0-9_]+):/)![1];
-        const translation = isIdentifier(identifier, lang);
-        if (translation.isIdentifier && translation.translated !== false) {
-            return true;
-        }
-
-        return false;
     }
 
     const localTranslation =
