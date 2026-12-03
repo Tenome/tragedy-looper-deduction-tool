@@ -55,6 +55,9 @@ jobs:
         with:
           # Upload entire repository
           path: 'build'
+      - name: Wait for the uploaded artifact to become available
+        # The artifact is large; deploy-pages sometimes looks for it before it is listed.
+        run: sleep 30
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
