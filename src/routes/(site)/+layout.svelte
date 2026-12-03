@@ -80,6 +80,7 @@
   import {
     getAllKeys,
     getDeployedLanguage,
+    getLanguageName,
     getStringForLanguage,
     type ObjectFromTagedArray,
   } from '../../translations';
@@ -139,16 +140,18 @@
     <form>
       <label>
         <Translation translationKey={'Language'} />
-        <input
-          list="languageOptions"
-          bind:value={$languageOverride}
-          placeholder="Language Override"
-        />
-        <datalist id="languageOptions">
+        <select
+          value={$languageOverride ?? ''}
+          onchange={(e) => ($languageOverride = e.currentTarget.value || undefined)}
+        >
+          <option value="">{$getString('Browser language')}</option>
           {#each getDeployedLanguage() as lang}
-            <option value={lang}>{lang}</option>
+            <option value={lang}>{getLanguageName(lang)}</option>
           {/each}
-        </datalist>
+          {#if $languageOverride && !getDeployedLanguage().includes($languageOverride)}
+            <option value={$languageOverride}>{getLanguageName($languageOverride)}</option>
+          {/if}
+        </select>
       </label>
       <label>
         <input type="checkbox" role="switch" bind:checked={enableTranslationUi.highilghtMissing} />

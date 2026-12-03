@@ -195,6 +195,22 @@ export function getStringForLanguage<TKey extends string | undefined>(key: TKey,
 export function getDeployedLanguage(): string[] {
     return ['en', ...Object.keys(translation).filter(x => x != 'en')];
 }
+
+/**
+ * The name of a language written in that language (for example `de` → Deutsch, `ja` → 日本語,
+ * `zh-TW` → 中文（台灣）). Falls back to the code if the browser doesn't know it.
+ */
+export function getLanguageName(code: string): string {
+    try {
+        const name = new Intl.DisplayNames([code], { type: 'language' }).of(code);
+        if (name && name !== code) {
+            return name.charAt(0).toLocaleUpperCase(code) + name.slice(1);
+        }
+    } catch {
+        // not a valid language tag
+    }
+    return code;
+}
 export function getAllTranslationsForLanguage(lang: string) {
     const currentTranslation = { ...translation[lang], ...((browser && getLocalisatio(lang)) ? getLocalisatio(lang) : undefined) };
 

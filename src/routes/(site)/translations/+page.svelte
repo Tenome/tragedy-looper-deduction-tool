@@ -3,6 +3,8 @@
   import {
     getAllKeys,
     getAllTranslationsForLanguage,
+    getDeployedLanguage,
+    getLanguageName,
     getMissingForLanguage,
     getStringForLanguage,
   } from '../../../translations';
@@ -13,6 +15,10 @@
   import { browser } from '$app/environment';
 
   let lang: string;
+  // A language that has no translation file yet can still be started by typing its code.
+  const otherValue = '__other__';
+  let otherLanguage = false;
+  $: languageOptions = [...getDeployedLanguage(), ...(lang && !otherLanguage && !getDeployedLanguage().includes(lang) ? [lang] : [])];
   onMount(() => {
     lang = navigator.language?.split('-')[0];
   });
@@ -90,7 +96,25 @@
 
   <label>
     {getStringForLanguage('Language', lang)}
-    <input type="tel" bind:value={lang} />
+    <select
+      value={otherLanguage ? otherValue : lang}
+      on:change={(e) => {
+        if (e.currentTarget.value === otherValue) {
+          otherLanguage = true;
+        } else {
+          otherLanguage = false;
+          lang = e.currentTarget.value;
+        }
+      }}
+    >
+      {#each languageOptions as option}
+        <option value={option}>{getLanguageName(option)}</option>
+      {/each}
+      <option value={otherValue}>{getStringForLanguage('Other language', lang)}…</option>
+    </select>
+    {#if otherLanguage}
+      <input type="text" bind:value={lang} placeholder="Language code, for example fr" />
+    {/if}
   </label>
 
   <button on:click={() => exportData()}>Export</button>
