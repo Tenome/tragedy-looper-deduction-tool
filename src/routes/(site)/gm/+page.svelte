@@ -1,5 +1,6 @@
 <script lang="ts">
   import { distinct, join, keys } from '../../../misc';
+  import { unzip } from 'gzip-js';
 	import { scripts as scriptLookup, isScriptName } from '../../../model/script';
   import { page } from '$app/stores';
   import { onMount } from 'svelte';
@@ -31,6 +32,19 @@
   $: author = searchParams?.get('author');
 
   $: serilizedScript = searchParams?.get('script');
+  $: zippedScript = searchParams?.get('scriptz');
+
+  function unzipScript(text: string): Script | undefined {
+    try {
+      const base64 = text.replace(/-/g, '+').replace(/_/g, '/');
+      const binary = atob(base64 + '='.repeat((4 - (base64.length % 4)) % 4));
+      const bytes = Uint8Array.from(binary, (c) => c.charCodeAt(0));
+      return JSON.parse(new TextDecoder('utf-8').decode(new Uint8Array(unzip(bytes))));
+    } catch (error) {
+      console.error('Could not read the script from the link', error);
+      return undefined;
+    }
+  }
 
   $: {
     if (setName && setNumber > -1) {
@@ -39,6 +53,8 @@
       )[0];
     } else if (isScriptName(title)) {
 			selectedScript = scriptLookup[title];
+    } else if (zippedScript != undefined) {
+      selectedScript = unzipScript(zippedScript);
     } else if (serilizedScript != undefined) {
       selectedScript = JSON.parse(serilizedScript);
     }

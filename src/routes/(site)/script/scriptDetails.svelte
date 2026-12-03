@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { type isScriptName, toPlayerIncident } from '../../../model/script';
+  import { type isScriptName, toPlayerIncident, scripts as scriptLookup } from '../../../model/script';
 
   import { onMount } from 'svelte';
   import qrcode from 'qrcode-generator';
@@ -86,6 +86,23 @@
     host = document.location.host;
     protocoll = document.location.protocol;
   });
+
+  /**
+   * Published scripts are referenced by title. Only custom scripts carry their whole content,
+   * gzipped, because a plain JSON script easily exceeds the URL length limit.
+   */
+  function getMastermindAidLink(script: Script & { local?: boolean }): string {
+    if (!script.local && scriptLookup[script.title as keyof typeof scriptLookup]) {
+      return `${base}/gm/?title=${encodeURIComponent(script.title)}`;
+    }
+    const bytes = zip(new TextEncoder().encode(JSON.stringify(script)), { level: 9 });
+    let binary = '';
+    for (const b of bytes) {
+      binary += String.fromCharCode(b);
+    }
+    const encoded = btoa(binary).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+    return `${base}/gm/?scriptz=${encoded}`;
+  }
 
   async function generateShareLink(script: Script): Promise<string> {
     if (!script || !script.tragedySet) {
@@ -238,7 +255,7 @@ ${btoa(
       </button>
       <a
         aria-disabled={script == undefined}
-        href={`${base}/gm/?script=${encodeURIComponent(JSON.stringify(script))}`}
+        href={script ? getMastermindAidLink(script) : undefined}
         class="outline"
         target="_blank"
         style="grid-row: 3; grid-column: 1 / span 2"
