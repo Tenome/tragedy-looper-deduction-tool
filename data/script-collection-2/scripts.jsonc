@@ -3,5 +3,3312 @@
   // For dev purposes
   "$schema": "../scripts.schema.json",
   "scripts": [
+    {
+      "title": "One-Night Tragedy (BTX Hospital Incident Chapter)",
+      "creator": "おみ (HOM)",
+      "catalogNumber": "BTX-027",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 6
+        }
+      ],
+      "tragedySet": "basicTragedy",
+      "daysPerLoop": 1,
+      "mainPlot": [
+        "murderPlan"
+      ],
+      "subPlots": [
+        "circleFriends",
+        "unsettlingRumor"
+      ],
+      "cast": {
+        "richStudent": "person",
+        "mysteryBoy": "cultist",
+        "shrineMaiden": "person",
+        "illusion": "friend",
+        "popIdol": "friend",
+        "doctor": "killer",
+        "patient": "keyPerson",
+        "scientist": "conspiracyTheorist",
+        "soldier": "brain"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "hospitalIncident",
+          "culprit": "scientist"
+        }
+      ],
+      "story": "How many times have we lived this same day now? We cannot escape from this single day no matter what. Only one thing is certain: today, the \"Hospital Incident\" may occur.\n\nSeeking a way out, we keep taking on \"today\" once again.",
+      "mastermindHints": "Take the following actions every loop. For the Scientist's initial counter, place Paranoia.\n\nPlace \"Intrigue +2\" on the Hospital, \"Paranoia +1\" on the Scientist, and \"Move Diagonally\" on the Mystery Boy.\n\nIf the Hospital does not have 2 Intrigue, increase the Hospital's Intrigue with An Unsettling Rumor and the Brain. (However, using the Brain's ability when the Doctor is not in the Hospital reveals all the roles, so that is a no-go.)\n\nIf the Scientist has not reached 2 Paranoia, raise it up to 2 with the Conspiracy Theorist. With that, the Hospital Incident occurs with 2 Intrigue (even 1 is enough) and the Protagonists lose.\n\nThe Protagonists' way to win involves a sequence of steps. First, kill the Illusion and the Pop Idol with the Hospital Incident, and use the Friend reveal so that Goodwill can be raised up to 3. Then, after moving the Pop Idol with the abilities of those two, reduce the Scientist's Paranoia, and they can clear the script without letting the incident occur.",
+      "description": "\"One-Night Tragedy\" is a script for playing Tragedy Looper again in a short time while you wait for the other tables to finish at a game meetup or similar event.\n\nFor that reason it has a single day per loop and no limit on the number of loops. Since you simply place cards as the written guidelines say, it is also recommended for people with no Mastermind experience who are playing Mastermind for the first time. We aimed for a script that lets you experience part of the Mastermind's fun by watching the Protagonists struggle.\n\nYou can compete on the number of loops it takes to solve it. Solving it in 4 loops is impressive.",
+      "translator": "Claude (OCR and machine translation, unreviewed)",
+      "specialRules": [
+        "In every loop, the Mastermind places cards on the same characters and boards specified by the script.",
+        "At the start of each loop, only the Illusion can be initially placed by the Protagonists on any Board they like."
+      ]
+    },
+    {
+      "title": "One-Night Tragedy (BTX Missing Persons Chapter)",
+      "creator": "おみ (HOM)",
+      "catalogNumber": "BTX-028",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 7
+        }
+      ],
+      "tragedySet": "basicTragedy",
+      "daysPerLoop": 1,
+      "mainPlot": [
+        "sealedItem"
+      ],
+      "subPlots": [
+        "circleFriends",
+        "hiddenFreak"
+      ],
+      "cast": {
+        "richStudent": "person",
+        "mysteryBoy": "keyPerson",
+        "shrineMaiden": "friend",
+        "illusion": "brain",
+        "journalist": "friend",
+        "doctor": "cultist",
+        "patient": "conspiracyTheorist",
+        "scientist": "serialKiller",
+        "soldier": "person"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "missingPerson",
+          "culprit": "scientist"
+        }
+      ],
+      "story": "How many times have we lived this same day now? No matter what we try, we cannot escape from this one day. There is only one thing we know: today, a \"Missing Person\" incident may occur.\n\nSearching for a way out, we throw ourselves at \"today\" once more.",
+      "mastermindHints": "Take the following actions every loop. For the Scientist's initial counter, place Paranoia.\n\nPlace \"Paranoia +1\" on the Scientist, \"Intrigue +1\" on the Shrine, and \"Move Vertically\" on the Rich Man's Daughter. If the Scientist's Paranoia has not reached 2, use the Conspiracy Theorist's ability to add Paranoia +1. If Intrigue on the Shrine has been forbidden, use the Brain's ability to place 1 Intrigue on the Shrine.\n\nThis guarantees that Missing Person occurs. The Scientist moves to the Shrine and the Shrine's Intrigue rises to 2, which locks in the Protagonists' defeat.\n\nThe Protagonists win by leaving the Shrine Maiden completely alone, so that the Serial Killer murders her and the Friend is revealed, and then, from the next loop onward, raising the Shrine Maiden's Goodwill to 3 to remove the Intrigue from the Shrine.\n\nTherefore, whenever the Mystery Boy or the Journalist is alone, change where the characters move to with Missing Person and aim for a murder by the Serial Killer, so as to stretch out the number of loops before they clear it.",
+      "description": "\"One-Night Tragedy\" is a script for playing Tragedy Looper again in a short time, for example at a game meetup while you wait for the other tables to finish.\n\nFor that reason a loop lasts only 1 day, and there is no limit on the number of loops. All you do is place cards as the hints instruct, so it is also recommended for people trying the Mastermind seat for the first time. The aim was a script that lets you experience part of the Mastermind's fun by watching the Protagonists agonize.\n\nYou can compete on the number of loops it takes to beat it. Solving it in 4 loops is quite an achievement, and solving it in 5 loops is also admirable.",
+      "translator": "Claude (OCR and machine translation, unreviewed)",
+      "specialRules": [
+        "In every loop, the Mastermind places cards on the same characters and boards specified by the script.",
+        "Remove \"Intrigue +2\" from the Mastermind's hand. The Mastermind cannot use this card on any turn."
+      ]
+    },
+    {
+      "title": "My First Love & the Yandere Shrine Maiden",
+      "creator": "km",
+      "difficultySets": [
+        {
+          "numberOfLoops": 4,
+          "difficulty": 3
+        },
+        {
+          "numberOfLoops": 3,
+          "difficulty": 5
+        }
+      ],
+      "catalogNumber": "BTX-029",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 8
+        }
+      ],
+      "tragedySet": "basicTragedy",
+      "daysPerLoop": 5,
+      "mainPlot": [
+        "changeOfFuture"
+      ],
+      "subPlots": [
+        "loveAffair",
+        "hiddenFreak"
+      ],
+      "cast": {
+        "boyStudent": "lover",
+        "girlStudent": "lovedOne",
+        "richStudent": "person",
+        "shrineMaiden": "serialKiller",
+        "officeWorker": "timeTraveler",
+        "informer": "person",
+        "policeOfficer": "friend",
+        "doctor": "cultist",
+        "patient": "person"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "increasingUnease",
+          "culprit": "richStudent"
+        },
+        {
+          "day": 3,
+          "incident": "butterflyEffect",
+          "culprit": "officeWorker"
+        },
+        {
+          "day": 5,
+          "incident": "spreading",
+          "culprit": "boyStudent"
+        }
+      ],
+      "story": "Hi, I'm Person, just an ordinary office worker. By some strange twist of fate I've slipped back in time. Please, will you hear me out?\n\nBack in the day I was stalked by a yandere shrine maiden, so terrifying I can hardly bear to remember her, and today I'm going to be put through something awful. When I tried to warn my past self at school, a teacher stopped me and said, \"Mr. Person, you can't just walk into the school, can you?\" It's the request of a lifetime: will you stop the tragedy that is about to strike my past self?",
+      "mastermindHints": "In the first loop, on Day 1, place \"Move ↑↓\" on the Boy Student, \"Intrigue +1\" on the Girl Student, and \"Move ←→\" on the Rich Man's Daughter. Most Protagonists will read this as \"they are going for Increasing Unease on the Rich Man's Daughter\", so use that against them. At the Turn End phase the Boy Student dies, and you kill the Protagonists with the Girl Student, who is the Loved One.\n\nIn the second loop, cause Increasing Unease. Because of how the characters and roles are set up, if Increasing Unease occurs the Mastermind is guaranteed to win (put Paranoia +2 on the Office Worker, then just keep placing Paranoia +1 and you can trigger the Butterfly Effect).\n\nIn loops 3 and 4, go for the two plans above while also using the Boy Student's Spreading on Day 5 to take 2 Goodwill counters from the Office Worker. If you can sweep the legs out from under Protagonists who have relaxed because the Time Traveler has 3 Goodwill on them, that is what makes being a Mastermind worthwhile.\n\nThe role to hide for the Final Guess is the Friend. Protect the Police Officer from the Serial Killer at all costs.",
+      "description": "\"My First Love & the Yandere Shrine Maiden\" is a beginner-friendly script built around the Time Traveler.\n\nThe Time Traveler is one of the trickiest roles in Basic Tragedy X, and a popular role that returns in Weird Mythology. We hope you will enjoy finding out what it is all about as you learn.\n\nIf the Protagonists do what they need to do, they will always win. Deepen your understanding of the tragedies and sharpen your skills.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "Believe Me.",
+      "creator": "比良坂右京",
+      "difficultySets": [
+        {
+          "numberOfLoops": 5,
+          "difficulty": 3
+        },
+        {
+          "numberOfLoops": 4,
+          "difficulty": 4
+        }
+      ],
+      "catalogNumber": "BTX-030",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 9
+        }
+      ],
+      "tragedySet": "basicTragedy",
+      "daysPerLoop": 5,
+      "mainPlot": [
+        "giantTimeBomb"
+      ],
+      "subPlots": [
+        "unsettlingRumor",
+        "loveAffair"
+      ],
+      "cast": {
+        "girlStudent": "person",
+        "richStudent": "lovedOne",
+        "classRep": "person",
+        "shrineMaiden": "person",
+        "godlyBeing": [
+          "witch",
+          {
+            "enters on loop": 3
+          }
+        ],
+        "officeWorker": "person",
+        "informer": "conspiracyTheorist",
+        "patient": "lover",
+        "nurse": "person"
+      },
+      "incidents": [
+        {
+          "day": 2,
+          "incident": "suicide",
+          "culprit": "patient"
+        },
+        {
+          "day": 3,
+          "incident": "foulEvil",
+          "culprit": "officeWorker"
+        },
+        {
+          "day": 4,
+          "incident": "hospitalIncident",
+          "culprit": "classRep"
+        },
+        {
+          "day": 5,
+          "incident": "murder",
+          "culprit": "nurse"
+        }
+      ],
+      "story": "You have been running all over the place, trying to avert the tragedy.\n\nI cannot stand by and let the Witch of calamity wake from her sleep, nor let this shrine be defiled. I know what you want to do, and I want to help too.\n\nBut all I can do is wait here within the grounds of this shrine.",
+      "mastermindHints": "Keep the Protagonists misidentifying Main Plot (Rule Y) as \"The Sealed Item\" right to the end.\n\nLoop 1: win here with Foul Evil. Move the Girl Student and the Class Rep to the City and use the Conspiracy Theorist's ability. If possible, put Intrigue counters on them as well.\n\nLoop 2: on Day 1, place Intrigue on the Rich Man's Daughter, cause Suicide, and kill with the Loved One's ability.\n\nLoop 3: cause the Hospital Incident and aim to kill the Protagonists. Using the Hospital Incident as a shield, it is also good to place Intrigue on the Shrine.\n\nThe final loop is extremely difficult. Make full use of the winning routes so far and play flexibly. Using Murder and Foul Evil is especially recommended. If the Protagonists head straight for breaking the loop, the Mastermind will be in trouble.\n\nHowever, Protagonists tend to go looking for the Brain and the Cultist, and if they do, the game is yours. The script leaves open the possibility that the Cultist is the Nurse or the Godly Being, and that the Brain is the Shrine Maiden or the Godly Being. Toy with them using the tricks of the Main Plot.",
+      "description": "\"Believe Me.\" is a relatively short script for beginner to intermediate players. Even beginners will be fine, as long as they have been walked through the rules with First Steps.\n\nIn loops 1 to 3 the Mastermind already knows what to do (which victory condition to aim for and which Incident to cause), and there are few roles, so it should be easy to run even if you are not very experienced.\n\nThere are many Incidents, so breaking out of the loop may look difficult, but it really is not.\n\nWhat you need is a strong will to break the loop and to believe in the characters. Let us see whether you have that firm resolve.",
+      "translator": "Claude (OCR and machine translation, unreviewed)",
+      "specialRules": [
+        "Remove \"Forbid Goodwill\" from the Mastermind's hand. The Mastermind cannot use this card on any turn."
+      ]
+    },
+    {
+      "title": "The Assassin from the Past",
+      "creator": "unun( うぬん )",
+      "difficultySets": [
+        {
+          "numberOfLoops": 5,
+          "difficulty": 3
+        },
+        {
+          "numberOfLoops": 4,
+          "difficulty": 4
+        }
+      ],
+      "catalogNumber": "BTX-031",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 10
+        }
+      ],
+      "tragedySet": "basicTragedy",
+      "daysPerLoop": 5,
+      "mainPlot": [
+        "changeOfFuture"
+      ],
+      "subPlots": [
+        "unknownFactor",
+        "paranoiaVirus"
+      ],
+      "cast": {
+        "girlStudent": "person",
+        "classRep": "cultist",
+        "transferStudent": [
+          "timeTraveler",
+          {
+            "enters on day": 3
+          }
+        ],
+        "shrineMaiden": "person",
+        "alien": "factor",
+        "informer": "person",
+        "popIdol": "conspiracyTheorist",
+        "journalist": "person",
+        "doctor": "person",
+        "patient": "person"
+      },
+      "incidents": [
+        {
+          "day": 2,
+          "incident": "butterflyEffect",
+          "culprit": "shrineMaiden"
+        },
+        {
+          "day": 4,
+          "incident": "farawayMurder",
+          "culprit": "informer"
+        },
+        {
+          "day": 5,
+          "incident": "hospitalIncident",
+          "culprit": "doctor"
+        }
+      ],
+      "story": "That tragedy was supposed to be over...\n\nAfter failing again and again, we grasped the truth, even at the cost of a friend's life. We prevented the small incidents that happened back then, and the scheme of \"him\", who came from far away to carry it out, and we forged a firm bond with \"him\". Everything should have been resolved.\n\nBut as if to mock us, the murderer appears once more, and the same incidents break out as before. Have we been dragged into that tragedy again?\n\nJust as we think so, a character who was not there back then transfers into the school. And the hidden faces of the people seem to have a different feel.\n\nThe Protagonists will notice: \"This is reproducing that whole tragedy under entirely different rules.\"\n\nLittle do they know that this very assumption, drawn from the memory of the \"past\", is the \"assassin\" that hides the truth...",
+      "mastermindHints": "First, before play, tell the Protagonists that this script is a sequel to \"The Assassin from the Future\". If needed, also tell them that the cast and Incidents are the same as in the previous script.\n\nIn loop 1, place Intrigue on the City, give the Factor the Key Person's ability, and while moving the Doctor out of the Hospital, use Paranoia to turn the Doctor into the Serial Killer. Aim to murder the Factor and end the loop.\n\nEven if not everything goes well, make sure the Protagonists see that the Doctor is the Serial Killer. It is fine if both Subplots (Rule X) are found out. What matters is to make the Protagonists deduce that \"this is trying to reproduce the previous script with different rules\".\n\nFrom loop 2 onward, keep aiming to murder the Factor with the Serial Killer and Faraway Murder. Be careful with the Hospital Incident, because the Alien cannot enter the Hospital. If that is prevented, end the loop with 2 Intrigue placed on the Shrine or the School.\n\nThis narrows the Main Plot (Rule Y) down to 3 options, but if the Protagonists are convinced that \"this is trying to reproduce the previous script with different rules\", they will rate the possibility of Change of Future as low.\n\nOnce the Main Plot has been revealed, hide the Time Traveler. Watch out for the Shrine Maiden's Goodwill ability and for murder by the Serial Killer.",
+      "description": "\"The Assassin from the Past\" is a script for people who have played \"The Assassin from the Future\" (未来からの刺客), the grand prize winner of the first script competition.\n\nAs a sequel to that script, the information visible to the Protagonists (the cast and the Incidents) is the same as before (at the start of the game), and the point of the script is how the Protagonists interpret that.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "One-Way Looper",
+      "creator": "ペロ王子",
+      "difficultySets": [
+        {
+          "numberOfLoops": 4,
+          "difficulty": 3
+        },
+        {
+          "numberOfLoops": 3,
+          "difficulty": 4
+        }
+      ],
+      "catalogNumber": "BTX-032",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 11
+        }
+      ],
+      "tragedySet": "basicTragedy",
+      "daysPerLoop": 3,
+      "mainPlot": [
+        "changeOfFuture"
+      ],
+      "subPlots": [
+        "paranoiaVirus",
+        "circleFriends"
+      ],
+      "cast": {
+        "richStudent": "cultist",
+        "teacher": "conspiracyTheorist",
+        "illusion": "timeTraveler",
+        "journalist": "person",
+        "ai": "friend",
+        "patient": "friend"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "increasingUnease",
+          "culprit": "richStudent"
+        },
+        {
+          "day": 2,
+          "incident": "spreading",
+          "culprit": "illusion"
+        },
+        {
+          "day": 3,
+          "incident": "suicide",
+          "culprit": "teacher"
+        }
+      ],
+      "story": "The world was about to be swallowed by darkness.\n\nThe deep darkness devours all of creation, eating its way further from left to right.\n\nIt seems that the one who created this darkness calls themselves the \"Mastermind\".\n\n\"Please, save this world, which has been swallowed by the darkness and is on the brink of destruction.\"\n\nSummoned by a goddess, you will surely think: \"Isn't this the wrong game?\"",
+      "mastermindHints": "You pile up victories with the Time Traveler's ability.\n\nIn loop 1, while adding bluffs such as Intrigue on the Shrine, win on the final day with the Time Traveler's ability (provided the A.I. has not died by suicide from using her own Goodwill ability).\n\nDo not cause any of the Incidents, and keep it hidden that the Journalist becomes the Serial Killer and that the Illusion is the culprit of Spreading.\n\nOnce the Time Traveler's existence is discovered, on Day 1 place \"Paranoia +1\" on the Journalist and on the City, and together with Increasing Unease, improvise between murdering a Friend with the Serial Killer and obstructing with Spreading.\n\nThe Day 3 Suicide is the Protagonists' means of gaining information, so the Mastermind never causes it.\n\nIn the Final Guess, it is a good result if the roles of the Illusion and the Patient stay hidden to the end. Depending on how things develop, hiding the Journalist is also a good idea.",
+      "description": "\"One-Way Looper\" is a script for beginners to intermediate players that uses special rules.\n\nThe areas are lined up in a straight line, and characters can only move in one direction. On top of that, the places where Action cards can be placed change with the day, which is another major restriction.\n\nIt looks complicated at first, but the story develops along a literal one-way road, so the difficulty is not very high.\n\nWhile working toward a clear you can also learn how to use quirky characters such as the Illusion, the Journalist and the A.I., so it is also recommended as a step up from beginner to intermediate.",
+      "translator": "Claude (OCR and machine translation, unreviewed)",
+      "specialRules": [
+        "Arrange the boards, as seen from the Protagonists' side, in the order [Shrine]-[City]-[Hospital]-[School].",
+        "Whenever any character moves because of a \"Move ←→\" card, it moves to the right as seen from the Protagonists' side.",
+        "Action cards can be placed on an area, and on the characters in that area, only on the day specified for that area. (There is no restriction on using Goodwill abilities or Mastermind abilities.) Days on which Action cards can be placed: [Shrine]: Day 1; [City]: Days 1 and 2; [Hospital]: Days 2 and 3; [School]: Day 3.",
+        "Remove \"Move ↑↓\", \"Move Diagonally\", \"Forbid Goodwill\", \"Forbid Paranoia\" and \"Paranoia -1\" from the hands of both the Mastermind and the Protagonists. Neither the Mastermind nor the Protagonists can use these cards on any turn."
+      ]
+    },
+    {
+      "title": "An Ominous Shadow & a Lurking Demon",
+      "creator": "ヒグラシ",
+      "difficultySets": [
+        {
+          "numberOfLoops": 5,
+          "difficulty": 2
+        },
+        {
+          "numberOfLoops": 4,
+          "difficulty": 4
+        }
+      ],
+      "catalogNumber": "BTX-033",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 12
+        }
+      ],
+      "tragedySet": "basicTragedy",
+      "daysPerLoop": 7,
+      "mainPlot": [
+        "changeOfFuture"
+      ],
+      "subPlots": [
+        "loveAffair",
+        "hiddenFreak"
+      ],
+      "cast": {
+        "shrineMaiden": "lovedOne",
+        "alien": "friend",
+        "blackCat": "cultist",
+        "journalist": "serialKiller",
+        "ai": "timeTraveler",
+        "doctor": "person",
+        "nurse": "lover"
+      },
+      "incidents": [
+        {
+          "day": 3,
+          "incident": "hospitalIncident",
+          "culprit": "shrineMaiden"
+        },
+        {
+          "day": 4,
+          "incident": "farawayMurder",
+          "culprit": "journalist"
+        },
+        {
+          "day": 6,
+          "incident": "butterflyEffect",
+          "culprit": "blackCat"
+        },
+        {
+          "day": 7,
+          "incident": "murder",
+          "culprit": "ai"
+        }
+      ],
+      "story": "A black shadow that carries ill omens. The trivial incidents the Black Cat causes bring misfortune upon the Protagonists, so having travelled back in time, they try to stop the Black Cat.\n\nBut they had not noticed. The Black Cat is merely a portent. A demon was lurking in this town.",
+      "mastermindHints": "In this script, keep the Serial Killer hidden until the end. Make use of the A.I.’s immortality, and pay attention to where the characters are.\n\nIn the early game you can win with Butterfly Effect. For the CS, try to get as many boards as possible (the Shrine in particular is important) and the Girl into a state with two Intrigue counters on her.\n\nOnce Rule Y is revealed, protect the Black Cat and win by killing a Friend or through the Loved One’s ability.\n\nThe Hidden Freak disguises itself as Circle of Friends. Note that a character’s death does not only reveal Lovers or Friends: it also affects the second Friend it is disguised as and the Conspiracy Theorist candidates.\n\nNo role can be reliably hidden from the Final Guess. Hiding the Serial Killer all the way would be ideal, but if that is too hard, the Cultist or a Friend are also candidates.",
+      "description": "\"An Ominous Shadow & a Lurking Demon\" is a script for beginner to intermediate players. Set the loop count to 3 and experts can enjoy it too. It is not recommended for a first-ever game, but with 5 loops the difficulty is no problem.\n\nAt first glance it looks like a classic script, but it contains some misdirection.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "The Balance of Power",
+      "creator": "Michael Schrag",
+      "difficultySets": [
+        {
+          "numberOfLoops": 6,
+          "difficulty": 3
+        },
+        {
+          "numberOfLoops": 5,
+          "difficulty": 4
+        }
+      ],
+      "catalogNumber": "BTX-034",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 13
+        }
+      ],
+      "tragedySet": "basicTragedy",
+      "daysPerLoop": 3,
+      "mainPlot": [
+        "sealedItem"
+      ],
+      "subPlots": [
+        "circleFriends",
+        "unknownFactor"
+      ],
+      "cast": {
+        "mysteryBoy": "timeTraveler",
+        "shrineMaiden": "factor",
+        "godlyBeing": [
+          "cultist",
+          {
+            "enters on loop": 4
+          }
+        ],
+        "popIdol": "friend",
+        "boss": [
+          "friend",
+          {
+            "Turf": "City"
+          }
+        ],
+        "patient": "brain",
+        "henchman": "conspiracyTheorist"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "hospitalIncident",
+          "culprit": "popIdol"
+        },
+        {
+          "day": 2,
+          "incident": "murder",
+          "culprit": "henchman"
+        },
+        {
+          "day": 3,
+          "incident": "spreading",
+          "culprit": "boss"
+        }
+      ],
+      "story": "A certain wealthy man, a distinguished figure and a king of crime, is the only one who holds power in this land. It is rumored that, to gain even more power, he intends to unleash an evil beyond words.\n\nOn his side, and on the side of those who despise his existence, there are hidden allies with extraordinary powers on both. Who you judge to be your ally is up to you.",
+      "mastermindHints": "In Loop 1, bluff: pretend to satisfy a win condition and muddle through, since Goodwill will probably not be placed on the Mystery Boy.\n\nFrom Loop 2 on, go for a win by various means. If possible, make the City the Henchman’s initial area. Placing \"Paranoia +1\" on the Pop Idol and \"Intrigue +1\" on the Hospital lets you win with the Hospital Incident. Killing a Friend with Murder is also a good method, but note that it gives away that much information.\n\nThe Godly Being appears from Loop 4. On Day 1, use \"Intrigue +2\" on the Shrine and win by using the Cultist’s ability.\n\nIn the Final Guess, make them mistake the Shrine Maiden for the Cultist.",
+      "description": "\"The Balance of Power\" is a script for players who have played BTX with another script at least once. It is somewhat beginner-friendly: although there are many defeat conditions, the Protagonists have plenty of time to avoid them.",
+      "translator": "Claude (OCR and machine translation, unreviewed)",
+      "specialRules": [
+        "The Henchman’s initial area cannot be the same as its initial area in the previous loop."
+      ]
+    },
+    {
+      "title": "Everywhere",
+      "creator": "Hopkins Loopers",
+      "difficultySets": [
+        {
+          "numberOfLoops": 5,
+          "difficulty": 4
+        },
+        {
+          "numberOfLoops": 4,
+          "difficulty": 6
+        }
+      ],
+      "catalogNumber": "BTX-035",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 14
+        }
+      ],
+      "tragedySet": "basicTragedy",
+      "daysPerLoop": 5,
+      "mainPlot": [
+        "giantTimeBomb"
+      ],
+      "subPlots": [
+        "threadsFate",
+        "paranoiaVirus"
+      ],
+      "cast": {
+        "richStudent": "person",
+        "classRep": "person",
+        "mysteryBoy": "brain",
+        "shrineMaiden": "person",
+        "popIdol": "person",
+        "journalist": "person",
+        "forensicSpecialist": "witch",
+        "nurse": "person",
+        "henchman": "conspiracyTheorist"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "missingPerson",
+          "culprit": "henchman"
+        },
+        {
+          "day": 2,
+          "incident": "increasingUnease",
+          "culprit": "richStudent"
+        },
+        {
+          "day": 3,
+          "incident": "butterflyEffect",
+          "culprit": "classRep"
+        },
+        {
+          "day": 4,
+          "incident": "foulEvil",
+          "culprit": "shrineMaiden"
+        },
+        {
+          "day": 5,
+          "incident": "hospitalIncident",
+          "culprit": "journalist"
+        }
+      ],
+      "story": "The threat is accelerating rapidly, and not only in this timeline. The threads of fate that have been tied gnaw at people’s hearts and swell the threat of the next timeline.\n\nPlease stop it, before the explosion grows too vast to be stopped.",
+      "mastermindHints": "Frankly, winning is easy. But once you look ahead to the Final Guess, things change.\n\nUse the Brain’s ability without hesitation and scatter Intrigue counters around. If the Protagonists do not misidentify the rules, you will eventually have to hide who the Witch is, but the Forensic Specialist’s ability is easy to trigger, which makes that difficult. As a CS, also satisfy many win conditions and hide Rule Y.\n\nThe incidents are all useful both for winning and for the CS. Cause as many incidents as possible to muddy the waters. However, the Conspiracy Theorist is the only role you can hide, so be careful: overusing it will simply lose you the Final Guess.\n\nThreads of Fate assists these incidents, but it is a double-edged sword when it comes to triggering the Paranoia Virus. Nothing good comes from killing characters. The Persons’ positions and the absence of Friends will be revealed, and in the end the rules could be deduced from the scarcity of roles, exposing the Conspiracy Theorist as well.",
+      "description": "\"Everywhere\" is a script for intermediate players, with tricky points for both the Protagonists and the Mastermind. Breaking out of the loop is a daunting task, but the roles are generally easy to understand, so the Final Guess will be the stumbling block.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "Who...aaam I......",
+      "creator": "Unknown_343(7^3)",
+      "difficultySets": [
+        {
+          "numberOfLoops": 4,
+          "difficulty": 3
+        },
+        {
+          "numberOfLoops": 3,
+          "difficulty": 5
+        }
+      ],
+      "catalogNumber": "BTX-036",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 15
+        }
+      ],
+      "tragedySet": "basicTragedy",
+      "daysPerLoop": 5,
+      "mainPlot": [
+        "changeOfFuture"
+      ],
+      "subPlots": [
+        "hiddenFreak",
+        "loveAffair"
+      ],
+      "cast": {
+        "boyStudent": "lovedOne",
+        "richStudent": "person",
+        "shrineMaiden": "serialKiller",
+        "alien": "lover",
+        "ai": "friend",
+        "patient": "timeTraveler",
+        "nurse": "cultist",
+        "henchman": "person"
+      },
+      "incidents": [
+        {
+          "day": 2,
+          "incident": "increasingUnease",
+          "culprit": "henchman"
+        },
+        {
+          "day": 3,
+          "incident": "hospitalIncident",
+          "culprit": "richStudent"
+        },
+        {
+          "day": 4,
+          "incident": "suicide",
+          "culprit": "alien"
+        },
+        {
+          "day": 5,
+          "incident": "suicide",
+          "culprit": "boyStudent"
+        }
+      ],
+      "story": "This tragedy is far too unnatural. It is as if everyone were playing a part, tracing a strange script.\n\nThe traveler from the future is ill. The lovers, unnaturally, plot suicide together. The nurse blindly believes occult-like rumors, and the Shrine Maiden has a hidden face as a murderer.\n\nThe only one you can rely on is the A.I. installed in the city.\n\nNow, answer me: who am I, the one pulling the strings of this unnatural tragedy?",
+      "mastermindHints": "First, kill the Lover with the Serial Killer and win through the Loved One. If that proves difficult, use the Time Traveler’s ability and reveal their existence.\n\nIf suspicion of the Loved One rises, earn as many loops as you can with the PP from the Hospital Incident. You may also use the Cultist’s ability if necessary, but take care that their identity is not confirmed. Be aware that doing so can expose the Time Traveler’s identity.\n\nThe Final Guess will be a struggle. The Friend is revealed by the Suicide, and the Time Traveler by the Hospital Incident or the Serial Killer. The Cultist is the easiest to hide. If you use the ability for the Hospital Incident, be sure to prepare other candidates. Make full use of strong winning lines; the key is how to slip away until the Final Guess. Good luck!",
+      "description": "\"Who...aaam I......?\" is a script for intermediate players. Hiding the roles is extremely important, so keep that in mind when playing as the Mastermind.",
+      "translator": "Claude (OCR and machine translation, unreviewed)",
+      "specialRules": [
+        "The Henchman’s initial area is always the City.",
+        "Remove \"Forbid Goodwill\" from the Mastermind’s hand.",
+        "The Mastermind cannot use this card on any turn."
+      ]
+    },
+    {
+      "title": "Even If It Costs My Life!",
+      "creator": "k m",
+      "difficultySets": [
+        {
+          "numberOfLoops": 4,
+          "difficulty": 4
+        },
+        {
+          "numberOfLoops": 3,
+          "difficulty": 6
+        }
+      ],
+      "catalogNumber": "BTX-037",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 16
+        }
+      ],
+      "tragedySet": "basicTragedy",
+      "daysPerLoop": 4,
+      "mainPlot": [
+        "sealedItem"
+      ],
+      "subPlots": [
+        "circleFriends",
+        "threadsFate"
+      ],
+      "cast": {
+        "richStudent": "cultist",
+        "classRep": "person",
+        "teacher": "conspiracyTheorist",
+        "godlyBeing": [
+          "person",
+          {
+            "enters on loop": 2
+          }
+        ],
+        "journalist": "person",
+        "boss": [
+          "brain",
+          {
+            "Turf": "Shrine"
+          }
+        ],
+        "ai": "friend",
+        "nurse": "friend"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "suicide",
+          "culprit": "boss"
+        },
+        {
+          "day": 2,
+          "incident": "butterflyEffect",
+          "culprit": "teacher"
+        },
+        {
+          "day": 3,
+          "incident": "increasingUnease",
+          "culprit": "godlyBeing"
+        },
+        {
+          "day": 4,
+          "incident": "spreading",
+          "culprit": "ai"
+        }
+      ],
+      "story": "\"I... cannot... fall yet... gah... haa, haa...\"\n\nThe muttering of a dying old man can be heard.\n\n\"I cannot... depart yet... Even if this body should decay... I must not... let That... go free...\"\n\n\"Grandfather, please hold on!\"\n\nA young girl’s voice can be heard too.\n\n\"If the worst happens... I am counting on you, my beloved granddaughter.\"\n\n\"Leave it to me. I will surely protect That.\"\n\nWhat on earth is it that they are protecting...?",
+      "mastermindHints": "Using the Brain’s ability guarantees the Mastermind a win, but it causes problems in the Final Guess. You therefore need to prepare a CS for which defeat condition you have met. A Change of Future plan that overlaps with the Cultist is particularly recommended.\n\nYou must stop the Boss’s Suicide on Day 1. If a Paranoia counter is placed on the Boss through Threads of Fate, place Forbid Paranoia. But if the A.I. commits suicide and is revealed to be a Friend, there is nothing you can do. Give up and look for a narrow path to victory.\n\nWhat the Protagonists should do is as follows.\n- Make the A.I. commit suicide.\n- Place a Goodwill counter on the Boss and end the loop.\n- Place \"Goodwill +2\" on the A.I. and, through Increasing Unease, place a Paranoia counter on the Boss.\n- Do not move the Rich Man’s Daughter to the Shrine.",
+      "description": "\"Even If It Costs My Life!\" is a script where the Protagonists break the lock using a gimmick built on Threads of Fate. It is aimed at Protagonists who have played BTX several times.\n\nBecause Intrigue counters can be supplied to the Shrine at all times, the Protagonists cannot win as things stand. Once they notice the trick, a Protagonist win is easy; conversely, unless they come up with the idea of deliberately causing incidents, they can never get out of the loop.",
+      "translator": "Claude (OCR and machine translation, unreviewed)",
+      "specialRules": [
+        "Remove \"Forbid Goodwill\" and \"Paranoia -1\" from the Mastermind’s hand.",
+        "The Mastermind cannot use these cards on any turn."
+      ]
+    },
+    {
+      "title": "Take a Third Option",
+      "creator": "おみ (HOM)",
+      "difficultySets": [
+        {
+          "numberOfLoops": 5,
+          "difficulty": 4
+        },
+        {
+          "numberOfLoops": 4,
+          "difficulty": 6
+        }
+      ],
+      "catalogNumber": "BTX-038",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 17
+        }
+      ],
+      "tragedySet": "basicTragedy",
+      "daysPerLoop": 7,
+      "mainPlot": [
+        "changeOfFuture"
+      ],
+      "subPlots": [
+        "circleFriends",
+        "threadsFate"
+      ],
+      "cast": {
+        "mysteryBoy": "keyPerson",
+        "transferStudent": [
+          "friend",
+          {
+            "enters on day": 7
+          }
+        ],
+        "shrineMaiden": "person",
+        "alien": "timeTraveler",
+        "officeWorker": "person",
+        "popIdol": "person",
+        "ai": "friend",
+        "patient": "conspiracyTheorist",
+        "scientist": "cultist"
+      },
+      "incidents": [
+        {
+          "day": 2,
+          "incident": "increasingUnease",
+          "culprit": "scientist"
+        },
+        {
+          "day": 3,
+          "incident": "missingPerson",
+          "culprit": "alien"
+        },
+        {
+          "day": 4,
+          "incident": "farawayMurder",
+          "culprit": "patient"
+        },
+        {
+          "day": 6,
+          "incident": "foulEvil",
+          "culprit": "shrineMaiden"
+        }
+      ],
+      "story": "There will always come a time in life when you have to choose one of two options.\n\nBut reality is not that simple. Life often presents choices where it is not a case of one answer being right and the other wrong, but of failing whichever one you pick.\n\nStill, you must never give up. There must also be moments in life when what matters is deciding which of the two failures to choose.",
+      "mastermindHints": "In Loop 1, put 2 Intrigue on the Mystery Boy and end the loop early with the Faraway Murder. Play \"Intrigue +1\" on the Shrine on Day 1, then on Day 2 use the Shrine as a bluff and go for \"Intrigue +2\" on the Mystery Boy; that should go smoothly. If the Protagonists try to reduce the Patient's Paranoia, feel free to use the Conspiracy Theorist's ability from the start.\n\nIn Loop 2 the Protagonists will probably use Forbid Intrigue on the Mystery Boy. Take advantage of that, put 2 Intrigue on the A.I. instead, and win with the Faraway Murder.\n\nFrom Loop 3 onward, if you can trigger Increasing Unease from the Scientist who received a Goodwill counter at the start of the previous Loop, a Power Play combining \"Intrigue +2\" and \"Intrigue +1\" will always guarantee that one of the two kills goes through.\n\nThe Alien is the key to breaking through. Killing the Scientist at Goodwill 4, or resurrecting a Friend at Goodwill 5, can lead to a win.\n\nIn the Final Guess you hide the other Friend. Block the Shrine Maiden's Goodwill 5 ability with Forbid Goodwill.",
+      "description": "\"Take a Third Option\" is a script for intermediate players, aimed at those who have played BTX a number of times. Its distinguishing feature is an unconventional solution.",
+      "translator": "Claude (OCR and machine translation, unreviewed)",
+      "specialRules": [
+        "Remove the \"Move ↑↓\" (Vertical Movement) card from the Mastermind's hand. The Mastermind cannot use this card on any turn."
+      ]
+    },
+    {
+      "title": "An Inevitable Day",
+      "creator": "げんさん",
+      "difficultySets": [
+        {
+          "numberOfLoops": 5,
+          "difficulty": 6
+        },
+        {
+          "numberOfLoops": 4,
+          "difficulty": 7
+        }
+      ],
+      "catalogNumber": "BTX-039",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 18
+        }
+      ],
+      "tragedySet": "basicTragedy",
+      "daysPerLoop": 1,
+      "mainPlot": [
+        "murderPlan"
+      ],
+      "subPlots": [
+        "threadsFate",
+        "circleFriends"
+      ],
+      "cast": {
+        "richStudent": "person",
+        "shrineMaiden": "friend",
+        "officeWorker": "killer",
+        "informer": "friend",
+        "forensicSpecialist": "person",
+        "patient": "brain",
+        "scientist": "keyPerson",
+        "henchman": "conspiracyTheorist"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "hospitalIncident",
+          "culprit": "henchman"
+        }
+      ],
+      "story": "That a tragedy would strike this hospital, today, at this very moment, was decided from the moment the Earth was created. Even if you travel back in time, a fated destiny cannot be changed.\n\nThe Protagonists' only role is to pass the full story of the predestined tragedy down to posterity as the decree of the Earth.\n\nCan you fulfil that role this time?",
+      "mastermindHints": "The Henchman's starting area should preferably be the Shrine.\n\nPlay \"Intrigue +2\" on the Hospital, \"Move ←→\" on the Shrine Maiden and \"Move ↑↓\" on the Informer. While doing this, place Paranoia on the Henchman yourself, and use the Patient to put Intrigue on the Hospital.\n\nThis lets the Hospital Incident kill either the Key Person or a Friend.\n\nIn Loop 1, \"Intrigue +1\" on the Hospital, \"Intrigue +2\" on the Shrine and \"Paranoia +1\" on the Henchman works well. With each further loop, shift your placements towards moving the Shrine Maiden and the Informer.\n\nStacking too many win conditions can turn into self-destruction for the Mastermind, so it is important to read the situation.\n\nThere is little you can do, but keep in mind that if the Protagonists use the Forensic Specialist's ability to trigger the Office Worker's ability, all Roles will be revealed.",
+      "description": "\"An Inevitable Day\" is a script for intermediate to advanced players who are tired of ordinary scripts. It is a so-called one-day script, so it is also a good choice when you are short on time.\n\nUnlike typical one-day scripts, however, this script gives the Protagonists no way to break the loop. Their only option is to go for the Final Guess.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "Unlucky Boy vs Power Duo",
+      "creator": "Christian Kudahl",
+      "difficultySets": [
+        {
+          "numberOfLoops": 1,
+          "difficulty": 4
+        }
+      ],
+      "catalogNumber": "FS-007",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 4
+        }
+      ],
+      "tragedySet": "firstSteps",
+      "daysPerLoop": 3,
+      "mainPlot": [
+        "lightAvenger"
+      ],
+      "subPlots": [
+        "unsettlingRumor"
+      ],
+      "cast": {
+        "boyStudent": "conspiracyTheorist",
+        "richStudent": "brain",
+        "mysteryBoy": "keyPerson"
+      },
+      "incidents": [
+        {
+          "day": 2,
+          "incident": "murder",
+          "culprit": "boyStudent"
+        },
+        {
+          "day": 3,
+          "incident": "hospitalIncident",
+          "culprit": "mysteryBoy"
+        }
+      ],
+      "story": "The rich man's daughter and her lover were plotting a wicked scheme.\n\nThen an unlucky boy happened to arrive. Fearing he would get in the way of their plan, the two resolved to kill him. Being careful, they were also secretly working on another plan: take the grandmother of the boy, who was in the hospital, hostage, and make him pull the trigger himself.\n\nWill the Protagonists properly work out who the unlucky boy is? And can they join forces and win the battle against the \"power duo\"?",
+      "mastermindHints": "The Main Plot and Subplot are fixed from the initial board, and it is self-evident that the Brain and the Conspiracy Theorist are assigned to the Boy Student and the Rich Man's Daughter. Likewise, because of An Unsettling Rumor, if the Brain is left at the school you lose on the spot. If the Protagonists do not seem to have grasped this, encourage a discussion before starting.\n\nOn Day 1, place \"Intrigue +1\" on the School, \"Intrigue +2\" on the Hospital and \"Paranoia +1\" on the Mystery Boy. Doing this means either you win or you get the Hospital Incident ready.\n\nOn Day 2 you have several options. Bringing the Mystery Boy close to the Boy Student is a good move. You may be able to win with the Murder, and even if not, you can advance his Paranoia.\n\nIf you have not won by Day 3, proceed with your plan based on the results of the first two days. Raise the Mystery Boy's Paranoia, or send the Rich Man's Daughter back to the School. Can the Protagonists play correctly to the very end? I look forward to seeing how they do.",
+      "description": "\"Unlucky Boy vs Power Duo\" is an FS script, but it is aimed at advanced players.\n\nIt is questionable whether this game can still be called Tragedy Looper, because in this script the Protagonists cannot loop.\n\nFor that reason the various elements have been kept to a minimum. This is a close-quarters shootout lasting only three days. Under the premise that there is no looping and no Final Guess, try to find out what paths to victory exist within the script.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "Complex Complex Complex Complex",
+      "creator": "The Delta Autonomy",
+      "difficultySets": [
+        {
+          "numberOfLoops": 3,
+          "difficulty": 5
+        }
+      ],
+      "catalogNumber": "FS-008",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 5
+        }
+      ],
+      "tragedySet": "firstSteps",
+      "daysPerLoop": 4,
+      "mainPlot": [
+        "lightAvenger"
+      ],
+      "subPlots": [
+        "hideousScript"
+      ],
+      "cast": {
+        "mysteryBoy": "serialKiller",
+        "illusion": "friend",
+        "officeWorker": "curmudgeon",
+        "journalist": "brain",
+        "doctor": "curmudgeon",
+        "scientist": "conspiracyTheorist"
+      },
+      "incidents": [
+        {
+          "day": 3,
+          "incident": "farawayMurder",
+          "culprit": "doctor"
+        },
+        {
+          "day": 4,
+          "incident": "missingPerson",
+          "culprit": "mysteryBoy"
+        }
+      ],
+      "story": "A voice echoes in your mind. It says it is your friend. It tells you that the news is nothing but fiction, that the city has been deceived and is running wild, and that ruin is drawing near.\n\nIs this just a delusion? No. In this world, that very illusion is the only guide that keeps you sane.\n\nDon't stop believing.",
+      "mastermindHints": "In the first loop, aim for an early finish with the Serial Killer. Place \"Move ↑↓\" on the Mystery Boy and kill the Illusion.\n\nIn the second loop, focus on the Illusion, that is, on how you place cards on the Board. If you make full use of the bluff of moving the Illusion, who is the Friend, toward the Serial Killer, Intrigue will happen on the Board more easily. Of course you want to put 2 Intrigue on the City, but putting some on the Hospital as well widens the field of Brain candidates. If in the process you manage to put an Intrigue counter on the Illusion herself, going for the Faraway Murder is also a good option.\n\nThe third loop is basically the same. Since you no longer need to hide the Brain, use it actively if you can put Intrigue on the City. If the Illusion is removed by a Goodwill ability, your paths to victory narrow. Do not forget the option of placing \"Forbid Goodwill\" on the Board.",
+      "description": "\"Complex Complex Complex Complex\" is a slightly tricky FS script. It aims to handle the truly complex and fearsome character, the Illusion, in a simple way, and it is ideal for learning what kind of influence she has on a script.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "Evil Primes",
+      "creator": "Hopkins Loopers",
+      "difficultySets": [
+        {
+          "numberOfLoops": 4,
+          "difficulty": 4
+        },
+        {
+          "numberOfLoops": 3,
+          "difficulty": 7
+        }
+      ],
+      "catalogNumber": "HSA-007",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 40
+        }
+      ],
+      "tragedySet": "primeEvil",
+      "daysPerLoop": 6,
+      "mainPlot": [
+        "cursedLand"
+      ],
+      "subPlots": [
+        "thoseHabits",
+        "witchsCurse"
+      ],
+      "cast": {
+        "richStudent": "person",
+        "shrineMaiden": "person",
+        "alien": "lovedOne",
+        "godlyBeing": [
+          "ghost",
+          {
+            "enters on loop": 3
+          }
+        ],
+        "policeOfficer": "witch",
+        "informer": "person",
+        "popIdol": "person",
+        "journalist": "person",
+        "doctor": "showOff",
+        "patient": "serialKiller",
+        "henchman": "conspiracyTheorist"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "sacrilegiousMurder",
+          "culprit": "journalist"
+        },
+        {
+          "day": 2,
+          "incident": "increasingUnease",
+          "culprit": "popIdol"
+        },
+        {
+          "day": 3,
+          "incident": "darkRumor",
+          "culprit": "henchman"
+        },
+        {
+          "day": 4,
+          "incident": "awakenedCurse",
+          "culprit": "Hospital"
+        },
+        {
+          "day": 5,
+          "incident": "missingPerson",
+          "culprit": "alien"
+        },
+        {
+          "day": 6,
+          "incident": "nightMadness",
+          "culprit": "School"
+        }
+      ],
+      "story": "Oh, how terrible. Far too many curses are spreading through this town.\n\nTonight the shrine that venerates an accursed god awakens, and in the city a police officer learns the secret of his own family line. Victims appear, a distorted rumor is foolishly put to the test in the uneasy town, and the curses of the piled-up dead awaken anew.\n\nBeware the countless curses that run about bringing death. At the very least, do not let yourselves become the victims.",
+      "mastermindHints": "Spread as many curses as you can and prepare the means to kill the Protagonists. The more characters die, the easier it is for curses to possess the Protagonists. If possible, carry out the killing on the Night of Madness on Day 6 so that the Main Plot is disguised. To that end, make sure the incidents on Day 3 and Day 4 do happen.\n\nWith curses, actively kill characters in the City and hide the Witch's identity. Role holders other than the Witch tend to lead to trouble when you have them possessed, so lower their priority.\n\nPlace Paranoia counters on incident culprits and on the Alien. A killing by the Loved One can happen regardless of the Main Plot, so it is the strongest winning line, also for hiding the truth. If you judge that you cannot fully hide the identities of the Doctor and the Patient, placing Paranoia on the Doctor as well makes winning easier.\n\nIn the Final Guess, hide one of the Ghost, the Witch or the Conspiracy Theorist all the way. It is rare, but a line where you hide the Serial Killer and the Show-Off completely is also possible.",
+      "description": "\"Evil Prime\" is a script for intermediate players, aimed at those who have played Tragedy Looper itself a few times. On the other hand, no experience with HSA is required, so it can also be played as an introduction to HSA.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "Hatching",
+      "creator": "シェフィオン",
+      "difficultySets": [
+        {
+          "numberOfLoops": 5,
+          "difficulty": 3
+        },
+        {
+          "numberOfLoops": 4,
+          "difficulty": 4
+        }
+      ],
+      "catalogNumber": "HSA-008",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 41
+        }
+      ],
+      "tragedySet": "primeEvil",
+      "daysPerLoop": 5,
+      "mainPlot": [
+        "moonlightBeast"
+      ],
+      "subPlots": [
+        "peopleDontListen",
+        "keyGirl"
+      ],
+      "cast": {
+        "girlStudent": "keyPerson",
+        "richStudent": "coward",
+        "shrineMaiden": "person",
+        "alien": "person",
+        "illusion": "person",
+        "policeOfficer": "person",
+        "informer": "werewolf",
+        "ai": "conspiracyTheorist",
+        "doctor": "showOff"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "barricade",
+          "culprit": "ai"
+        },
+        {
+          "day": 2,
+          "incident": "missingPerson",
+          "culprit": "richStudent"
+        },
+        {
+          "day": 3,
+          "incident": "awakenedCurse",
+          "culprit": "School"
+        },
+        {
+          "day": 4,
+          "incident": "sacrilegiousMurder",
+          "culprit": "doctor"
+        },
+        {
+          "day": 5,
+          "incident": "nightMadness",
+          "culprit": "City"
+        }
+      ],
+      "story": "The world has begun to break. Corpses overflow in the streets and people pray to God. They do not understand it themselves: why are they dying?\n\nYet another girl is crushed by despair and scatters curses. All she has left to rely on is herself and that unreliable machine. Even so, that girl must be protected, no matter what.\n\nFive days from now, the most vicious witch in this town, WerWolF, will hatch. On a restless moonlit night, a storm of calamity will resound.",
+      "mastermindHints": "In each loop, concentrate on building the CS. As long as the rules are not identified, the loop will almost never be broken. In order of priority: (1) 2 corpses (Intrigue) in the Hospital; (2) a total of 6 corpses (Intrigue) across all boards; (3) no Curse card can possess on Day 5; (4) a total of 3 Intrigue on corpses. You may use the Conspiracy Theorist's ability for this. Always make use of Missing Person; placing Intrigue on the School and linking it to the Curse cards is recommended.\n\nTake care of the A.I.'s Goodwill counters as much as possible. If the Informer is killed, the game is over. Next, watch out for the Doctor dying in an accident. Keep Paranoia counters on the Doctor to one at most. If things get hopeless, use the Curse well and kill the Girl Student.\n\nIn the end, the Protagonists will probably suspect that the Illusion, the Informer or the Police Officer is the Werewolf. It is best not to set an action card on the Police Officer.",
+      "description": "\"Hatching\" is a script for intermediate players. The difficulty varies greatly with the Mastermind's skill, so some familiarity is required of the Mastermind. It will be easier to run if you have played HSA once or twice and know the rules, and if you have experience with uncommon characters such as the Illusion and the A.I.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "Die, Makoto!",
+      "creator": "ｋｍ",
+      "difficultySets": [
+        {
+          "numberOfLoops": 4,
+          "difficulty": 4
+        }
+      ],
+      "catalogNumber": "HSA-009",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 42
+        }
+      ],
+      "tragedySet": "primeEvil",
+      "daysPerLoop": 1,
+      "mainPlot": [
+        "nobleBloodline"
+      ],
+      "subPlots": [
+        "thoseHabits",
+        "loveAffair"
+      ],
+      "cast": {
+        "boyStudent": "lover",
+        "teacher": "serialKiller",
+        "shrineMaiden": "lovedOne",
+        "alien": "vampire",
+        "blackCat": "person",
+        "popIdol": "lovedOne",
+        "ai": "ghost",
+        "scientist": "keyPerson"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "fountainFilth",
+          "culprit": "Hospital"
+        }
+      ],
+      "story": "Somewhere, the legend of \"Makoto Ito\", a conceptual figure who is forever despised, is still preserved. This man was notorious for the terrible reputation he earned in his friendships, above all his friendships with the opposite sex, and he is said to have met a tragic end.\n\nThe Boy Student at this school seems to be in much the same situation. On top of two-timing a mysterious girl who lives at the shrine and a lively girl who is active in the city, there are even rumors that he has laid hands on a female teacher at his school. As the legend, handed down without a break, foretells, the day of reckoning has finally come for him.\n\nYou may sit back and watch his comeuppance, laughing \"Serves him right, lol\", or you may lend a hand with a sigh of \"Good grief\".\n\nBut be careful. The legend has by now become a concept. There is no guarantee that the grudge of that \"Makoto Ito\" will not strike you as well. Do not stand by for too long; resolve the situation before you get caught in the backlash.",
+      "mastermindHints": "If you use the Black Cat to place \"Intrigue +1\" on the Shrine and \"Intrigue +2\" on the Hospital, you can guarantee two Intrigue counters on the Shrine. This means the Protagonists cannot escape the loop, however hard they struggle.\n\nThis script has few roles, and they are placed in a way that is easy to crack. Two of your actions are tied up by the two moves above, so use your last action to delay the release of information. I recommend moving the Serial Killer and Lover pair that are at the School.\n\nFrom the Protagonists' point of view, even once the two Loved Ones and the Lover are revealed, the remaining roles are not easy to work out. The keys are the combination of the Key Person and the Vampire, and the restrictions on the A.I.\n\nSince this is a one-day puzzle, a Mastermind victory is difficult. Why not become the grudge of Makoto Ito, who wants the legend broken, and enjoy watching in how many Loops the Protagonists solve the mystery?",
+      "description": "\"Die, Makoto!\" is one of the one-day scripts, and it uses HSA as its tragedy set. If you have played HSA at least once you can enjoy it without any trouble, and since it takes little time it is also recommended when you are short on time.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "Nine Lives",
+      "creator": "Anantaammon",
+      "difficultySets": [
+        {
+          "numberOfLoops": 4,
+          "difficulty": 7
+        }
+      ],
+      "catalogNumber": "HSA-010",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 43
+        }
+      ],
+      "tragedySet": "primeEvil",
+      "daysPerLoop": 5,
+      "mainPlot": [
+        "cursedLand"
+      ],
+      "subPlots": [
+        "thoseHabits",
+        "monsterIntrigue"
+      ],
+      "cast": {
+        "richStudent": "serialKiller",
+        "alien": "lovedOne",
+        "godlyBeing": [
+          "ghost",
+          {
+            "enters on loop": 2
+          }
+        ],
+        "blackCat": "showOff",
+        "policeOfficer": "person",
+        "ai": "person",
+        "patient": "conspiracyTheorist",
+        "soldier": "person"
+      },
+      "incidents": [
+        {
+          "day": 2,
+          "incident": "darkRumor",
+          "culprit": "ai"
+        },
+        {
+          "day": 4,
+          "incident": "executioner",
+          "culprit": "alien"
+        },
+        {
+          "day": 5,
+          "incident": "evangeliumDead",
+          "culprit": "Shrine"
+        }
+      ],
+      "story": "After crossing countless worlds, you have finally come this far. This is the final battle to kill a certain \"Mastermind\".\n\nA witch cursed the \"Mastermind\" and turned him into a cat. The \"Mastermind\" no longer has any power: no henchmen, no allies, and no power to move people around like pieces on a board.\n\nYet he is as cunning as ever. To buy himself time to escape, he has assembled one last puzzle. If you can finish him off here, you will be able to end every tragedy.\n\nBut he has nine lives. Can the Protagonists win this final battle and escape their fate?",
+      "mastermindHints": "To escape this battle unharmed as the Mastermind, you must slow the Protagonists down and make them waste Loops.\n\nThe Protagonists' goal is clear, and this time you are asked to fight them on equal terms, unlike usual. However, the decisions in this battle are dilemmas and none of them is one-sided. A decision the Protagonists make may hurt them later, so they may hesitate. Conversely, a decision that hurts you may bring you great benefit later.\n\nThe game goes on as long as you are alive, so do not fixate on killing the Protagonists. Of course, if you can kill them, do so to end the Loop early.",
+      "description": "\"Nine Lives\" is not an ordinary Tragedy Looper script. Both the Mastermind and the Protagonists need enough background to understand its special rules well, so every participant must be an experienced player.\n\nInstead of unraveling a mystery, the Protagonists take on a monster, and that structure offers a fresh kind of fun. It should be an appealing script for advanced players. Give it a try when you are tired of ordinary tragedies.",
+      "translator": "Claude (OCR and machine translation, unreviewed)",
+      "specialRules": [
+        "The A.I. is a Person.",
+        "The Mastermind cannot use \"Intrigue +2\".",
+        "At the start of the game, set the Extra Gauge to 9. If an ability or incident would kill the Black Cat, reduce the Extra Gauge by 1 instead.",
+        "If the Extra Gauge is not 0, the Protagonists lose at the end of each Loop, and also cannot make the Final Guess.",
+        "If the Protagonists are dead in the final Loop, they cannot make the Final Guess.",
+        "When a Curse card is to be attached, if the Black Cat can be chosen, the Mastermind must choose the Black Cat. In that case, instead remove the Curse card, reduce the Extra Gauge by 1, and place 2 Paranoia counters on the Black Cat."
+      ]
+    },
+    {
+      "title": "3GK48",
+      "creator": "k m",
+      "difficultySets": [
+        {
+          "numberOfLoops": 4,
+          "difficulty": 3
+        },
+        {
+          "numberOfLoops": 3,
+          "difficulty": 5
+        }
+      ],
+      "catalogNumber": "MC-013",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 31
+        }
+      ],
+      "tragedySet": "mysteryCircle",
+      "daysPerLoop": 5,
+      "mainPlot": [
+        "dropStrychnine"
+      ],
+      "subPlots": [
+        "masterDetective",
+        "anAbsoluteWill"
+      ],
+      "cast": {
+        "classRep": "friend",
+        "mysteryBoy": "brain",
+        "policeOfficer": "privateInvestigator",
+        "officeWorker": "fool",
+        "informer": "person",
+        "popIdol": "keyPerson",
+        "journalist": "conspiracyTheorist",
+        "ai": "obstinate",
+        "henchman": "poisoner"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "increasingUnease",
+          "culprit": "officeWorker"
+        },
+        {
+          "day": 2,
+          "incident": "closedCircle",
+          "culprit": "ai"
+        },
+        {
+          "day": 3,
+          "incident": "portent",
+          "culprit": "henchman"
+        },
+        {
+          "day": 5,
+          "incident": "terrorism",
+          "culprit": "mysteryBoy"
+        }
+      ],
+      "story": "In three days, the live show of Amane Yurina, the hugely popular idol who takes the center spot in Team S.A. of the red-hot idol group \"3GK48\", is about to begin!\n\n...What? A theft, at a time like this?! The venue is being sealed off for the investigation, and a death threat has arrived too. What's going to happen to us now?!\n\nAh, if only there were someone like a master detective from an anime right now!",
+      "mastermindHints": "There are two basic ways to win: kill the Pop Idol with the Poisoner's ability, or trigger Terrorism inside the city that Closed Circle has locked down.\n\nIn Loop 1, trigger the Poisoner's killing ability on Day 2. At that timing, place Intrigue +2 on the Pop Idol and make it look as though the Killer's ability did it; that is even better.\n\nFrom Loop 2 onward, the Day 1 Increasing Unease will probably not be able to occur, so rather than aiming for a kill on Day 2, it is better to aim for the kill in line with the Day 3 Portent. If you move the Mystery Boy into the city before Closed Circle occurs, you can also supply the Intrigue counters for the final-day Terrorism, which makes the fight easier.\n\nBy Loop 3, many of the ways to defeat the Protagonists have been revealed. Rather than forcing a character kill, keep in view the option of killing the Protagonists by causing four incidents.",
+      "description": "\"3GK48\" is a script for beginners to intermediate players. If you have played MC at least once, you can enjoy it. Incidentally, it is read \"Sangeki Forty-Eight\".\n\nTrue to its flavor of a tragedy unfolding at an idol's live show, how you handle the Pop Idol is important for the Mastermind.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "A Demonic Cat Brings Death",
+      "creator": "k m",
+      "difficultySets": [
+        {
+          "numberOfLoops": 4,
+          "difficulty": 4
+        }
+      ],
+      "catalogNumber": "MC-014",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 32
+        }
+      ],
+      "tragedySet": "mysteryCircle",
+      "daysPerLoop": 5,
+      "mainPlot": [
+        "dropStrychnine"
+      ],
+      "subPlots": [
+        "hiddenFreak",
+        "danceFools"
+      ],
+      "cast": {
+        "transferStudent": [
+          "poisoner",
+          {
+            "enters on day": 5
+          }
+        ],
+        "alien": "friend",
+        "godlyBeing": [
+          "person",
+          {
+            "enters on loop": 2
+          }
+        ],
+        "blackCat": "keyPerson",
+        "policeOfficer": "person",
+        "ai": "fool",
+        "doctor": "friend",
+        "scientist": "person",
+        "soldier": "serialKiller"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "serialMurder",
+          "culprit": "blackCat"
+        },
+        {
+          "day": 2,
+          "incident": "serialMurder",
+          "culprit": "blackCat"
+        },
+        {
+          "day": 3,
+          "incident": "increasingUnease",
+          "culprit": "ai"
+        },
+        {
+          "day": 4,
+          "incident": "serialMurder",
+          "culprit": "blackCat"
+        },
+        {
+          "day": 5,
+          "incident": "serialMurder",
+          "culprit": "blackCat"
+        }
+      ],
+      "story": "The Black Death... a plague that once swept through Europe, said to have claimed half of the population of the time. And now it is reported that a similar epidemic has been seen.\n\nAre we, too, about to lose our lives? The apparent source of the infection is a single black cat... or is it really? For that matter, is this even a real epidemic?\n\nThis may be a malicious experiment. If so, where is the true culprit?",
+      "mastermindHints": "The Black Cat causes Serial Murder four times, so the Poisoner kills a Protagonist. Even if the Protagonists try to stop it by putting the Black Cat down, that is still a defeat, so the Mastermind basically wins by default. That said, the Poisoner's identity is easy to work out. Put all your effort into obstructing the loopholes described below and concealing information.\n\nThe Day 1 Incident can hint at the presence of a Private Investigator, so it may be worth keeping that in mind. It is best not to cause Increasing Unease until it is clear that the A.I. is the Fool.\n\nThere are two loopholes. One is to kill the Poisoner with the Alien during the Protagonists' ability phase on the final day. The other is to use the Scientist's Goodwill ability two or more times and keep the Extra Gauge at 3 or below. Against the former, moving characters in preparation for the final day is effective; against the latter, having the Serial Killer deal with the Scientist from the start, or using Forbid Goodwill on the Scientist, is effective.\n\nIn the Final Guess, hide one of the Friends. Avoid kills by the Serial Killer or the Alien as much as possible and protect the Friends at all costs.",
+      "description": "\"A Demonic Cat Brings Death\" is a script aimed at intermediate players. An understanding of Tragedy Looper is required, but no experience with Mystery Circle is needed, and it can also be enjoyed as your first MC game.\n\nIn this script the Protagonists basically cannot win and have to guess the roles, but there are small loopholes. Let's see which route the Protagonists choose.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "A World of Hope",
+      "creator": "げんさん",
+      "difficultySets": [
+        {
+          "numberOfLoops": 5,
+          "difficulty": 4
+        },
+        {
+          "numberOfLoops": 4,
+          "difficulty": 5
+        }
+      ],
+      "catalogNumber": "MC-015",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 33
+        }
+      ],
+      "tragedySet": "mysteryCircle",
+      "daysPerLoop": 4,
+      "mainPlot": [
+        "quiltIncidents"
+      ],
+      "subPlots": [
+        "masterDetective",
+        "danceFools"
+      ],
+      "cast": {
+        "boyStudent": "privateInvestigator",
+        "girlStudent": "fool",
+        "richStudent": "friend",
+        "mysteryBoy": "brain",
+        "shrineMaiden": "person",
+        "alien": "person",
+        "policeOfficer": "person",
+        "officeWorker": "friend",
+        "henchman": "conspiracyTheorist"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "portent",
+          "culprit": "girlStudent"
+        },
+        {
+          "day": 2,
+          "incident": "silverBullet",
+          "culprit": "mysteryBoy"
+        },
+        {
+          "day": 3,
+          "incident": "increasingUnease",
+          "culprit": "alien"
+        },
+        {
+          "day": 4,
+          "incident": "suicide",
+          "culprit": "officeWorker"
+        }
+      ],
+      "story": "This world is hopeless. Because of the Mastermind's malice, the Office Worker's future has been closed off.\n\nBut there is hope. If the Police Officer is given a careful explanation, the police will surely keep a close watch over him. Or so it is said, there is a Silver Bullet in this world that blows away malice and dispels despair.\n\nAt any rate, we must stake everything on that slender thread of hope and save this world from the brink of despair.\n\nWill the Protagonists be able to make the scattered hopes come true?",
+      "mastermindHints": "Until the Portent culprit is identified, it is recommended to start the Henchman in the City, and after that in the School. If it starts in the City, do not forget to move it to the School on Day 1 to make it a Portent culprit candidate. Placing Paranoia on the Boy Student as well, to increase the number of Portent culprit candidates, is also a good idea.\n\nThe key point up to Day 2 is not to let the Silver Bullet happen. In case the Portent gets prevented, keep the Mystery Boy away from the Boy Student.\n\nAfter that, keep placing Paranoia +1 on the Office Worker and the Alien. Increasing Unease places Paranoia on the Office Worker. If you keep placing Paranoia from Day 1, the suicide cannot be stopped whether or not Increasing Unease happens. Do not forget to watch out for the Police Officer's Goodwill ability. If a bodyguard is assigned to the Office Worker, it is a defeat.\n\nIf you have resources to spare, it is a good idea to hide the identity of the other Friend as well. If a Friend gets exposed by the Shrine Maiden or the Alien, a defeat in the Final Guess is also possible.",
+      "description": "\"A World of Hope\" is the one I can recommend most among this series of parallel worlds. It is suited to players who have played MC a few times, and to advanced players.\n\nIn this parallel world the suicide on the final day cannot be stopped, but the Protagonists can aim to break the loop by using the Silver Bullet or the Police Officer's protection.\n\nIt is difficult, but even if they fail to break the loop, it is still possible to expose a role in the Final Guess.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "Full Disclosure",
+      "creator": "げんさん",
+      "difficultySets": [
+        {
+          "numberOfLoops": 4,
+          "difficulty": 4
+        }
+      ],
+      "catalogNumber": "MC-016",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 34
+        }
+      ],
+      "tragedySet": "mysteryCircle",
+      "daysPerLoop": 4,
+      "mainPlot": [
+        "quiltIncidents"
+      ],
+      "subPlots": [
+        "masterDetective",
+        "danceFools"
+      ],
+      "cast": {
+        "boyStudent": "privateInvestigator",
+        "girlStudent": "fool",
+        "richStudent": "person",
+        "mysteryBoy": "brain",
+        "shrineMaiden": "friend",
+        "officeWorker": "friend",
+        "informer": "person",
+        "patient": "person",
+        "henchman": "conspiracyTheorist"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "portent",
+          "culprit": "girlStudent"
+        },
+        {
+          "day": 3,
+          "incident": "increasingUnease",
+          "culprit": "patient"
+        },
+        {
+          "day": 4,
+          "incident": "suicide",
+          "culprit": "shrineMaiden"
+        }
+      ],
+      "story": "This world is hopeless. Because of the Mastermind's malice, the Shrine Maiden's future has been closed off.\n\nBefore long the Protagonists will realize it: all they can do is uncover the full extent of that malice and strike back at the Mastermind.\n\nWill the Protagonists be able to uncover the full extent of this overflowing malice?",
+      "mastermindHints": "Until the Portent culprit is identified, it is recommended to start the Henchman in the City, and after that in the School. If it starts in the City, do not forget to move it to the School on Day 1 to make it a Portent culprit candidate. Placing Paranoia on the Boy Student as well, to increase the number of Portent culprit candidates, is also a good idea. However, hide the Conspiracy Theorist for the Final Guess.\n\nFrom Day 2 onward, keep placing Paranoia +1 on the Shrine Maiden and the Patient. If Increasing Unease occurs, add Paranoia to the Shrine Maiden. The suicide cannot be stopped whether or not Increasing Unease occurs. Since the suicide has to be made to happen without fail, you cannot fully stop the Shrine Maiden's Goodwill ability. Accept that, and take whatever measures are needed.",
+      "description": "\"Full Disclosure\" is one entry in a series that spans several parallel worlds.\n\nThe only way for the Protagonists to win in this parallel world is to strike back in the Final Guess. Stopping the Shrine Maiden's suicide is probably a pipe dream, but she will provide important information for the Final Guess.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "System: Breakdown, Or, the Melancholy of a Great Detective.",
+      "creator": "日辻葵",
+      "difficultySets": [
+        {
+          "numberOfLoops": 5,
+          "difficulty": 4
+        },
+        {
+          "numberOfLoops": 4,
+          "difficulty": 5
+        }
+      ],
+      "catalogNumber": "MC-017",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 35
+        }
+      ],
+      "tragedySet": "mysteryCircle",
+      "daysPerLoop": 5,
+      "mainPlot": [
+        "tightropePlan"
+      ],
+      "subPlots": [
+        "isolatedInstitutionPsycho",
+        "masterDetective"
+      ],
+      "cast": {
+        "boyStudent": "killer",
+        "teacher": "person",
+        "transferStudent": [
+          "person",
+          {
+            "enters on day": 3
+          }
+        ],
+        "popIdol": "person",
+        "journalist": "conspiracyTheorist",
+        "forensicSpecialist": "friend",
+        "ai": "therapist",
+        "scientist": "privateInvestigator",
+        "nurse": "paranoiac",
+        "henchman": "brain"
+      },
+      "incidents": [
+        {
+          "day": 2,
+          "incident": "closedCircle",
+          "culprit": "journalist"
+        },
+        {
+          "day": 3,
+          "incident": "silverBullet",
+          "culprit": "ai"
+        },
+        {
+          "day": 4,
+          "incident": "fakedSuicide",
+          "culprit": "boyStudent"
+        },
+        {
+          "day": 5,
+          "incident": "terrorism",
+          "culprit": "nurse"
+        }
+      ],
+      "story": "The city was suddenly sealed off. The A.I. went out of control, and the death of a student was reported. Then the system was invaded from the outside, culminating in an act of terror. The city collapsed, and the Protagonists were exposed to the danger of death.\n\nThe Great Detective watched it all alone, keeping a silent, quiet distance. He had no reason to act.\n\nBut his power is needed to stop the tragedy. The Protagonists should uncover a piece of the truth and ask for his help. If they do, knowing him, he will surely say this.\n\n\"...How very interesting.\"",
+      "mastermindHints": "Until Rule Y (the Main Plot) is revealed, disguise the script as The Black School. You may also use the Brain's ability. Isolated Institution Psycho starts the Extra Gauge at 1, and you can use it to shut down the Private Investigator.\n\nOnce Rule Y is cracked, your main routes to victory are the Killer's ability via the Silver Bullet or Faked Suicide. If the Protagonists use the A.I.'s Goodwill ability, the Silver Bullet is very likely to occur, so you can gain loops from that as well. However, be careful of Terrorism from the A.I. There are also roles that are revealed upon death, and the Forensic Specialist.\n\nOnce the Private Investigator's identity and the remaining rules are revealed, the Protagonists will start to see a path. If they reach the conclusion of raising the Extra Gauge to 2 and firing the Silver Bullet using the A.I.'s ability, they deserve unreserved praise.\n\nIn the Final Guess, hide either the Conspiracy Theorist or the Paranoiac.",
+      "description": "\"System: Breakdown, Or, the Melancholy of a Great Detective\" is a script for intermediate players. There are few characters that are easy to handle or that readily give up information, so the Protagonists' skill is put to the test. It is also a script that makes use of the Scientist and the A.I., so it is recommended if you want to use those characters.",
+      "translator": "Claude (OCR and machine translation, unreviewed)",
+      "specialRules": [
+        "The Henchman's starting area is always the City."
+      ]
+    },
+    {
+      "title": "Cat Killing Unit",
+      "creator": "unun( うぬん )",
+      "difficultySets": [
+        {
+          "numberOfLoops": 5,
+          "difficulty": 4
+        },
+        {
+          "numberOfLoops": 4,
+          "difficulty": 5
+        }
+      ],
+      "catalogNumber": "MC-018",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 36
+        }
+      ],
+      "tragedySet": "mysteryCircle",
+      "daysPerLoop": 5,
+      "mainPlot": [
+        "tightropePlan"
+      ],
+      "subPlots": [
+        "smellGunpowder",
+        "hiddenFreak"
+      ],
+      "cast": {
+        "girlStudent": "serialKiller",
+        "richStudent": "friend",
+        "teacher": "brain",
+        "godlyBeing": [
+          "serialKiller",
+          {
+            "enters on loop": 2
+          }
+        ],
+        "blackCat": "person",
+        "popIdol": "person",
+        "boss": [
+          "person",
+          {
+            "Turf": "Shrine"
+          }
+        ],
+        "soldier": "person",
+        "patient": "person",
+        "doctor": "killer"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "silverBullet",
+          "culprit": "patient"
+        },
+        {
+          "day": 2,
+          "incident": "closedCircle",
+          "culprit": "popIdol"
+        },
+        {
+          "day": 3,
+          "incident": "portent",
+          "culprit": "soldier"
+        },
+        {
+          "day": 4,
+          "incident": "terrorism",
+          "culprit": "richStudent"
+        },
+        {
+          "day": 5,
+          "incident": "hospitalIncident",
+          "culprit": "blackCat"
+        }
+      ],
+      "story": "That stray cat was just a cat.\n\nIt had settled in the shrine grounds a little while ago.\n\nIt was nobody's beloved pet, and it had no power to threaten people's lives. It was a completely ordinary cat, nothing unusual about it at all.\n\nBut...\n\nWe have to kill the cat.\n\nQuietly and swiftly, where no one can see.\n\nThe cat is there.\n\nBecause resisting the cat is the mission of the C.K.U. (Cat Killing Unit).\n\nThat was the cat.\n\nThank you in advance.",
+      "mastermindHints": "To avoid causing Incidents as much as possible, aim to have the Black Cat killed by the Serial Killer in every Loop.\n\nIn Loop 1, if you manage to place two Intrigue counters on the City, choose according to how the game is going between: ending the Loop by killing the Protagonists with Terrorism; causing no Incidents at all and showing the Protagonists a choice between Tightrope Plan and The Black School; or killing a Friend with the Serial Killer to hide the rule.\n\nOnce Rule Y is identified, the Goodwill abilities of many characters become a threat. The Protagonists will go after the Goodwill abilities of the Godly Being and the Soldier to make Incidents happen. Counter this with Forbid Goodwill.\n\nThe Goodwill abilities of the Doctor (Killer) and the Teacher (Brain) place Paranoia and reveal roles, which is troublesome. But you have to hide one of those roles to win the Final Guess, so let the Goodwill abilities through every Loop up to the very edge of what you can still win.\n\nThe Boss's ability is also in play, so it is important to keep him out of the Shrine as much as possible.",
+      "description": "\"Cat Killing Unit\" is a script for intermediate players. It is aimed at players who have played BTX and MC a few times and have a reasonable grasp of the rules' loss conditions.\n\nThe scenario centers on causing and preventing Incidents, and you can enjoy a game flow typical of MC.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "Itchy Trigger Finger",
+      "creator": "Roberta Yang",
+      "difficultySets": [
+        {
+          "numberOfLoops": 5,
+          "difficulty": 4
+        },
+        {
+          "numberOfLoops": 4,
+          "difficulty": 6
+        }
+      ],
+      "catalogNumber": "MC-019",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 37
+        }
+      ],
+      "tragedySet": "mysteryCircle",
+      "daysPerLoop": 7,
+      "mainPlot": [
+        "dropStrychnine"
+      ],
+      "subPlots": [
+        "anAbsoluteWill",
+        "trickyTwins"
+      ],
+      "cast": {
+        "richStudent": "twin",
+        "classRep": "paranoiac",
+        "transferStudent": [
+          "keyPerson",
+          {
+            "enters on day": 4
+          }
+        ],
+        "officeWorker": "fool",
+        "popIdol": "person",
+        "journalist": "person",
+        "boss": [
+          "poisoner",
+          {
+            "Turf": "City"
+          }
+        ],
+        "doctor": "person",
+        "nurse": "obstinate",
+        "soldier": "person"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "hospitalIncident",
+          "culprit": "nurse"
+        },
+        {
+          "day": 3,
+          "incident": "increasingUnease",
+          "culprit": "officeWorker"
+        },
+        {
+          "day": 4,
+          "incident": "portent",
+          "culprit": "richStudent"
+        },
+        {
+          "day": 7,
+          "incident": "bestialMurder",
+          "culprit": "boss"
+        }
+      ],
+      "story": "A sprawling metropolis lies under the thumb of a crime syndicate. Through the intelligence network of his subordinates and a go-between, he has learned when she is due to arrive: a witness who could prove vital to the hospital bombing he is planning. He immediately puts together an intricate plot, to carry out the bombing and to silence the witness as well. Everything is arranged as perfectly as clockwork.\n\nBut there was one fool. He does not understand the significance of what he saw. Yet he sets off panic and spreads confusion, and the commotion brings the delicate clockwork crashing down.\n\nCan you make use of the fool's coincidences, protect her, and free the city from the syndicate's grip?",
+      "mastermindHints": "The Hospital Incident and the Portent are guaranteed to happen, so use the Poisoner's ability to kill the Transfer Student who arrives on Day 4. This is basically a guaranteed win. It is even better to place Paranoia on the Rich Man's Daughter on Day 1 to disguise the reaction.\n\nIf the Office Worker causes Increasing Unease, there is a risk of losing. Since the Transfer Student has not arrived yet, the Poisoner's ability has to be used on someone unrelated. Delay the Fool being exposed by his ability use, or watch how much the Protagonists have noticed and then interfere by forbidding the Journalist's Goodwill.\n\nIf that fails, go for Bestial Murder. Use Increasing Unease to place Paranoia on the Boss. The days are long, but it needs 5 Paranoia, and the Nurse, the Doctor and the Soldier are troublesome. Kill one of those three with the Poisoner and then play carefully.\n\nIn the Final Guess, hide the Paranoiac. The Protagonists cannot tell her apart from the Obstinate.",
+      "description": "\"Itchy Trigger Finger\" is a script for intermediate players, aimed at those who have played at least one game with MC before. It makes full use of the Extra Gauge mechanism, and its added special rule creates a distinctive experience.",
+      "translator": "Claude (OCR and machine translation, unreviewed)",
+      "specialRules": [
+        "All boards are also treated as the City."
+      ]
+    },
+    {
+      "title": "In flagrante delicto",
+      "creator": "あかしあ",
+      "difficultySets": [
+        {
+          "numberOfLoops": 6,
+          "difficulty": 5
+        },
+        {
+          "numberOfLoops": 5,
+          "difficulty": 7
+        }
+      ],
+      "catalogNumber": "MC-020",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 38
+        }
+      ],
+      "tragedySet": "mysteryCircle",
+      "daysPerLoop": 5,
+      "mainPlot": [
+        "blackSchool"
+      ],
+      "subPlots": [
+        "isolatedInstitutionPsycho",
+        "masterDetective"
+      ],
+      "cast": {
+        "teacher": "person",
+        "shrineMaiden": "privateInvestigator",
+        "godlyBeing": [
+          "conspiracyTheorist",
+          {
+            "enters on loop": 2
+          }
+        ],
+        "blackCat": "person",
+        "popIdol": "brain",
+        "journalist": "therapist",
+        "doctor": "paranoiac",
+        "patient": "friend",
+        "soldier": "person"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "silverBullet",
+          "culprit": "godlyBeing"
+        },
+        {
+          "day": 4,
+          "incident": "serialMurder",
+          "culprit": "popIdol"
+        },
+        {
+          "day": 5,
+          "incident": "suicide",
+          "culprit": "patient"
+        }
+      ],
+      "story": "The detective did not notice.\n\nHe did not notice the shooting of a girl and the gun suicide of a boy that are about to happen, nor that the gun handed over by this land's evil god is precisely what pulls the trigger.\n\nThe barrier the evil god has raised is thick and dulls the detective's mind. But that god looks down on humans. Sooner or later he will gloat and lay out the whole affair.\n\nLittle does he know that we can travel back in time.\n\nCome, then. Let us break the barrier, wake the detective, and go catch the handover of the gun in the act.",
+      "mastermindHints": "Place Paranoia on the Patient every day and keep the Journalist away from the Hospital. Then the Suicide will happen and you win for certain. In the Final Guess you are fine as long as you stop the Shrine Maiden's ability. So the only winning line for the Protagonists is to trigger The Silver Bullet on Day 1.\n\nTo do so, from Loop 2 onward, with the Extra Gauge at 0, they must place \"Forbid Movement\" on the Shrine Maiden and the Godly Being. For that, the Extra Gauge must be raised to 3 in the previous loop.\n\nThe Godly Being appears from Loop 2 onward. If the Protagonists make full use of the Journalist's and the Soldier's Goodwill abilities, the script falls apart. On Day 1, always place \"Move ↑↓\" on the Godly Being.\n\nOnce the culprit of The Silver Bullet, the culprit of Serial Murder and the Private Investigator are revealed, the winning line opens up. Remove the Paranoia from the Pop Idol and prevent the incidents from happening. However, if they use various Goodwill abilities you will not make it in time. If you judge it to be too tough, go for killing the Patient.\n\nIn the Final Guess, defend to the end a role that the Shrine Maiden did not reveal. The Conspiracy Theorist and the Therapist are the candidates.",
+      "description": "\"In flagrante delicto\" is aimed at Mastermind and Protagonist players who have played MC several times.\n\nIt is a puzzle-style script built around a nasty mystery. Do not relax just because there are many loops. What matters is when you notice the structure of the script... Perhaps it is already too late.\n\nPlease try it with 5 loops.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "Dawn of the Tragedies",
+      "creator": "十六夜",
+      "difficultySets": [
+        {
+          "numberOfLoops": 5,
+          "difficulty": 7
+        }
+      ],
+      "catalogNumber": "MC-022",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 39
+        }
+      ],
+      "tragedySet": "mysteryCircle",
+      "daysPerLoop": 5,
+      "mainPlot": [
+        "blackSchool"
+      ],
+      "subPlots": [
+        "trickyTwins",
+        "masterDetective"
+      ],
+      "cast": {
+        "boyStudent": "twin",
+        "girlStudent": "person",
+        "richStudent": "paranoiac",
+        "shrineMaiden": "friend",
+        "policeOfficer": "brain",
+        "officeWorker": "conspiracyTheorist",
+        "informer": "privateInvestigator",
+        "doctor": "person",
+        "patient": "person"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "increasingUnease",
+          "culprit": "officeWorker"
+        },
+        {
+          "day": 3,
+          "incident": "suicide",
+          "culprit": "shrineMaiden"
+        },
+        {
+          "day": 5,
+          "incident": "bestialMurder",
+          "culprit": "boyStudent"
+        }
+      ],
+      "story": "The wielder of malice murmurs alone: let there be darkness.\n\nAnd so, the darkness was here.",
+      "mastermindHints": "What is demanded is not the script itself but knowledge of how the 6 tragedy sets interact with each other.\n\nOf course you can make the Paranoia counters from the Paranoiac look like the Conspiracy Theorist, but you can also pass off the Suicide as a Murder or a Faraway Murder, and the Brain as an Unsettling Rumor. Moreover, by acting as if a role that does not exist were on the board, you can make the Protagonists misjudge the set itself.\n\nYour all-round ability as a Mastermind is being tested. Give it everything you have and let us watch the dawn of the tragedies together.",
+      "description": "\"Dawn of the Tragedies\" has special rules that assume mastery of Tragedy Looper itself and is aimed at advanced players only. For players who are not used to the game it can turn out dull, so please be careful.\n\nIts tragedy set is MC, but even that information is not revealed from the Protagonists' point of view. Hand the Protagonists the 6 summary sheets and let them stare at them to their heart's content.\n\nThe script itself is for beginners to intermediate players. If you rewrite the open sheet, you can enjoy it as a 3-loop, roughly 4-star experience.",
+      "translator": "Claude (OCR and machine translation, unreviewed)",
+      "specialRules": [
+        "The tragedy set in use is hidden information.",
+        "The names of the incidents that occur are hidden information.",
+        "If there is an Extra Gauge value, it is hidden information.",
+        "At the start of each loop, the Leader may ask the Mastermind exactly one question. The Mastermind must answer truthfully with Yes or No. If the question can be answered with neither Yes nor No, the Mastermind smiles silently."
+      ]
+    },
+    {
+      "title": "Hero License",
+      "creator": "げんさん",
+      "difficultySets": [
+        {
+          "numberOfLoops": 5,
+          "difficulty": 3
+        },
+        {
+          "numberOfLoops": 4,
+          "difficulty": 4
+        }
+      ],
+      "catalogNumber": "MZ-007",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 19
+        }
+      ],
+      "tragedySet": "midnightZone",
+      "daysPerLoop": 5,
+      "mainPlot": [
+        "fatedConnections"
+      ],
+      "subPlots": [
+        "unsafeTrigger",
+        "showtimeDeath"
+      ],
+      "cast": {
+        "richStudent": "person",
+        "classRep": "friend",
+        "teacher": "person",
+        "shrineMaiden": "factor",
+        "godlyBeing": [
+          "person",
+          {
+            "enters on loop": 3
+          }
+        ],
+        "policeOfficer": "person",
+        "popIdol": "conspiracyTheorist",
+        "ai": "magician",
+        "patient": "serialKiller",
+        "nurse": "immortalRole"
+      },
+      "incidents": [
+        {
+          "day": 2,
+          "incident": "conspiracies",
+          "culprit": "richStudent"
+        },
+        {
+          "day": 3,
+          "incident": "breakthrough",
+          "culprit": "classRep"
+        },
+        {
+          "day": 4,
+          "incident": "fakedSuicide",
+          "culprit": "nurse"
+        },
+        {
+          "day": 5,
+          "incident": "uproar",
+          "culprit": "policeOfficer"
+        }
+      ],
+      "story": "A perfectly ordinary town. But one day the gears went awry, and \"Death\" began to eat away at the town. Not knowing that a great malice lay behind it, people began to walk towards death of their own accord.\n\nAnd the Protagonists repeat. But the repetition wove ties of cause and effect, increasing the number of people they must protect and making the fight all the harsher.\n\nThe daughter of a notable family who schemes. A detective who incites a riot. An immortal race that longs for its own death. A Shrine Maiden whose true intent is hidden. An ancient relic that is not even human. The murderer and the god alike.\n\nI will protect them all. That resolve itself is the one and only \"Hero License\".",
+      "mastermindHints": "Every winning route involves a murder: a Friend, the Key Person, a Factor who meets the condition, or Showtime of Death.\n\nIn Loop 1, on Day 1 place Intrigue on the Rich Man's Daughter and the Teacher so that the Culprit is not pinned down, trigger Conspiracies, and kill the Class Rep. In Loop 2, place Intrigue on the City, give the Factor the Key Person's ability, and kill it.\n\nThese attempts are your main line, but if they fail, fall back on the safety nets: spread Paranoia over as many characters as possible and trigger an Uproar, or use Faked Suicide to give the Immortal the Key Person's ability and kill it with the Serial Killer.\n\nIn the Final Guess you hide either the Conspiracy Theorist or the Magician. The Magician is easy to hide, but since the A.I. cannot pass as a Person, note that you must also hide at least one other non-Person Role. For that reason, it may be wise to play so that the Pop Idol and the Shrine Maiden get Forbid Goodwill, keeping their Roles from being revealed.",
+      "description": "\"Hero License\" sits somewhere between beginner and intermediate. The difficulty is not high, but it is aimed at players who have played BTX and MZ at least once and twice respectively, and who have a working grasp of the rules and Roles.\n\nThe script is characterised by Roles that change partway through the game and by effects that act on Role abilities.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "Popularity Period",
+      "creator": "あかしあ",
+      "difficultySets": [
+        {
+          "numberOfLoops": 5,
+          "difficulty": 3
+        },
+        {
+          "numberOfLoops": 4,
+          "difficulty": 5
+        }
+      ],
+      "catalogNumber": "MZ-008",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 20
+        }
+      ],
+      "tragedySet": "midnightZone",
+      "daysPerLoop": 6,
+      "mainPlot": [
+        "secretRecord"
+      ],
+      "subPlots": [
+        "diceOfGods",
+        "showtimeDeath"
+      ],
+      "cast": {
+        "richStudent": "conspiracyTheorist",
+        "classRep": "magician",
+        "mysteryBoy": "ninja",
+        "teacher": "serialKiller",
+        "shrineMaiden": "obstinate",
+        "alien": "person",
+        "popIdol": "brain",
+        "patient": "keyPerson",
+        "nurse": "immortalRole"
+      },
+      "incidents": [
+        {
+          "day": 2,
+          "incident": "increasingUnease",
+          "culprit": "shrineMaiden"
+        },
+        {
+          "day": 3,
+          "incident": "confession",
+          "culprit": "classRep"
+        },
+        {
+          "day": 4,
+          "incident": "confession",
+          "culprit": "mysteryBoy"
+        },
+        {
+          "day": 5,
+          "incident": [
+            "fakeIncident",
+            "confession"
+          ],
+          "culprit": "alien"
+        },
+        {
+          "day": 6,
+          "incident": "uproar",
+          "culprit": "nurse"
+        }
+      ],
+      "story": "Everybody adores the Patient! But they adore him so much that their love has become a bit heavy!\n\nSome try to confess their feelings; some stir up Paranoia to knock out their rivals; some murder their rivals; some, turned away at visiting hours, take it out on the Protagonists out of spite; some venture into forbidden love; and some, if they cannot have him, decide to kill the Patient. Ten people, ten kinds of romance, and the whole place is in an uproar.\n\nBut amid all this, a dark shadow is also trying to set the girls against one another.\n\nCan the Protagonists protect the Patient they love and manage to confess safely?\n\nNow, the battle for the beloved begins.",
+      "mastermindHints": "The Mastermind has many ways to win, but the script is very fragile in the Final Guess.\n\nIn Loop 1, aim to kill the Protagonists with the Fake Incident. Use Increasing Unease while placing \"Intrigue +2\" on the Shrine and \"Intrigue +1\" on the School. If that proves difficult, get 3 corpses or kill the Key Person.\n\nIn Loop 2 the Protagonists will probably trigger the Mystery Boy's ability. Claim to be the Magician and win. Of course, to hide the Roles and rules, keep aiming for the Fake Incident and the murder of the Key Person.\n\nFrom Loop 3 on, aim for the Mystery Boy's Confession, the Fake Incident and the murder of the Key Person. Avoid the Class Rep's Confession as much as possible, but once Roles have been revealed, go for it actively.\n\nFor Increasing Unease on Day 2, it is best if you can also place a Paranoia counter on the Rich Man's Daughter. The same goes for the other Roles and the Culprits of other Incidents, but keep an eye on what the Serial Killer is doing.\n\nThe Roles to hide are the Immortal, the Brain and the Conspiracy Theorist. Protect the ones you manage to hide until the end. It is a good idea to kill them early to avoid having their Roles revealed.",
+      "description": "\"Popularity Period\" is aimed at Mastermind and Protagonist players who have played Midnight Zone several times. The Mystery Boy is the Ninja and casually confesses, which makes this a nasty script.\n\nWatch whether the Protagonists can make full use of Goodwill abilities and Role abilities to see through the lies.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "They're Out to Get You",
+      "creator": "Hopkins Loopers",
+      "difficultySets": [
+        {
+          "numberOfLoops": 4,
+          "difficulty": 4
+        },
+        {
+          "numberOfLoops": 3,
+          "difficulty": 6
+        }
+      ],
+      "catalogNumber": "MZ-009",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 21
+        }
+      ],
+      "tragedySet": "midnightZone",
+      "daysPerLoop": 5,
+      "mainPlot": [
+        "maleConfrontation"
+      ],
+      "subPlots": [
+        "loveHateSpiral",
+        "unsafeTrigger"
+      ],
+      "cast": {
+        "richStudent": "friend",
+        "classRep": "person",
+        "shrineMaiden": "person",
+        "illusion": "factor",
+        "policeOfficer": "obstinate",
+        "journalist": "ninja",
+        "forensicSpecialist": "person",
+        "nurse": "person",
+        "scientist": "person"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "increasingUnease",
+          "culprit": "policeOfficer"
+        },
+        {
+          "day": 2,
+          "incident": "missingPerson",
+          "culprit": "scientist"
+        },
+        {
+          "day": 3,
+          "incident": "conspiracies",
+          "culprit": "richStudent"
+        },
+        {
+          "day": 4,
+          "incident": "serialMurder",
+          "culprit": "classRep"
+        },
+        {
+          "day": 5,
+          "incident": [
+            "fakeIncident",
+            "uproar"
+          ],
+          "culprit": "forensicSpecialist"
+        }
+      ],
+      "story": "That illusion was the secret hidden in the town.\n\nThe men maneuver to protect that secret, or to be toyed with by it, and wage a quiet battle among adults. Will the ninja lurking in the shadows be able to achieve his own goal? Not that it would lead to anything but the destruction of the town...",
+      "mastermindHints": "The Mastermind is bound by a secret rule as a restriction: \"Increasing Unease must not place Intrigue counters on the Journalist.\"\n\nTrigger as many Incidents as you can and spread as many Intrigue counters as you can. Start by placing them on the men, then the Shrine, the City and the Rich Man's Daughter. The Shrine helps with bluff setups (CS), while the Rich Man's Daughter and the City support your winning routes. If you manage to place Intrigue on the City, do not forget the procedure for winning by killing the Illusion.\n\nYou should aim for a win with the Fake Incident at some point. If you intend to, put the Paranoia counters from Increasing Unease and Conspiracies on the Forensic Specialist. If you place them there without intending to go for it, the Culprit gets exposed and a surprise attack becomes hard. Plan on springing it in Loop 2 or Loop 3.\n\nThe Friend is the easiest Role to hide in the Final Guess. If your other winning routes are shut down, there is a way to kill her, but you should avoid it as far as possible.",
+      "description": "\"They're Out to Get You\" is a script for intermediate players. Prior MZ experience hardly matters, and it can even be used for a first game of MZ. Note, however, that it uses the Illusion, a complicated character.",
+      "translator": "Claude (OCR and machine translation, unreviewed)",
+      "specialRules": [
+        "The Mastermind follows a certain hidden rule."
+      ]
+    },
+    {
+      "title": "Things Lurking in the Ninja Village",
+      "creator": "ロキルス",
+      "difficultySets": [
+        {
+          "numberOfLoops": 4,
+          "difficulty": 5
+        }
+      ],
+      "catalogNumber": "MZ-010",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 22
+        }
+      ],
+      "tragedySet": "midnightZone",
+      "daysPerLoop": 5,
+      "mainPlot": [
+        "secretRecord"
+      ],
+      "subPlots": [
+        "loveHateSpiral",
+        "unansweredHeart"
+      ],
+      "cast": {
+        "richStudent": "keyPerson",
+        "mysteryBoy": "witch",
+        "classRep": "person",
+        "alien": "conspiracyTheorist",
+        "blackCat": "person",
+        "policeOfficer": "friend",
+        "popIdol": "obstinate",
+        "ai": "magician",
+        "doctor": "brain"
+      },
+      "incidents": [
+        {
+          "day": 2,
+          "incident": "increasingUnease",
+          "culprit": "classRep"
+        },
+        {
+          "day": 3,
+          "incident": "missingPerson",
+          "culprit": "popIdol"
+        },
+        {
+          "day": 4,
+          "incident": "confession",
+          "culprit": "doctor"
+        },
+        {
+          "day": 5,
+          "incident": "serialMurder",
+          "culprit": "mysteryBoy"
+        }
+      ],
+      "story": "This was once a place where ninja lived. Their arts have long been lost, and it has declined into a mere tourist spot.\n\nIn such an age, a rumor spreads that a scroll bearing ancient techniques lies sleeping in the shrine. Hearing the rumor, people gather here. Whether any descendants of the old ninja are among them, who can say.\n\nJust what is the true nature of the scroll sealed in the shrine...?",
+      "mastermindHints": "Basically, you work through the Secret Record win conditions.\n\nIn Loop 1, if the Protagonists use the A.I.’s Goodwill ability and trigger the Confession, you simply win. In later loops, or if they do not use the A.I., trigger the Doctor’s Confession. If both are difficult, go for the Friend’s murder through Serial Murder.\n\nWhile meeting these win conditions, also aim to conceal the rules. To conceal Main Plot Y, Missing Person followed by the Sealed Item serves as your CS.\n\nConceal Subplot X as well. Trigger the Obstinate’s Incident by placing Paranoia counters, and hide the fact that they are the Obstinate. The Mystery Boy will declare Witch, but since the possibility of Ninja remains, that alone is not enough to decide. The Protagonists must deduce the Mystery Boy from the existence of the Magician and the Obstinate.\n\nOnce all the rules are revealed, the Conspiracy Theorist is the only thing you can still hide for the Final Guess. It is therefore better to use them as little as possible, but if you can keep your other information fully hidden, you may use them.\n\nFor the Final Guess, the Protagonists need to use the Alien and the A.I. to confirm the Immortal, the Friend and the Key Person. Forbidding Goodwill on the Alien risks revealing Unanswered Heart, so it should be done with care.",
+      "description": "“Things Lurking in the Ninja Village” is aimed at intermediate players and above; having played Mystery Zone (MZ) several times is recommended.\n\nThe Protagonists’ deduction is no easy task either, but the win conditions and the concealment of the rules keep the Mastermind busy, which makes this a particularly difficult script for the Mastermind. Make sure you fully understand the contents of MZ before playing.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "Minai-san Doesn’t Face Reality",
+      "creator": "十六夜",
+      "difficultySets": [
+        {
+          "numberOfLoops": 4,
+          "difficulty": 5
+        },
+        {
+          "numberOfLoops": 3,
+          "difficulty": 6
+        }
+      ],
+      "catalogNumber": "MZ-011",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 23
+        }
+      ],
+      "tragedySet": "midnightZone",
+      "daysPerLoop": 7,
+      "mainPlot": [
+        "secretRecord"
+      ],
+      "subPlots": [
+        "unsafeTrigger",
+        "showtimeDeath"
+      ],
+      "cast": {
+        "boyStudent": "person",
+        "richStudent": "immortalRole",
+        "shrineMaiden": "person",
+        "policeOfficer": "person",
+        "officeWorker": "magician",
+        "informer": "conspiracyTheorist",
+        "doctor": "factor",
+        "patient": "keyPerson",
+        "nurse": "brain"
+      },
+      "incidents": [
+        {
+          "day": 2,
+          "incident": "increasingUnease",
+          "culprit": "boyStudent"
+        },
+        {
+          "day": 3,
+          "incident": [
+            "fakeIncident",
+            "uproar"
+          ],
+          "culprit": "informer"
+        },
+        {
+          "day": 4,
+          "incident": "hospitalIncident",
+          "culprit": "policeOfficer"
+        },
+        {
+          "day": 6,
+          "incident": "serialMurder",
+          "culprit": "nurse"
+        }
+      ],
+      "story": "The giant general medical city, gathering the very forefront of medical research, was finally complete.\n\nIt all began with the whim of a very rich man who wanted to save his sickly only son. With the heart of the school city replaced by pharmaceutical research institutes, people began to gather there as in any other city.\n\nAs the population grew, life was meant to become more convenient and more comfortable. That was how it was supposed to go.\n\nA local doctor who lost his work. A nurse deeply indebted to him. A salesman for a pharmaceutical company that supplies private practitioners. And a girl with an immortal body who wandered in more or less by chance.\n\nGrudge, coincidence, and time travelers: the curtain rises on a three-way tragedy.",
+      "mastermindHints": "Just keep producing corpses and aim for Showtime of Death. Treat the Key Person’s murder and the Secret Record win condition as sub-plans that are nice to have if they happen to come together.\n\nThe Hospital Incident, full of romance, is a guaranteed win if it goes off with one or more Intrigue counters. You can also make full use of the Fake Incident to disguise the Factor as the Key Person and hedge with Serial Murder.\n\nWhile power play is easy, concealing information is hard. Be careful not to get carried away toying with the Protagonists, only to be overturned in the Final Guess.",
+      "description": "“Minai-san Doesn’t Face Reality” is a relatively standard script that throws the Protagonists off with a setup in which every area counts as a Hospital. It is aimed at players who have played MZ before.\n\nSet in a gigantic general hospital equipped with every kind of facility, the anger and resentment of those sacrificed to progress bare their fangs. Can you escape the blade that expresses that grudge in the number of deaths?",
+      "translator": "Claude (OCR and machine translation, unreviewed)",
+      "specialRules": [
+        "All areas are also treated as the “Hospital”.",
+        "The effect of the “Hospital Incident” is changed as follows.",
+        "If the board whose original name is Hospital has 1 or more [Intrigue counters] → all characters in the Hospital die.",
+        "If the board whose original name is Hospital has 2 or more [Intrigue counters] → the Protagonists die."
+      ]
+    },
+    {
+      "title": "Get those credits back! I'm fed up with these endless eight years!",
+      "creator": "パーン",
+      "difficultySets": [
+        {
+          "numberOfLoops": 4,
+          "difficulty": 5
+        },
+        {
+          "numberOfLoops": 3,
+          "difficulty": 7
+        }
+      ],
+      "catalogNumber": "MZ-012",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 24
+        }
+      ],
+      "tragedySet": "midnightZone",
+      "daysPerLoop": 8,
+      "mainPlot": [
+        "secretRecord"
+      ],
+      "subPlots": [
+        "worshippersApocalypse",
+        "unsafeTrigger"
+      ],
+      "cast": {
+        "boyStudent": "person",
+        "girlStudent": "person",
+        "richStudent": "person",
+        "classRep": "keyPerson",
+        "mysteryBoy": "magician",
+        "shrineMaiden": "person",
+        "officeWorker": "brain",
+        "policeOfficer": "factor",
+        "boss": [
+          "prophet",
+          {
+            "Turf": "Shrine"
+          }
+        ],
+        "doctor": "conspiracyTheorist"
+      },
+      "incidents": [
+        {
+          "day": 2,
+          "incident": "missingPerson",
+          "culprit": "richStudent"
+        },
+        {
+          "day": 4,
+          "incident": "serialMurder",
+          "culprit": "boyStudent"
+        },
+        {
+          "day": 6,
+          "incident": "serialMurder",
+          "culprit": "girlStudent"
+        },
+        {
+          "day": 8,
+          "incident": "suicide",
+          "culprit": "classRep"
+        }
+      ],
+      "story": "It is summer vacation, and the university students are enjoying their youth to the fullest. But they have forgotten. No, they were trying to forget... that the time for the grade announcements is almost here!\n\nThen a letter arrives. It is an invitation to a party from a strict and famous professor. If they fail to get that credit, they will have to repeat the year. Dark clouds swirl in the students’ hearts. And then someone brings up a rule: if the professor “weren’t around” before the grades were announced, the credit would be guaranteed.\n\nAt the party venue, someone sneers. It is someone who manipulates the students’ hearts in order to do away with the professor. We cannot let these promising students commit a crime. Stop the conspiracy!",
+      "mastermindHints": "In Loop 1, declare the Brain with the Office Worker and win. In Loop 2, aim for the Class Rep’s suicide. From Loop 3 on, aim for the Class Rep’s murder. Make use of the Magician’s ability too.\n\nLoops 1 and 2 are easy because you have strong winning lines. From Loop 3 on, however, nearly all your winning lines will have been revealed and things get tough. Start going for the Class Rep’s murder as needed.\n\nThe Boss’s Prophet ability also works on the Territory. If you sense danger, trigger it at the Doctor’s location. The best time for this is Loop 3 onward.\n\nKeeping the following points in mind will make the script easier to play. (1) Do not place cards on the Boss and the Doctor. (2) Do not activate the Boss unless it does not overlap with the Doctor’s movement destination. (3) Pass the Doctor off as the Prophet. (4) Pass the Doctor or a suitable student off as the Conspiracy Theorist.",
+      "description": "“Get those credits back! I’m fed up with these endless eight years!” is a script for advanced players who are used to tragedies.\n\nIts themes are an adult conspiracy, students who resist, and a summer vacation that never ends. The cast is made up of the students in MZ other than the Pop Idol, plus some suspicious-looking adults.\n\nThe troublesome special rule means that even experienced players should find it a fresh experience.",
+      "translator": "Claude (OCR and machine translation, unreviewed)",
+      "specialRules": [
+        "Every turn, between the Mastermind Ability Phase and the Protagonist Ability Phase, the Doctor moves one area clockwise.",
+        "If the Doctor is in the Hospital at the end of the final day, the Protagonists lose."
+      ]
+    },
+    {
+      "title": "Echoes of a Distant Present",
+      "creator": "Roberta Yang",
+      "difficultySets": [
+        {
+          "numberOfLoops": 8,
+          "difficulty": 4
+        },
+        {
+          "numberOfLoops": 6,
+          "difficulty": 6
+        }
+      ],
+      "catalogNumber": "MZ-013",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 25
+        }
+      ],
+      "tragedySet": "midnightZone",
+      "daysPerLoop": 4,
+      "mainPlot": [
+        "fatedConnections"
+      ],
+      "subPlots": [
+        "loveHateSpiral"
+      ],
+      "cast": {
+        "girlStudent": "person",
+        "classRep": "person",
+        "shrineMaiden": "obstinate",
+        "alien": "person",
+        "policeOfficer": "serialKiller",
+        "boss": [
+          "conspiracyTheorist",
+          {
+            "Turf": "City"
+          }
+        ],
+        "ai": "friend",
+        "patient": "friend"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "hospitalIncident",
+          "culprit": "shrineMaiden"
+        },
+        {
+          "day": 4,
+          "incident": [
+            "fakeIncident",
+            "serialMurder"
+          ],
+          "culprit": "ai"
+        }
+      ],
+      "story": "Again and again, the same world of pre-established harmony repeats. The hospital falls to rubble, and the glory fades from the city. No matter how many times they repeat, the culprit’s plan falls into the same mistakes, and stubbornness and fear rob everyone of their vision. However well you understand what is happening, the tragedy seems impossible to prevent.\n\nTo save the future, they must also be made to remember a memory that transcends time. The key lies in a yakuza boss and a young girl. Somewhere in the conflict he carries, and in her proud heart, there must remain the memory of a lost world in which each of them died alone.",
+      "mastermindHints": "On Day 1, play “Intrigue +1” on the Hospital and “Intrigue +2” on the City. If the Protagonists defend the City, you win by killing the Patient with the Hospital Incident. If they defend the Hospital, place Paranoia on the A.I. with the Conspiracy Theorist and win with the Fake Incident. You repeat this process, while maneuvering so that only the Obstinate’s identity stays hidden.\n\nIf every character acts according to their role, the Protagonists cannot win. But if the Shrine Maiden becomes the Key Person, the Hospital Incident cannot be triggered, and if the Boss becomes the Key Person, the Fake Incident becomes difficult. Either of these is the Protagonists’ winning line.\n\nTherefore, do not let a loop arise in which the Shrine Maiden or the Boss dies while everyone else survives. Watch out for the Serial Killer’s position and the Alien’s ability. Day 1 is especially vulnerable because two of your moves are tied up. After the Protagonists notice the truth, the safest single move is “Move ↑↓” on the Boss.\n\nYou do not need to worry about the Final Guess. After all, there isn’t one.",
+      "description": "“Echoes of a Distant Present” is a script for intermediate players. No MZ experience is required.\n\nIt confronts the Protagonists with a problem that looks unsolvable at first glance. Yet it demands an unexpected and clever unorthodox strategy that spans multiple loops.",
+      "translator": "Claude (OCR and machine translation, unreviewed)",
+      "specialRules": [
+        "Use the First Steps rules.",
+        "- There is only one Subplot.",
+        "- No Final Guess is held."
+      ]
+    },
+    {
+      "title": "Inevitable contamination",
+      "creator": "k m",
+      "difficultySets": [
+        {
+          "numberOfLoops": 5,
+          "difficulty": 5
+        },
+        {
+          "numberOfLoops": 4,
+          "difficulty": 6
+        }
+      ],
+      "catalogNumber": "MZ-014",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 26
+        }
+      ],
+      "tragedySet": "midnightZone",
+      "daysPerLoop": 4,
+      "mainPlot": [
+        "sealedItem"
+      ],
+      "subPlots": [
+        "worshippersApocalypse",
+        "loveHateSpiral"
+      ],
+      "cast": {
+        "richStudent": "person",
+        "classRep": "person",
+        "mysteryBoy": "magician",
+        "transferStudent": [
+          "brain",
+          {
+            "enters on day": 4
+          }
+        ],
+        "shrineMaiden": "friend",
+        "blackCat": "person",
+        "popIdol": "obstinate",
+        "journalist": "cultist",
+        "ai": "prophet"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "suicide",
+          "culprit": "popIdol"
+        },
+        {
+          "day": 2,
+          "incident": "uproar",
+          "culprit": "ai"
+        },
+        {
+          "day": 3,
+          "incident": "conspiracies",
+          "culprit": "journalist"
+        },
+        {
+          "day": 4,
+          "incident": "missingPerson",
+          "culprit": "classRep"
+        }
+      ],
+      "story": "Meow (These humans of late appear at the shrine out of nowhere, dump their trash and leave. How infuriating! Ever since that... what was it... “A.I.” or something showed up where the great trees of unknown origin stand, it has only gotten worse. It is utterly unforgivable. Hmph, is there no one who can do something about this?!)\n\n...Meow? (...What? You say I might be the root of the pollution?)",
+      "mastermindHints": "Use the effects of Conspiracies and Missing Person to place Intrigue counters on the Shrine. Both are easy to trigger thanks to the Cultist’s and the Prophet’s abilities, and if you make them happen you win.\n\nConversely, if the Prophet is in the same area, you can no longer trigger the Incident. To avoid this losing line, keep the culprits away from the City as much as possible. The Magician’s ability supports this. Make use of techniques such as moving the Class Rep to the School from Day 1, or forcing the Journalist to choose between moving and “Paranoia +1”.\n\nThe key is on which day the Protagonists use the A.I.’s ability. Either have it die by suicide for Day 4, or protect it for Day 3. Watch how the Protagonists decide.",
+      "description": "“Inevitable Contamination” is a script centered on a riddle that makes use of the Prophet. It is aimed at players who have played MZ, and it should also help you understand how the Prophet behaves.\n\nThere is no way to prevent Incidents from occurring, but once the trick is cracked, the Protagonists can escape the loop easily.",
+      "translator": "Claude (OCR and machine translation, unreviewed)",
+      "specialRules": [
+        "Remove “Diagonal Movement” from the Mastermind’s hand.",
+        "The Mastermind cannot use this card on any turn."
+      ]
+    },
+    {
+      "title": "Sweet Spot",
+      "creator": "SpaceTW",
+      "difficultySets": [
+        {
+          "numberOfLoops": 6,
+          "difficulty": 5
+        },
+        {
+          "numberOfLoops": 4,
+          "difficulty": 7
+        }
+      ],
+      "catalogNumber": "MZ-015",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 27
+        }
+      ],
+      "tragedySet": "midnightZone",
+      "daysPerLoop": 5,
+      "mainPlot": [
+        "fatedConnections"
+      ],
+      "subPlots": [
+        "diceOfGods",
+        "showtimeDeath"
+      ],
+      "cast": {
+        "transferStudent": [
+          "serialKiller",
+          {
+            "enters on day": 4
+          }
+        ],
+        "shrineMaiden": "immortalRole",
+        "godlyBeing": [
+          "serialKiller",
+          {
+            "enters on loop": 2
+          }
+        ],
+        "policeOfficer": "magician",
+        "officeWorker": "obstinate",
+        "ai": "conspiracyTheorist",
+        "scientist": "friend"
+      },
+      "incidents": [
+        {
+          "day": 3,
+          "incident": "confession",
+          "culprit": "shrineMaiden"
+        },
+        {
+          "day": 4,
+          "incident": "confession",
+          "culprit": "scientist"
+        },
+        {
+          "day": 8,
+          "incident": "breakthrough",
+          "culprit": "officeWorker"
+        }
+      ],
+      "story": "This hourglass exists across countless parallel worlds. When people's feelings pile up, the sand grows deep; when people's wills hold firm, the sand spills out from it.\n\nThe spiral of time around this world circles the hourglass, and the power to travel back in time is governed by it. You must understand this. Bring people's hearts together and find the \"sweet spot\" that breaks this tragedy.",
+      "mastermindHints": "With only 6 characters on the board, you are guaranteed to win Loop 1. Play so that no one dies, and keep the information you generate to a minimum.\n\nFrom Loop 2 onward you can win by killing any one character. If you manage to kill the Key Person, you can end the loop early, so make use of that. The Serial Killer's ability is the key to victory, but if the Protagonists use it, your roles will be exposed.\n\nThe most important thing is to avoid the Godly Being becoming the only corpse. If that cuts down the number of Serial Killers, the Protagonists' victory is guaranteed.\n\nNote that the Mastermind's ability, that is, the Magician's ability, cannot be used. On the other hand, the Magician is also someone you must hide in the Final Guess. Including preventing Confessions, it is wise to play toward removing Paranoia counters.",
+      "description": "\"Sweet Spot\" is a script for intermediate players and above, built around a special Ex Gauge. It can be played over 4 to 6 loops, so adjust it to the Protagonists' experience.\n\nIn this script the Ex Gauge represents the number of days per loop, and the game proceeds by lengthening and shortening loops as it changes. How it is used is up to the Protagonists. Be careful: with so few characters, you are vulnerable in the Final Guess.",
+      "translator": "Claude (OCR and machine translation, unreviewed)",
+      "specialRules": [
+        "The number of days per loop equals the value of the Ex Gauge.",
+        "The Ex Gauge starts at 5. Each time a Confession occurs, the Ex Gauge increases by 1; each time a Breakthrough occurs, it decreases by 1. The Ex Gauge is not reset between loops. If it would drop to 1 or lower, or rise to 11 or higher, it stays at its current value instead.",
+        "If the Ex Gauge is lower than the current day, the current loop ends on the current turn.",
+        "The Mastermind cannot use abilities (for example the Conspiracy Theorist's ability) during the Mastermind Ability Phase."
+      ]
+    },
+    {
+      "title": "Night at the Mansion",
+      "creator": "Hopkins Loopers",
+      "difficultySets": [
+        {
+          "numberOfLoops": 4,
+          "difficulty": 6
+        }
+      ],
+      "catalogNumber": "MZ-016",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 28
+        }
+      ],
+      "tragedySet": "midnightZone",
+      "daysPerLoop": 6,
+      "mainPlot": [
+        "secretRecord"
+      ],
+      "subPlots": [
+        "showtimeDeath",
+        "unansweredHeart"
+      ],
+      "cast": {
+        "boyStudent": "person",
+        "girlStudent": "conspiracyTheorist",
+        "richStudent": "keyPerson",
+        "shrineMaiden": "magician",
+        "alien": "brain",
+        "policeOfficer": "person",
+        "officeWorker": "magician",
+        "popIdol": "immortalRole",
+        "patient": "person"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "serialMurder",
+          "culprit": "boyStudent"
+        },
+        {
+          "day": 2,
+          "incident": "conspiracies",
+          "culprit": "richStudent"
+        },
+        {
+          "day": 3,
+          "incident": "confession",
+          "culprit": "officeWorker"
+        },
+        {
+          "day": 4,
+          "incident": "serialMurder",
+          "culprit": "boyStudent"
+        },
+        {
+          "day": 5,
+          "incident": "uproar",
+          "culprit": "policeOfficer"
+        },
+        {
+          "day": 6,
+          "incident": "suicide",
+          "culprit": "patient"
+        }
+      ],
+      "story": "The city hides countless secrets. Behind its quiet nights lie frenzy and scheming: murder, blackmail, anything goes. The realm of the night lets no one escape who has glimpsed that hidden side.\n\nAnd those who dance in the great metropolis are magicians. His words, her words, manipulate people and draw them into the clutches of the city. Come now, can you escape? Enjoy the thrilling showtime that the two Magicians put on!",
+      "mastermindHints": "In Loop 1, aim for an instant win by killing the Key Person. Use Forbid Goodwill on the Girl Student and Paranoia +1 on the Boy Student, then use the Conspiracy Theorist's ability to have the Serial Murder kill the Rich Man's Daughter. Forbid Goodwill is powerful because it also forbids movement.\n\nIn Loop 2, go for the Confession while also pursuing your other routes to victory. It is easy if the Protagonists come to use the Office Worker's ability, but they will not necessarily do so. You should keep aiming to kill the Rich Man's Daughter with Conspiracies or Serial Murder, and the Magicians' abilities are a great help here. Make full use of the Conspiracy Theorist's ability and spread Paranoia and Intrigue.\n\nIn the later loops you can also aim for the Showtime of Death win through the Uproar. However, character deaths reveal quite a lot of information, so be very careful about the Final Guess. The easiest roles to keep hidden are the Brain, the Shrine Maiden's Magician and the Immortal.",
+      "description": "\"Night at the Mansion\" is a script for advanced players, aimed at those who have already played MZ. It tests your all-round skill, as movement, killing, and loss conditions all interlock, and its biggest feature is the two Magicians.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "The Crimson Inquest",
+      "creator": "The Delta Autonomy",
+      "difficultySets": [
+        {
+          "numberOfLoops": 6,
+          "difficulty": 6
+        },
+        {
+          "numberOfLoops": 5,
+          "difficulty": 7
+        }
+      ],
+      "catalogNumber": "MZ-017",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 29
+        }
+      ],
+      "tragedySet": "midnightZone",
+      "daysPerLoop": 4,
+      "mainPlot": [
+        "devilsHand"
+      ],
+      "subPlots": [
+        "showtimeDeath",
+        "loveHateSpiral"
+      ],
+      "cast": {
+        "richStudent": "friend",
+        "classRep": "person",
+        "shrineMaiden": "immortalRole",
+        "alien": "keyPerson",
+        "officeWorker": "magician",
+        "journalist": "person",
+        "boss": [
+          "ninja",
+          {
+            "Turf": "Hospital"
+          }
+        ],
+        "nurse": "cultist",
+        "scientist": "obstinate"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "breakthrough",
+          "culprit": "scientist"
+        },
+        {
+          "day": 2,
+          "incident": "conspiracies",
+          "culprit": "richStudent"
+        },
+        {
+          "day": 3,
+          "incident": "increasingUnease",
+          "culprit": "journalist"
+        },
+        {
+          "day": 4,
+          "incident": "uproar",
+          "culprit": "shrineMaiden"
+        }
+      ],
+      "story": "The hospital director, a man of great power, longed for eternal life. Then he learned of a legend that the blood of an extraterrestrial life form could grant it.\n\nUsing his enormous influence and his loyal subordinates, he stoops to every kind of deed to fulfil his wish.\n\nThe outlook is grim. But a rebellion by the researchers may give the girl from another world and her friends the time to escape this terrible conspiracy.",
+      "mastermindHints": "This script is armed with robust PP. Make use of all of it. On Day 2, always place cards on the Alien and the Rich Man's Daughter and follow the steps below.\n\nLoop 1: Move the Alien and the Rich Man's Daughter into the same area on Day 2 and win with Conspiracies.\n\nLoop 2: On Day 2, place Intrigue +2 on the Alien and kill them with the Ninja.\n\nLoop 3: On Day 2, place Intrigue +2 on the Rich Man's Daughter and kill her with the Ninja.\n\nFrom Loop 4 onward, also consider placing Intrigue on the board. Triggering it is not easy, but the Uproar may become a way to win. Use the Cultist's ability at the decisive moment to gain a loop. To that end, it is also an option to save the Intrigue +2 on Day 2.\n\nYou will want to hide the Immortal for the Final Guess. Be aware of the effects of triggering the Uproar. The Protagonists may even try to cause an Uproar themselves, using the Journalist.",
+      "description": "\"The Crimson Inquest\" is a script for advanced players built mainly around PP. The way the script works becomes clear very quickly, so familiarity with MZ is not required. What matters is understanding Tragedy Looper itself.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "A Transfer Student Showed Up!",
+      "creator": "彩緋",
+      "difficultySets": [
+        {
+          "numberOfLoops": 5,
+          "difficulty": 3
+        },
+        {
+          "numberOfLoops": 4,
+          "difficulty": 5
+        }
+      ],
+      "catalogNumber": "WM-008",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 44
+        }
+      ],
+      "tragedySet": "cosmicMythology",
+      "daysPerLoop": 5,
+      "mainPlot": [
+        "kingYellow"
+      ],
+      "subPlots": [
+        "facelessGod",
+        "whispersFromDeep"
+      ],
+      "cast": {
+        "richStudent": "sacrifice",
+        "classRep": "faceless",
+        "transferStudent": [
+          "deepOne",
+          {
+            "enters on day": 5
+          }
+        ],
+        "teacher": "cultist",
+        "blackCat": "wizard",
+        "officeWorker": "paranoiac",
+        "journalist": "person",
+        "scientist": "person",
+        "henchman": "person"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "fireDemise",
+          "culprit": "richStudent"
+        },
+        {
+          "day": 2,
+          "incident": "houndDogScent",
+          "culprit": "scientist"
+        },
+        {
+          "day": 3,
+          "incident": "executioner",
+          "culprit": "officeWorker"
+        },
+        {
+          "day": 4,
+          "incident": "increasingUnease",
+          "culprit": "journalist"
+        },
+        {
+          "day": 5,
+          "incident": "fireDemise",
+          "culprit": "blackCat"
+        }
+      ],
+      "story": "Envoys from that distant land close in on the city.\nFlames burn, people fight, and they flee in terror.\nThe promised day of ruin is near.\nWill they overcome their fate and survive? ...\n\nJust kidding, nya.",
+      "mastermindHints": "For the counters you place on the Scientist, I recommend Paranoia counters in Loop 1 and Intrigue counters in Loop 2.\n\nThe most important thing is not to let the game reach Day 5. Once the Transfer Student's existence is known, the Protagonists will find it much easier to consider a Deep One, which not only brings a Protagonist victory closer but could also make the script itself dull.\n\nFor that reason, it is best to forget about The King in Yellow's end-of-Loop loss condition and not aim for it. Even in a Loop where the Extra Gauge has gone up, go for another loss condition if you can satisfy one.\n\nAs a guide: in Loops 1 and 2, use Fire of Demise (Day 1) or Hound Dog Scent; in Loop 3, use Increasing Unease followed by the Sacrifice's ability. By Loop 4, the Cultist's and Faceless's abilities will also become important.\n\nIf any of this information comes out (\"a Sacrifice exists\", \"everyone's death reveals who is Immortal\", \"there are two non-Immortal Goodwill Refusals\"), every rule is pinned down and the existence of the Deep One is revealed. How far you can steer the Protagonists toward that point is where the Mastermind shows their skill.",
+      "description": "\"A Transfer Student Showed Up!\" is a clear-cut script that can be recommended even to players who are not yet used to WM. At the same time it hides some quirky tricks, such as the Deep One who never appears on the board, so experienced players can enjoy it too.\n\nUnless you are a beginner, we strongly recommend taking it on with 4 Loops.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "Polnareff's Strange Daily Life",
+      "creator": "k m",
+      "difficultySets": [
+        {
+          "numberOfLoops": 5,
+          "difficulty": 5
+        },
+        {
+          "numberOfLoops": 4,
+          "difficulty": 6
+        }
+      ],
+      "catalogNumber": "WM-009",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 45
+        }
+      ],
+      "tragedySet": "cosmicMythology",
+      "daysPerLoop": 1,
+      "mainPlot": [
+        "kingYellow"
+      ],
+      "subPlots": [
+        "facelessGod",
+        "peopleWhoSaw"
+      ],
+      "cast": {
+        "girlStudent": "wizard",
+        "richStudent": "sacrifice",
+        "shrineMaiden": "person",
+        "mysteryBoy": "serialKiller",
+        "policeOfficer": "conspiracyTheorist",
+        "journalist": "witness",
+        "boss": [
+          "faceless",
+          {
+            "Turf": "School"
+          }
+        ],
+        "doctor": "person",
+        "henchman": "cultist"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "increasingUnease",
+          "culprit": "richStudent"
+        }
+      ],
+      "story": "I-I'll tell you exactly what just happened!\nWith all the mythos knowledge I've stored up, I will become the god of a new world! Nobody is going to get in my way! Hyaa-ha-ha-ha!\n...Oh, what a terrible thing.\nIt seems he has run into too many things he could not make head or tail of, and his mind has truly snapped.\nPoor man. There is nothing anyone can do for him now. The least we can do is send him off with our own hands.",
+      "mastermindHints": "In Loop 1, use Increasing Unease and the Witness to raise the Extra Gauge and win. Place \"Paranoia +1\" on the Journalist and \"Intrigue +1\" on the Rich Man's Daughter, and also make use of the Conspiracy Theorist's or the Faceless's ability.\n\nFrom Loop 2, also aim for the murder of the Wizard. Place cards in the same positions as in Loop 1 to hint at an incident, while leaving the target alone with the Serial Killer.\n\nFrom Loop 3, also aim for the Sacrifice's ability. Get \"Intrigue +2\" on the Rich Man's Daughter through using the Cultist, and place 2 Paranoia counters on her with Increasing Unease.\n\nIn Loops 2 and 3 you can also pursue the Loop 1 methods in parallel. It is a good idea to always keep \"Paranoia +1\" on the Journalist.",
+      "description": "\"Polnareff's Strange Daily Life\" is one of the one-day scripts, and it uses WM as its tragedy set. If you have played WM at least once you can enjoy it without any trouble, and since it takes little time it is also recommended when you are short on time.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "A Bouquet for the Innsmouth Look",
+      "creator": "ペロ王子",
+      "difficultySets": [
+        {
+          "numberOfLoops": 5,
+          "difficulty": 5
+        },
+        {
+          "numberOfLoops": 4,
+          "difficulty": 6
+        }
+      ],
+      "catalogNumber": "WM-010",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 46
+        }
+      ],
+      "tragedySet": "cosmicMythology",
+      "daysPerLoop": 4,
+      "mainPlot": [
+        "bloodyRites"
+      ],
+      "subPlots": [
+        "facelessGod",
+        "greatRace"
+      ],
+      "cast": {
+        "mysteryBoy": "deepOne",
+        "alien": "person",
+        "officeWorker": "faceless",
+        "popIdol": "serialKiller",
+        "journalist": "timeTraveler",
+        "ai": "immortalRole",
+        "patient": "wizard",
+        "nurse": "witch"
+      },
+      "incidents": [
+        {
+          "day": 3,
+          "incident": "increasingUnease",
+          "culprit": "ai"
+        },
+        {
+          "day": 4,
+          "incident": "massSuicide",
+          "culprit": "mysteryBoy"
+        }
+      ],
+      "story": "He is an ordinary Mystery Boy, the kind you can find anywhere, with a bad case of eighth-grader syndrome. But he had a secret that made everyone treat him as an enemy...\n\nRoll, roll... 1, 1, 1.\n\nYes, his APP was 3.",
+      "mastermindHints": "First, do not let the Protagonists confirm that Main Plot is not The King in Yellow. Second, it is important that they cannot tell the Immortals apart.\n\nThe Office Worker's Goodwill Refusal is your trump card for winning by surprise attack. Until the Loop after the Extra Gauge has risen to 2, place Forbid Goodwill to obstruct the Protagonists' abilities.\n\nIn Loop 1, take care that the Mystery Boy is not killed, and win by using the Time Traveler's ability in the Turn End phase of the last day. If it looks like Mass Suicide is about to be used from the A.I., evacuate the Office Worker and the Journalist from the City to hide that they are Immortals.\n\nFrom Loop 2 onward, if both the loss conditions of The King in Yellow and Bloody Rites are met, you simply win; otherwise aim for a win through the Time Traveler's ability or the murder of the Wizard.\n\nThe Loop after the Extra Gauge has risen to 2 is the final Loop. Build up Paranoia on the Mystery Boy without placing Forbid Goodwill on the Office Worker. If the Protagonists cannot resist the temptation and use the Office Worker's Goodwill ability, refuse the ability and, together with the Mystery Boy's Mass Suicide, drive the Protagonists mad.\n\nWhat you need to hide in the Final Guess is the Immortal and the Witch. If you can keep them from narrowing the Main Plot down to The King in Yellow until the end, victory is within reach.",
+      "description": "\"A Bouquet for the Innsmouth Look\" is aimed at intermediate to somewhat advanced players, and is recommended for people who have played WM at least once.\n\nThe Protagonists cannot win unless they raise the Extra Gauge, but the only way to raise the gauge is to murder the Mystery Boy, who is the Deep One.\n\nThe keys to victory are killing the Deep One with a wide range of murder methods, and telling apart the three Immortals.",
+      "translator": "Claude (OCR and machine translation, unreviewed)",
+      "specialRules": [
+        "Remove the \"Paranoia -1\" card from the Mastermind's hand.",
+        "The Mastermind cannot use this card on any turn."
+      ]
+    },
+    {
+      "title": "Time Spiral",
+      "creator": "ロキルス",
+      "difficultySets": [
+        {
+          "numberOfLoops": 7,
+          "difficulty": 4
+        },
+        {
+          "numberOfLoops": 5,
+          "difficulty": 6
+        }
+      ],
+      "catalogNumber": "WM-011",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 47
+        }
+      ],
+      "tragedySet": "cosmicMythology",
+      "daysPerLoop": 4,
+      "mainPlot": [
+        "kingYellow"
+      ],
+      "subPlots": [
+        "greatRace",
+        "facelessGod"
+      ],
+      "cast": {
+        "mysteryBoy": "witch",
+        "transferStudent": [
+          "timeTraveler",
+          {
+            "enters on day": 4
+          }
+        ],
+        "blackCat": "faceless",
+        "policeOfficer": "wizard",
+        "informer": "cultist",
+        "popIdol": "person",
+        "journalist": "person",
+        "doctor": "serialKiller",
+        "scientist": "sacrifice"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "increasingUnease",
+          "culprit": "doctor"
+        },
+        {
+          "day": 2,
+          "incident": "evilContamination",
+          "culprit": "journalist"
+        },
+        {
+          "day": 3,
+          "incident": "fireDemise",
+          "culprit": "scientist"
+        },
+        {
+          "day": 4,
+          "incident": "uproar",
+          "culprit": "popIdol"
+        }
+      ],
+      "story": "The girl kept traveling back through time.\n\nFor one of her selves, it was to escape from fear.\n\nWhen was it that her power began to fade? Before she knew it, she was living the same day over and over for eternity. But the girl did not realize that the days she repeated were not just a single day.\n\nAnd so the girl repeats it still: a spiral of time she can never escape...",
+      "mastermindHints": "In the end the Protagonists will certainly lose to the Time Traveler, so they must work out the roles.\n\nThe Mastermind should win by satisfying some of the Main Plot's win conditions, which hides the Main Plot. The Mastermind cannot satisfy the Main Plot's win conditions by their own actions, so build a Cover Story in response to the Protagonists' moves.\n\nIn the end you can win through the Time Traveler's ability, but the later it is noticed and the later the Time Traveler's identity is revealed, the better for you. Go for the other win conditions.\n\nThe Mystery Boy's Witch seems to do nothing at first glance. However, if the Extra Gauge is 2 or more at the start of the Loop, you can place Intrigue on the School as a possible Twisted Truth and so restrain the Protagonists' movements. You can keep that possibility open until the Wizard's identity is revealed.\n\nYou need to draw out information reliably in every Loop: use Fire of Demise to flush out the Immortal, and Serial Killer or Uproar to confirm whether there is a Key Person.",
+      "description": "\"Time Spiral\" is a script for intermediate players, aimed at Protagonists who have played WM a few times.\n\nThis is the type of script where the Protagonists can never break through the loop and must give the correct answer in the Final Guess. Watch for when they realize the truth.",
+      "translator": "Claude (OCR and machine translation, unreviewed)",
+      "specialRules": [
+        "Remove \"Forbid Goodwill\" from the Mastermind's hand. The Mastermind cannot use this card on any turn."
+      ]
+    },
+    {
+      "title": "The Scroll of the Religious War in a Remote Village",
+      "creator": "十六夜",
+      "difficultySets": [
+        {
+          "numberOfLoops": 5,
+          "difficulty": 5
+        },
+        {
+          "numberOfLoops": 4,
+          "difficulty": 6
+        }
+      ],
+      "catalogNumber": "WM-012",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 48
+        }
+      ],
+      "tragedySet": "cosmicMythology",
+      "daysPerLoop": 6,
+      "mainPlot": [
+        "sacredWordsDagon"
+      ],
+      "subPlots": [
+        "resistance",
+        [
+          "twistedTruth",
+          {
+            "Extra Plot": "giantTimeBombAgain"
+          }
+        ]
+      ],
+      "cast": {
+        "boyStudent": "conspiracyTheorist",
+        "richStudent": "cultist",
+        "mysteryBoy": "witch",
+        "godlyBeing": [
+          "person",
+          {
+            "enters on loop": 3
+          }
+        ],
+        "officeWorker": "wizard",
+        "informer": "keyPerson",
+        "journalist": "deepOne",
+        "patient": "serialKiller",
+        "nurse": "paranoiac"
+      },
+      "incidents": [
+        {
+          "day": 2,
+          "incident": "insaneMurder",
+          "culprit": "journalist"
+        },
+        {
+          "day": 3,
+          "incident": "fireDemise",
+          "culprit": "godlyBeing"
+        },
+        {
+          "day": 4,
+          "incident": "uproar",
+          "culprit": "patient"
+        },
+        {
+          "day": 6,
+          "incident": "insaneMurder",
+          "culprit": "mysteryBoy"
+        }
+      ],
+      "story": "A small, poor village by the sea. It has almost no contact with the outside world, hemmed in between a stormy sea and barren land. Why has this village managed to survive without dying out?\n\nThe answer is hidden from anyone who cannot see the path to the truth, but there is a small shrine here. They say that, through the power of that great god, the villagers live without want.\n\nAt the price of human lives.\n\nA female journalist who has come looking for a scoop holds the key to the story. Can she uncover the village's secret and make it back alive?",
+      "mastermindHints": "In the early game, the main line of play is killing the Key Person and the Wizard with the Serial Killer and incidents. Note that if the Shrine does not exist, the Main Plot and the Godly Being do not function.\n\nIf the Extra Gauge is 1, place Intrigue counters on the Shrine to leave the impression of the Main Plot.\n\nIf the Extra Gauge is 2 or more, place Intrigue counters on the School while treating the Shrine as a bluff. In either case, the Rich Man's Daughter will do her job well.\n\nBy this point the Godly Being should have appeared, so it is also possible to effectively cut down the number of Loops with Fire of Demise.\n\nIn the Final Guess, it is ideal if you can hide roles such as the Cultist, Deep One and Paranoiac. If you rely too heavily on power play, you will not be able to hide roles, so it is a good idea to decide early on which roles you intend to hide and never use from then on.",
+      "description": "\"The Scroll of the Religious War in a Remote Village\" is aimed at players with plenty of Tragedy Looper experience who have also played WM at least once.\n\nThe game starts with a board that does not even exist, and when the board appears, loss conditions, characters and incidents are added. This is a hard-to-grasp special rule.\n\nWhat matters is keeping track of the rapidly changing board and deciding which information to keep and which to discard. If you sharpen your powers of observation and attention, the way through will become clear on its own.",
+      "translator": "Claude (OCR and machine translation, unreviewed)",
+      "specialRules": [
+        "If the Extra Gauge is 0 at the start of a Loop, remove the Shrine board.",
+        "If any characters have the Shrine as their initial area, remove them from the game as well.",
+        "All character movement to the Shrine is nullified."
+      ]
+    },
+    {
+      "title": "Silent Hospital",
+      "creator": "ペロ王子",
+      "difficultySets": [
+        {
+          "numberOfLoops": 6,
+          "difficulty": 6
+        }
+      ],
+      "catalogNumber": "WM-013",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 49
+        }
+      ],
+      "tragedySet": "cosmicMythology",
+      "daysPerLoop": 5,
+      "mainPlot": [
+        "giantTimeBombAgain"
+      ],
+      "subPlots": [
+        "unsettlingRumor",
+        [
+          "twistedTruth",
+          {
+            "Extra Plot": "bloodyRites"
+          }
+        ]
+      ],
+      "cast": {
+        "richStudent": "conspiracyTheorist",
+        "blackCat": "paranoiac",
+        "officeWorker": "person",
+        "journalist": "person",
+        "informer": "person",
+        "soldier": "person",
+        "patient": "deepOne",
+        "henchman": "witch"
+      },
+      "incidents": [
+        {
+          "day": 2,
+          "incident": "insaneMurder",
+          "culprit": "richStudent"
+        },
+        {
+          "day": 4,
+          "incident": "insaneMurder",
+          "culprit": "henchman"
+        },
+        {
+          "day": 5,
+          "incident": "executioner",
+          "culprit": "officeWorker"
+        }
+      ],
+      "story": "Explosions keep happening, and behind them lurks the shadow of a horrifying monster. Worse still, they have noticed that we are on the move.\n\nPeople we know are dying strange deaths, one after another.\n\nWe might be next.\n\nOur minds are wearing down, and we can hear our sanity being chipped away. Anyone, please, save me from that monster... somebody!\n\nThey do not know yet that the cook in the hospital is a former elite of the special forces. Build a friendship with him and throw yourselves into the madness!",
+      "mastermindHints": "There is a guaranteed winning line for when the Extra Gauge is 0-1 and another for when it is 2-3.\n\nWhen the Extra Gauge is 0-1, the Black Cat and An Unsettling Rumor let you build up to 2 Intrigue on the Shrine.\n\nWhen the Extra Gauge is 2-3, placing Paranoia +1 on the Henchman and the Office Worker every day guarantees that every incident occurs, so you can create 3 corpses.\n\nUnless the Paranoiac's ability is used, the Paranoiac and the Witch cannot be told apart. In the Final Guess, aim to win on that point.\n\nThe Protagonists' sure win is to use the Soldier's Goodwill 5 ability to make a Protagonist Immortal and then raise the Extra Gauge to 4 or more.\n\nTo delay the Protagonists' realization of the solution even slightly, block information from coming out: meet the conditions with Intrigue from your hand, kill the Informer with the Rich Man's Daughter's incident, and so on.",
+      "description": "\"Silent Hospital\" is a puzzle-type script for intermediate to advanced players.\n\nThe Protagonists cannot win while the Extra Gauge is 3 or lower. Victory lies in seeing through the script's malice and throwing yourselves into the madness.",
+      "translator": "Claude (OCR and machine translation, unreviewed)",
+      "specialRules": [
+        "Remove \"Forbid Goodwill\" from the Mastermind's hand.",
+        "The Mastermind cannot use this card on any turn.",
+        "The Henchman's initial area is always the Shrine."
+      ]
+    },
+    {
+      "title": "The Only Neat Thing to Do",
+      "creator": "ペロ王子",
+      "difficultySets": [
+        {
+          "numberOfLoops": 8,
+          "difficulty": 4
+        },
+        {
+          "numberOfLoops": 6,
+          "difficulty": 6
+        }
+      ],
+      "catalogNumber": "WM-014",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 50
+        }
+      ],
+      "tragedySet": "cosmicMythology",
+      "daysPerLoop": 4,
+      "mainPlot": [
+        "bloodyRites"
+      ],
+      "subPlots": [
+        "greatRace",
+        [
+          "twistedTruth",
+          {
+            "Extra Plot": "kingYellow"
+          }
+        ]
+      ],
+      "cast": {
+        "richStudent": "immortalRole",
+        "shrineMaiden": "paranoiac",
+        "illusion": "person",
+        "blackCat": "witch",
+        "informer": "person",
+        "ai": "serialKiller",
+        "patient": "person",
+        "scientist": "timeTraveler"
+      },
+      "incidents": [
+        {
+          "day": 2,
+          "incident": "discovery",
+          "culprit": "shrineMaiden"
+        },
+        {
+          "day": 3,
+          "incident": "insaneMurder",
+          "culprit": "scientist"
+        },
+        {
+          "day": 4,
+          "incident": "insaneMurder",
+          "culprit": "richStudent"
+        }
+      ],
+      "story": "The tragedy repeats.\n\nYou can see no exit, and cannot even grasp a thread to follow.\n\n...But then you look back. The very first tragedy. This world, in which something changed. Was it not then that the truth, perhaps, was twisted?\n\nThere are not many chances left. Two, or maybe only one. Seek the real answer hidden within the Twisted Truth.",
+      "mastermindHints": "The first Loop is extremely important. The only characters you may kill are the Informer, the Illusion and the Black Cat. On Day 1, place \"Paranoia +1\" on the Rich Man's Daughter, \"Paranoia +1\" on the Scientist (who starts with Paranoia) and \"Intrigue +1\" on the Shrine, and the Paranoiac passes Paranoia to the Shrine Maiden.\n\nOn Day 2, place \"Paranoia +1\" on the Shrine Maiden and make sure Discovery happens. Aim to get 2 Intrigue on the Shrine and make 2 corpses. At the end of the turn on Day 4, win with the Time Traveler's ability if you can. It works if the Extra Gauge has reached 2 or more through the Shrine Maiden's Goodwill Refusal and so on. If you fail, win the next Loop in the same way, again making Discovery happen.\n\nIn a Loop that starts with the Extra Gauge at 2 or more, you cannot lose, because you can always make Discovery happen. Play to hide information and do not kill the Patient or the Shrine Maiden. If the Time Traveler's ability can hide the win conditions, hide them.\n\nThe Protagonists can use the Scientist's ability twice in a Loop to lower the Extra Gauge below its value at the start of the Loop. The Loop in which the Extra Gauge has dropped back to 1 is the crunch point. You may kill the Patient and the Shrine Maiden. Do not trigger Discovery; aim for the Rich Man's Daughter's Insane Murder. The path to victory is narrow, but do your best.\n\nIn the Final Guess, the Protagonists can never narrow down the Witch from the two candidates.",
+      "description": "\"The Only Neat Thing to Do\" is a script for advanced players, and breaking through it requires solving a nasty riddle.\n\nThe Protagonists cannot win in a Loop that starts with the Extra Gauge at 2 or more. In addition, it contains a role that cannot be narrowed down from two candidates, so breaking the loop is the Protagonists' only path to victory.\n\nThe key to solving the script is reasoning your way to a winning line that includes second-guessing the Mastermind, and noticing that using the Scientist's Goodwill ability twice can lower the Extra Gauge.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "The Ultimate Ritual",
+      "creator": "Roberta Yang",
+      "difficultySets": [
+        {
+          "numberOfLoops": 6,
+          "difficulty": 6
+        },
+        {
+          "numberOfLoops": 5,
+          "difficulty": 8
+        }
+      ],
+      "catalogNumber": "WM-015",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 51
+        }
+      ],
+      "tragedySet": "cosmicMythology",
+      "daysPerLoop": 7,
+      "mainPlot": [
+        "sacredWordsDagon"
+      ],
+      "subPlots": [
+        [
+          "twistedTruth",
+          {
+            "Extra Plot": "choirOuterGod"
+          }
+        ],
+        "greatRace"
+      ],
+      "cast": {
+        "girlStudent": "person",
+        "mysteryBoy": "faceless",
+        "transferStudent": [
+          "person",
+          {
+            "enters on day": 4
+          }
+        ],
+        "policeOfficer": "serialKiller",
+        "informer": "keyPerson",
+        "journalist": "paranoiac",
+        "ai": "cultist",
+        "forensicSpecialist": "person",
+        "patient": "deepOne",
+        "scientist": "timeTraveler"
+      },
+      "incidents": [
+        {
+          "day": 4,
+          "incident": "hospitalIncident",
+          "culprit": "girlStudent"
+        },
+        {
+          "day": 5,
+          "incident": "fireDemise",
+          "culprit": "ai"
+        },
+        {
+          "day": 6,
+          "incident": "houndDogScent",
+          "culprit": "transferStudent"
+        },
+        {
+          "day": 7,
+          "incident": "evilContamination",
+          "culprit": "informer"
+        }
+      ],
+      "story": "The presence of the accursed otherworld has already spread. A curfew has been imposed and the school has been sealed off.\n\nBut unrest has already crept in. The cult that worships Lord Dagon has drawn up its plan, and the ruin it brings is truly solid. Even the Great Race, who came from the future, could not change its fate. This is only natural, for the Faceless God is also scheming to offer a lullaby to that great god.\n\nTo turn that god's eye away and keep at bay the Outer God worshipped by the cult, you need knowledge that should not be known and the power of terrible sorcery. Now, can you master them and build the \"Ultimate Ritual\"?",
+      "mastermindHints": "If the Faceless is the Conspiracy Theorist, conspire with the Deep One to have the Girl Student trigger the Hospital Incident. If the Faceless is the Deep One, place Intrigue counters on the Transfer Student and win with Hound Dog Scent.\n\nAt the same time, aim for the Main Plot's win condition too. If the Loop started with the Extra Gauge at 2 or more, use the Faceless, the Deep One and, if necessary, the Cultist.\n\nDo not aim for Fire of Demise or for killing the Key Person except in an emergency. They give the Protagonists information.\n\nBecause of the Scientist's role, the Protagonists are very unlikely to win by going mad. You need to play while hiding information in every Loop.\n\nIn the Final Guess, try not to let them tell the Paranoiac and the Cultist apart. If you can also hide the Key Person completely, that is ideal.",
+      "description": "\"The Ultimate Ritual\" is a script for super-advanced players that tests your total mastery of WM. Please do not attempt it lightly. It is meant for those with ample knowledge of the Mythos.\n\nThe Scientist lets the Protagonists master Mythos knowledge, but that does not make the script any gentler. Rather, it is a prerequisite. To escape this circle of horrifying evil gods, the Protagonists must master all of the Mythos knowledge.",
+      "translator": "Claude (OCR and machine translation, unreviewed)",
+      "specialRules": [
+        "Students cannot move from the School (the Shrine, City and Hospital are treated as forbidden areas).",
+        "If the Extra Gauge is 3, the Police Officer can reveal the culprit of an incident that occurred in a past Loop."
+      ]
+    },
+    {
+      "title": "Forbidden Festival",
+      "creator": "澤村聡",
+      "difficultySets": [
+        {
+          "numberOfLoops": 7,
+          "difficulty": 7
+        },
+        {
+          "numberOfLoops": 6,
+          "difficulty": 8
+        }
+      ],
+      "catalogNumber": "WM-016",
+      "set": [
+        {
+          "name": "Script Collection 2",
+          "number": 52
+        }
+      ],
+      "tragedySet": "cosmicMythology",
+      "daysPerLoop": 3,
+      "mainPlot": [
+        "giantTimeBombAgain"
+      ],
+      "subPlots": [
+        "resistance",
+        [
+          "twistedTruth",
+          {
+            "Extra Plot": "sacredWordsDagon"
+          }
+        ]
+      ],
+      "cast": {
+        "transferStudent": [
+          "serialKiller",
+          {
+            "enters on day": 1
+          }
+        ],
+        "shrineMaiden": "witch",
+        "alien": "person",
+        "blackCat": "wizard",
+        "richStudent": "person",
+        "informer": "paranoiac",
+        "ai": "conspiracyTheorist",
+        "patient": "deepOne",
+        "scientist": "person"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "evilContamination",
+          "culprit": "richStudent"
+        },
+        {
+          "day": 2,
+          "incident": "discovery",
+          "culprit": "blackCat"
+        },
+        {
+          "day": 3,
+          "incident": "insaneMurder",
+          "culprit": "ai"
+        }
+      ],
+      "story": "Well, well, ladies and gentlemen, good evening. As you may know, tragedies have their detested taboos. For instance, two people who do nothing but refuse their abilities. For instance, a truth that stays hidden as the same defeat is repeated.\n\nTonight's script has no real information apart from the Serial Killer, and the Patient cannot even be killed. However much you investigate, not even a clue emerges. All that is left is the \"taboo\": a contemptible script, a parade of malice. It is truly the \"Forbidden Festival\".\n\nBut remember this... Pile up enough prohibitions, and someday... it all breaks down.",
+      "mastermindHints": "On Day 1 of the first Loop, place \"Paranoia +1\" on the Rich Man's Daughter and \"Intrigue +2\" on the Shrine, and if necessary win outright with the Conspiracy Theorist's ability. This is the best play until the Conspiracy Theorist is down to two candidates. Once it is, you may use the Conspiracy Theorist's ability without worrying about hiding it.\n\nAlways move the Serial Killer so that the Patient is not killed. Movement cards can only be used once per Loop, so be careful not to waste moves.\n\nOtherwise, delay the information needed to identify roles for as long as possible. It is best if you can delay the Informer's Goodwill Refusal. Obstruct killing as much as you can. Even when you cannot actually obstruct it, it is important to place cards where they will look like a bluff.\n\nOnce the Extra Gauge reaches 3, the Protagonists will try to activate the Scientist to keep the Extra Gauge from rising, and should hold back from murder. Do not try to kill the Deep One at that point. The Protagonists have an overwhelming advantage in movement.",
+      "description": "\"Forbidden Festival\" has two faces. The first is a riddle for the Mastermind. Mastermind, you who delude yourself into thinking you are an expert: read all of these two pages and tell us how to expose the roles of the nine characters. If you cannot answer, you must not lay a hand on this script.\n\nThe other face is that of a script for super-advanced players. Ample experience with Tragedy Looper itself and with WM is an absolute prerequisite. If a group of brave challengers has gathered, it may be fine to invite them to this worst of riddles.",
+      "translator": "Claude (OCR and machine translation, unreviewed)",
+      "specialRules": [
+        "All action cards (Protagonists' and Mastermind's alike) gain \"Once per Loop\".",
+        "The Rich Man's Daughter's initial area is the City."
+      ]
+    }
   ]
 }
