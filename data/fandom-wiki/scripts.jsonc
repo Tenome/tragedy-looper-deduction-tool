@@ -6190,6 +6190,9 @@
             "catalogNumber": "MC-F-012",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 6,
+            "difficultySets": [
+                {"numberOfLoops": 3, "difficulty": 5}
+            ],
             "mainPlot": [
                 "quiltIncidents"
             ],
@@ -6236,6 +6239,10 @@
             "catalogNumber": "MC-F-013",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 6,
+            "difficultySets": [
+                {"numberOfLoops": 4},
+                {"numberOfLoops": 3}
+            ],
             "mainPlot": [
                 "blackSchool"
             ],
@@ -6290,6 +6297,9 @@
             "catalogNumber": "MC-F-014",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 5}
+            ],
             "mainPlot": [
                 "dropStrychnine"
             ],
@@ -6345,6 +6355,10 @@
             "catalogNumber": "MC-F-015",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 6,
+            "difficultySets": [
+                {"numberOfLoops": 5},
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "murderPlan"
             ],
@@ -6411,6 +6425,10 @@
             "catalogNumber": "MC-F-016",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 7},
+                {"numberOfLoops": 6}
+            ],
             "mainPlot": [
                 "blackSchool"
             ],
@@ -6474,6 +6492,9 @@
             "catalogNumber": "MC-F-017",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "quiltIncidents"
             ],
@@ -6537,6 +6558,9 @@
             "catalogNumber": "MC-F-018",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 6,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "tightropePlan"
             ],
@@ -6600,6 +6624,9 @@
             "catalogNumber": "MC-F-019",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 6,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "tightropePlan"
             ],
@@ -6648,6 +6675,9 @@
             "catalogNumber": "MC-F-020",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 6,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "dropStrychnine"
             ],
@@ -6776,6 +6806,10 @@
             "catalogNumber": "MC-F-022",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 4,
+            "difficultySets": [
+                {"numberOfLoops": 5, "difficulty": 6},
+                {"numberOfLoops": 4, "difficulty": 5}
+            ],
             "mainPlot": [
                 "dropStrychnine"
             ],
@@ -6838,6 +6872,9 @@
             "catalogNumber": "MC-F-023",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 6,
+            "difficultySets": [
+                {"numberOfLoops": 4, "difficulty": 4}
+            ],
             "mainPlot": [
                 "quiltIncidents"
             ],
@@ -6897,6 +6934,9 @@
             "catalogNumber": "MC-F-024",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 5, "difficulty": 5}
+            ],
             "mainPlot": [
                 "dropStrychnine"
             ],
@@ -6959,6 +6999,9 @@
             "catalogNumber": "MC-F-025",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 3,
+            "difficultySets": [
+                {"numberOfLoops": 15}
+            ],
             "mainPlot": [
                 "dropStrychnine"
             ],
@@ -7030,6 +7073,9 @@
             "catalogNumber": "MC-F-026B",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 6,
+            "difficultySets": [
+                {"numberOfLoops": 5}
+            ],
             "mainPlot": [
                 "tightropePlan"
             ],
@@ -7088,6 +7134,9 @@
             "catalogNumber": "MC-F-027",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 1,
+            "difficultySets": [
+                {"numberOfLoops": 1, "difficulty": 5}
+            ],
             "mainPlot": [
                 "blackSchool"
             ],
@@ -7113,6 +7162,9 @@
             "catalogNumber": "MC-F-028",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 1,
+            "difficultySets": [
+                {"numberOfLoops": 7, "difficulty": 6}
+            ],
             "mainPlot": [
                 "tightropePlan"
             ],
@@ -7158,6 +7210,10 @@
             "catalogNumber": "MC-F-029",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 4,
+            "difficultySets": [
+                {"numberOfLoops": 5},
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "quiltIncidents"
             ],
@@ -7220,6 +7276,10 @@
             "catalogNumber": "MC-F-030",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 4,
+            "difficultySets": [
+                {"numberOfLoops": 4},
+                {"numberOfLoops": 3}
+            ],
             "mainPlot": [
                 "tightropePlan"
             ],
@@ -7278,6 +7338,9 @@
             "catalogNumber": "MC-F-032",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 5}
+            ],
             "mainPlot": [
                 "blackSchool"
             ],
@@ -7341,6 +7404,9 @@
             "catalogNumber": "MC-F-033",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 7}
+            ],
             "mainPlot": [
                 "tightropePlan"
             ],
@@ -7412,6 +7478,10 @@
             "catalogNumber": "MC-F-034",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 3,
+            "difficultySets": [
+                {"numberOfLoops": 4},
+                {"numberOfLoops": 3}
+            ],
             "mainPlot": [
                 "dropStrychnine"
             ],
@@ -7467,6 +7537,9 @@
             "catalogNumber": "MC-F-034B",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 4,
+            "difficultySets": [
+                {"numberOfLoops": 5}
+            ],
             "mainPlot": [
                 "dropStrychnine"
             ],
@@ -7522,6 +7595,9 @@
             "catalogNumber": "MC-F-037",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 4,
+            "difficultySets": [
+                {"numberOfLoops": 6}
+            ],
             "mainPlot": [
                 "tightropePlan"
             ],
@@ -7585,6 +7661,9 @@
             "catalogNumber": "MC-F-038",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 3}
+            ],
             "mainPlot": [
                 "dropStrychnine"
             ],
@@ -7642,6 +7721,9 @@
             "catalogNumber": "MC-F-039",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 6,
+            "difficultySets": [
+                {"numberOfLoops": 5}
+            ],
             "mainPlot": [
                 "tightropePlan"
             ],
@@ -7700,6 +7782,9 @@
             "catalogNumber": "MC-F-041",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "blackSchool"
             ],
@@ -7771,6 +7856,9 @@
             "catalogNumber": "MC-F-042",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 6}
+            ],
             "mainPlot": [
                 "tightropePlan"
             ],
@@ -7831,6 +7919,9 @@
             "catalogNumber": "MC-F-054",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 2,
+            "difficultySets": [
+                {"numberOfLoops": 3}
+            ],
             "mainPlot": [
                 "dropStrychnine"
             ],
@@ -7881,6 +7972,9 @@
             "catalogNumber": "MC-F-055",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 2,
+            "difficultySets": [
+                {"numberOfLoops": 2}
+            ],
             "mainPlot": [
                 "dropStrychnine"
             ],
@@ -8081,6 +8175,9 @@
             "catalogNumber": "MC-F-060",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "dropStrychnine"
             ],
@@ -8151,6 +8248,9 @@
             "catalogNumber": "MC-F-061",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 6,
+            "difficultySets": [
+                {"numberOfLoops": 7}
+            ],
             "mainPlot": [
                 "murderPlan"
             ],
@@ -8271,6 +8371,9 @@
             "catalogNumber": "MC-F-062",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 4,
+            "difficultySets": [
+                {"numberOfLoops": 10}
+            ],
             "mainPlot": [
                 "quiltIncidents"
             ],
@@ -8351,6 +8454,9 @@
             "catalogNumber": "MC-F-063",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 3,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "dropStrychnine"
             ],
@@ -8407,6 +8513,9 @@
             "catalogNumber": "AHR-F-020",
             "tragedySet": "anotherHorizonR",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 5}
+            ],
             "mainPlot": [
                 "forbiddenFuture"
             ],
@@ -8461,6 +8570,9 @@
             "catalogNumber": "BTX-F-023",
             "tragedySet": "basicTragedy",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 3}
+            ],
             "mainPlot": [
                 "murderPlan"
             ],
@@ -8508,6 +8620,9 @@
             "catalogNumber": "BTX-F-029",
             "tragedySet": "basicTragedy",
             "daysPerLoop": 4,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "signWithMe"
             ],
@@ -8561,6 +8676,9 @@
             "catalogNumber": "BTX-F-131",
             "tragedySet": "basicTragedy",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "murderPlan"
             ],
@@ -8652,6 +8770,9 @@
             "catalogNumber": "HSA-F-002",
             "tragedySet": "primeEvil",
             "daysPerLoop": 3,
+            "difficultySets": [
+                {"numberOfLoops": 5}
+            ],
             "mainPlot": [
                 "moonlightBeast"
             ],
@@ -8753,6 +8874,10 @@
             "catalogNumber": "HSA-F-004",
             "tragedySet": "primeEvil",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 5, "difficulty": 5},
+                {"numberOfLoops": 4, "difficulty": 6}
+            ],
             "mainPlot": [
                 "moonlightBeast"
             ],
@@ -8822,6 +8947,9 @@
             "catalogNumber": "HSA-F-006",
             "tragedySet": "primeEvil",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 4, "difficulty": 5}
+            ],
             "mainPlot": [
                 "nobleBloodline"
             ],
@@ -8888,6 +9016,9 @@
             "catalogNumber": "HSA-F-007",
             "tragedySet": "primeEvil",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 4, "difficulty": 6}
+            ],
             "mainPlot": [
                 "OnesFromGrave"
             ],
@@ -8945,6 +9076,9 @@
             "catalogNumber": "HSA-F-008",
             "tragedySet": "primeEvil",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 4, "difficulty": 6}
+            ],
             "mainPlot": [
                 "nobleBloodline"
             ],
@@ -9005,6 +9139,9 @@
             "catalogNumber": "HSA-F-009",
             "tragedySet": "primeEvil",
             "daysPerLoop": 3,
+            "difficultySets": [
+                {"numberOfLoops": 5, "difficulty": 3}
+            ],
             "mainPlot": [
                 "nobleBloodline"
             ],
@@ -9060,6 +9197,9 @@
             "catalogNumber": "HSA-F-010",
             "tragedySet": "primeEvil",
             "daysPerLoop": 3,
+            "difficultySets": [
+                {"numberOfLoops": 5}
+            ],
             "mainPlot": [
                 "cursedLand"
             ],
@@ -9119,6 +9259,9 @@
             "catalogNumber": "HSA-F-011",
             "tragedySet": "primeEvil",
             "daysPerLoop": 1,
+            "difficultySets": [
+                {"numberOfLoops": 4, "difficulty": 3}
+            ],
             "mainPlot": [
                 "moonlightBeast"
             ],
@@ -9153,6 +9296,9 @@
             "catalogNumber": "HSA-F-012",
             "tragedySet": "primeEvil",
             "daysPerLoop": 6,
+            "difficultySets": [
+                {"numberOfLoops": 4, "difficulty": 6}
+            ],
             "mainPlot": [
                 "cursedLand"
             ],
@@ -9220,6 +9366,10 @@
             "catalogNumber": "HSA-F-013",
             "tragedySet": "primeEvil",
             "daysPerLoop": 2,
+            "difficultySets": [
+                {"numberOfLoops": 5},
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "nightMistNightmare"
             ],
@@ -9265,6 +9415,10 @@
             "catalogNumber": "HSA-F-014",
             "tragedySet": "primeEvil",
             "daysPerLoop": 2,
+            "difficultySets": [
+                {"numberOfLoops": 5},
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "nobleBloodline"
             ],
@@ -9313,6 +9467,9 @@
             "catalogNumber": "HSA-F-015",
             "tragedySet": "primeEvil",
             "daysPerLoop": 4,
+            "difficultySets": [
+                {"numberOfLoops": 12}
+            ],
             "mainPlot": [
                 "nobleBloodline"
             ],
@@ -9384,6 +9541,9 @@
             "catalogNumber": "HSA-F-018",
             "tragedySet": "primeEvil",
             "daysPerLoop": 6,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "OnesFromGrave"
             ],
@@ -9442,6 +9602,9 @@
             "catalogNumber": "HSA-F-019",
             "tragedySet": "primeEvil",
             "daysPerLoop": 6,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "nobleBloodline"
             ],
@@ -9499,6 +9662,9 @@
             "catalogNumber": "HSA-F-020",
             "tragedySet": "primeEvil",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "nightMistNightmare"
             ],
@@ -9559,6 +9725,9 @@
             "catalogNumber": "HSA-F-021",
             "tragedySet": "primeEvil",
             "daysPerLoop": 1,
+            "difficultySets": [
+                {"numberOfLoops": 6}
+            ],
             "mainPlot": [
                 "moonlightBeast"
             ],
@@ -9598,6 +9767,9 @@
             "catalogNumber": "HSA-F-029",
             "tragedySet": "primeEvil",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "OnesFromGrave"
             ],
@@ -9654,6 +9826,9 @@
             "catalogNumber": "LL-F-002",
             "tragedySet": "lastLiar",
             "daysPerLoop": 6,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "finalPlan"
             ],
@@ -9705,6 +9880,9 @@
             "catalogNumber": "LL-F-008",
             "tragedySet": "lastLiar",
             "daysPerLoop": 6,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "giantTimeBombYetAgain"
             ],
@@ -9771,6 +9949,9 @@
             "catalogNumber": "LL-F-009",
             "tragedySet": "lastLiar",
             "daysPerLoop": 6,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "demonsScript"
             ],
@@ -9828,6 +10009,9 @@
             "catalogNumber": "LL-F-010",
             "tragedySet": "lastLiar",
             "daysPerLoop": 7,
+            "difficultySets": [
+                {"numberOfLoops": 5}
+            ],
             "mainPlot": [
                 "sealedConclusion"
             ],
@@ -9884,6 +10068,9 @@
             "catalogNumber": "LL-F-012",
             "tragedySet": "lastLiar",
             "daysPerLoop": 6,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "finalPlan"
             ],
@@ -9946,6 +10133,10 @@
             "catalogNumber": "MC-F-064",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 3,
+            "difficultySets": [
+                {"numberOfLoops": 5},
+                {"numberOfLoops": 3}
+            ],
             "mainPlot": [
                 "quiltIncidents"
             ],
@@ -10017,6 +10208,9 @@
             "catalogNumber": "MC-F-065",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 4,
+            "difficultySets": [
+                {"numberOfLoops": 6}
+            ],
             "mainPlot": [
                 "quiltIncidents"
             ],
@@ -10067,6 +10261,9 @@
             "catalogNumber": "MC-F-066",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "tightropePlan"
             ],
@@ -10179,6 +10376,9 @@
             "catalogNumber": "MC-F-068",
             "tragedySet": "mysteryCircle",
             "daysPerLoop": 7,
+            "difficultySets": [
+                {"numberOfLoops": 5}
+            ],
             "mainPlot": [
                 "blackSchool"
             ],
@@ -10247,6 +10447,9 @@
             "catalogNumber": "MZ-F-001",
             "tragedySet": "midnightZone",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "secretRecord"
             ],
@@ -10321,6 +10524,9 @@
             "catalogNumber": "MZ-F-003",
             "tragedySet": "midnightZone",
             "daysPerLoop": 4,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "secretRecord"
             ],
@@ -10389,6 +10595,9 @@
             "catalogNumber": "MZ-F-004",
             "tragedySet": "midnightZone",
             "daysPerLoop": 4,
+            "difficultySets": [
+                {"numberOfLoops": 6}
+            ],
             "mainPlot": [
                 "sealedItem"
             ],
@@ -10462,6 +10671,9 @@
             "catalogNumber": "MZ-F-005",
             "tragedySet": "midnightZone",
             "daysPerLoop": 4,
+            "difficultySets": [
+                {"numberOfLoops": 5}
+            ],
             "mainPlot": [
                 "devilsHand"
             ],
@@ -10539,6 +10751,9 @@
             "catalogNumber": "MZ-F-006",
             "tragedySet": "midnightZone",
             "daysPerLoop": 4,
+            "difficultySets": [
+                {"numberOfLoops": 4, "difficulty": 4}
+            ],
             "mainPlot": [
                 "devilsHand"
             ],
@@ -10588,6 +10803,9 @@
             "catalogNumber": "MZ-F-007",
             "tragedySet": "midnightZone",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 3, "difficulty": 4}
+            ],
             "mainPlot": [
                 "devilsHand"
             ],
@@ -10644,6 +10862,9 @@
             "catalogNumber": "MZ-F-008",
             "tragedySet": "midnightZone",
             "daysPerLoop": 3,
+            "difficultySets": [
+                {"numberOfLoops": 5, "difficulty": 5}
+            ],
             "mainPlot": [
                 "sealedItem"
             ],
@@ -10695,6 +10916,9 @@
             "catalogNumber": "MZ-F-009",
             "tragedySet": "midnightZone",
             "daysPerLoop": 4,
+            "difficultySets": [
+                {"numberOfLoops": 5, "difficulty": 5}
+            ],
             "mainPlot": [
                 "secretRecord"
             ],
@@ -10744,6 +10968,9 @@
             "catalogNumber": "MZ-F-010",
             "tragedySet": "midnightZone",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 4, "difficulty": 6}
+            ],
             "mainPlot": [
                 "fatedConnections"
             ],
@@ -10794,6 +11021,9 @@
             "catalogNumber": "MZ-F-011",
             "tragedySet": "midnightZone",
             "daysPerLoop": 2,
+            "difficultySets": [
+                {"numberOfLoops": 8, "difficulty": 7}
+            ],
             "mainPlot": [
                 "fatedConnections"
             ],
@@ -10849,6 +11079,9 @@
             "catalogNumber": "MZ-F-012",
             "tragedySet": "midnightZone",
             "daysPerLoop": 8,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "secretRecord"
             ],
@@ -10924,6 +11157,9 @@
             "catalogNumber": "MZ-F-013",
             "tragedySet": "midnightZone",
             "daysPerLoop": 4,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "fatedConnections"
             ],
@@ -10986,6 +11222,10 @@
             "catalogNumber": "MZ-F-015",
             "tragedySet": "midnightZone",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 5},
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "devilsHand"
             ],
@@ -11106,6 +11346,10 @@
             "catalogNumber": "MZ-F-017",
             "tragedySet": "midnightZone",
             "daysPerLoop": 6,
+            "difficultySets": [
+                {"numberOfLoops": 5},
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "secretRecord"
             ],
@@ -11166,6 +11410,9 @@
             "catalogNumber": "MZ-F-019",
             "tragedySet": "midnightZone",
             "daysPerLoop": 6,
+            "difficultySets": [
+                {"numberOfLoops": 4, "difficulty": 4}
+            ],
             "mainPlot": [
                 "maleConfrontation"
             ],
@@ -11227,6 +11474,9 @@
             "catalogNumber": "MZ-F-020",
             "tragedySet": "midnightZone",
             "daysPerLoop": 6,
+            "difficultySets": [
+                {"numberOfLoops": 4, "difficulty": 4}
+            ],
             "mainPlot": [
                 "maleConfrontation"
             ],
@@ -11282,6 +11532,9 @@
             "catalogNumber": "MZ-F-021",
             "tragedySet": "midnightZone",
             "daysPerLoop": 6,
+            "difficultySets": [
+                {"numberOfLoops": 4, "difficulty": 5}
+            ],
             "mainPlot": [
                 "secretRecord"
             ],
@@ -11340,6 +11593,9 @@
             "catalogNumber": "MZ-F-022",
             "tragedySet": "midnightZone",
             "daysPerLoop": 7,
+            "difficultySets": [
+                {"numberOfLoops": 4, "difficulty": 5}
+            ],
             "mainPlot": [
                 "fatedConnections"
             ],
@@ -11410,6 +11666,9 @@
             "catalogNumber": "MZ-F-023",
             "tragedySet": "midnightZone",
             "daysPerLoop": 4,
+            "difficultySets": [
+                {"numberOfLoops": 5, "difficulty": 6}
+            ],
             "mainPlot": [
                 "sealedItem"
             ],
@@ -11472,6 +11731,9 @@
             "catalogNumber": "MZ-F-024",
             "tragedySet": "midnightZone",
             "daysPerLoop": 4,
+            "difficultySets": [
+                {"numberOfLoops": 5, "difficulty": 6}
+            ],
             "mainPlot": [
                 "secretRecord"
             ],
@@ -11527,6 +11789,9 @@
             "catalogNumber": "MZ-F-025",
             "tragedySet": "midnightZone",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 4, "difficulty": 6}
+            ],
             "mainPlot": [
                 "fatedConnections"
             ],
@@ -11581,6 +11846,9 @@
             "catalogNumber": "MZ-F-026",
             "tragedySet": "midnightZone",
             "daysPerLoop": 2,
+            "difficultySets": [
+                {"numberOfLoops": 5}
+            ],
             "mainPlot": [
                 "sealedItem"
             ],
@@ -11627,6 +11895,9 @@
             "catalogNumber": "MZ-F-027",
             "tragedySet": "midnightZone",
             "daysPerLoop": 1,
+            "difficultySets": [
+                {"numberOfLoops": 5, "difficulty": 4}
+            ],
             "mainPlot": [
                 "devilsHand"
             ],
@@ -11721,6 +11992,9 @@
             "catalogNumber": "MZ-F-030",
             "tragedySet": "midnightZone",
             "daysPerLoop": 2,
+            "difficultySets": [
+                {"numberOfLoops": 7, "difficulty": 5}
+            ],
             "mainPlot": [
                 "devilsHand"
             ],
@@ -11782,6 +12056,9 @@
             "catalogNumber": "MZ-F-031",
             "tragedySet": "midnightZone",
             "daysPerLoop": 4,
+            "difficultySets": [
+                {"numberOfLoops": 11}
+            ],
             "mainPlot": [
                 "devilsHand"
             ],
@@ -11912,6 +12189,9 @@
             "catalogNumber": "MZ-F-033",
             "tragedySet": "midnightZone",
             "daysPerLoop": 7,
+            "difficultySets": [
+                {"numberOfLoops": 5}
+            ],
             "mainPlot": [
                 "secretRecord"
             ],
@@ -11980,6 +12260,10 @@
             "catalogNumber": "MZ-F-034",
             "tragedySet": "midnightZone",
             "daysPerLoop": 7,
+            "difficultySets": [
+                {"numberOfLoops": 5},
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "maleConfrontation"
             ],
@@ -12056,6 +12340,10 @@
             "catalogNumber": "MZ-F-035",
             "tragedySet": "midnightZone",
             "daysPerLoop": 7,
+            "difficultySets": [
+                {"numberOfLoops": 6},
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "secretRecord"
             ],
@@ -12122,6 +12410,9 @@
             "catalogNumber": "MZ-F-036",
             "tragedySet": "midnightZone",
             "daysPerLoop": 3,
+            "difficultySets": [
+                {"numberOfLoops": 8}
+            ],
             "mainPlot": [
                 "fatedConnections"
             ],
@@ -12190,6 +12481,9 @@
             "catalogNumber": "MZ-F-037",
             "tragedySet": "midnightZone",
             "daysPerLoop": 3,
+            "difficultySets": [
+                {"numberOfLoops": 7}
+            ],
             "mainPlot": [
                 "maleConfrontation"
             ],
@@ -12259,6 +12553,10 @@
             "catalogNumber": "MZ-F-038",
             "tragedySet": "midnightZone",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 5},
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "sealedItem"
             ],
@@ -12409,6 +12707,10 @@
             "catalogNumber": "MZ-F-040",
             "tragedySet": "midnightZone",
             "daysPerLoop": 4,
+            "difficultySets": [
+                {"numberOfLoops": 10},
+                {"numberOfLoops": 7}
+            ],
             "mainPlot": [
                 "secretRecord"
             ],
@@ -12473,6 +12775,9 @@
             "catalogNumber": "MZ-F-041",
             "tragedySet": "midnightZone",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 5}
+            ],
             "mainPlot": [
                 "maleConfrontation"
             ],
@@ -12534,6 +12839,9 @@
             "catalogNumber": "MZ-F-042",
             "tragedySet": "midnightZone",
             "daysPerLoop": 3,
+            "difficultySets": [
+                {"numberOfLoops": 3}
+            ],
             "mainPlot": [
                 "secretRecord"
             ],
@@ -12593,6 +12901,9 @@
             "catalogNumber": "MZ-F-054",
             "tragedySet": "midnightZone",
             "daysPerLoop": 2,
+            "difficultySets": [
+                {"numberOfLoops": 6}
+            ],
             "mainPlot": [
                 "fatedConnections"
             ],
@@ -12647,6 +12958,9 @@
             "catalogNumber": "MZ-F-055",
             "tragedySet": "midnightZone",
             "daysPerLoop": 6,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "maleConfrontation"
             ],
@@ -12711,6 +13025,9 @@
             "catalogNumber": "MZ-F-056",
             "tragedySet": "midnightZone",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "devilsHand"
             ],
@@ -12754,6 +13071,10 @@
             "catalogNumber": "MZ-F-057",
             "tragedySet": "midnightZone",
             "daysPerLoop": 1,
+            "difficultySets": [
+                {"numberOfLoops": 5},
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "secretRecord"
             ],
@@ -12803,6 +13124,9 @@
             "catalogNumber": "MZ-F-059",
             "tragedySet": "midnightZone",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 5}
+            ],
             "mainPlot": [
                 "sealedItem"
             ],
@@ -12864,6 +13188,9 @@
             "catalogNumber": "MZ-F-061",
             "tragedySet": "midnightZone",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 10}
+            ],
             "mainPlot": [
                 "secretRecord"
             ],
@@ -12951,6 +13278,9 @@
             "catalogNumber": "MZ-F-062",
             "tragedySet": "midnightZone",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "devilsHand"
             ],
@@ -13016,6 +13346,9 @@
             "catalogNumber": "MZ-F-063",
             "tragedySet": "midnightZone",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "fatedConnections"
             ],
@@ -13081,6 +13414,9 @@
             "catalogNumber": "MZ-F-064",
             "tragedySet": "midnightZone",
             "daysPerLoop": 2,
+            "difficultySets": [
+                {"numberOfLoops": 2}
+            ],
             "mainPlot": [
                 "fatedConnections"
             ],
@@ -13149,6 +13485,9 @@
             "catalogNumber": "MZ-F-065",
             "tragedySet": "midnightZone",
             "daysPerLoop": 4,
+            "difficultySets": [
+                {"numberOfLoops": 5}
+            ],
             "mainPlot": [
                 "fatedConnections"
             ],
@@ -13212,6 +13551,9 @@
             "catalogNumber": "MZ-F-066",
             "tragedySet": "midnightZone",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 3}
+            ],
             "mainPlot": [
                 "maleConfrontation"
             ],
@@ -13261,6 +13603,9 @@
             "catalogNumber": "MZ-F-067",
             "tragedySet": "midnightZone",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "secretRecord"
             ],
@@ -13326,6 +13671,9 @@
             "catalogNumber": "MZ-F-068",
             "tragedySet": "midnightZone",
             "daysPerLoop": 1,
+            "difficultySets": [
+                {"numberOfLoops": 8}
+            ],
             "mainPlot": [
                 "secretRecord"
             ],
@@ -13365,6 +13713,9 @@
             "catalogNumber": "MZ-F-069",
             "tragedySet": "midnightZone",
             "daysPerLoop": 1,
+            "difficultySets": [
+                {"numberOfLoops": 6}
+            ],
             "mainPlot": [
                 "maleConfrontation"
             ],
@@ -13458,6 +13809,9 @@
             "catalogNumber": "WM-F-005",
             "tragedySet": "cosmicMythology",
             "daysPerLoop": 3,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "giantTimeBombAgain"
             ],
@@ -13510,6 +13864,9 @@
             "catalogNumber": "WM-F-006",
             "tragedySet": "cosmicMythology",
             "daysPerLoop": 4,
+            "difficultySets": [
+                {"numberOfLoops": 4, "difficulty": 4}
+            ],
             "mainPlot": [
                 "bloodyRites"
             ],
@@ -13564,6 +13921,9 @@
             "catalogNumber": "WM-F-008",
             "tragedySet": "cosmicMythology",
             "daysPerLoop": 1,
+            "difficultySets": [
+                {"numberOfLoops": 7, "difficulty": 5}
+            ],
             "mainPlot": [
                 "sacredWordsDagon"
             ],
@@ -13596,6 +13956,9 @@
             "catalogNumber": "BTX-F-126B",
             "tragedySet": "basicTragedy",
             "daysPerLoop": 1,
+            "difficultySets": [
+                {"numberOfLoops": 5}
+            ],
             "mainPlot": [
                 "murderPlan"
             ],
@@ -13637,6 +14000,9 @@
             "catalogNumber": "AHR-F-001",
             "tragedySet": "anotherHorizonR",
             "daysPerLoop": 4,
+            "difficultySets": [
+                {"numberOfLoops": 5}
+            ],
             "mainPlot": [
                 "intoNothingness"
             ],
@@ -13692,6 +14058,9 @@
             "catalogNumber": "AHR-F-003",
             "tragedySet": "anotherHorizonR",
             "daysPerLoop": 4,
+            "difficultySets": [
+                {"numberOfLoops": 6}
+            ],
             "mainPlot": [
                 "dimensionalMerger"
             ],
@@ -13743,6 +14112,10 @@
             "catalogNumber": "AHR-F-004",
             "tragedySet": "anotherHorizonR",
             "daysPerLoop": 4,
+            "difficultySets": [
+                {"numberOfLoops": 5},
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "forbiddenFuture"
             ],
@@ -13810,6 +14183,10 @@
             "catalogNumber": "AHR-F-005",
             "tragedySet": "anotherHorizonR",
             "daysPerLoop": 4,
+            "difficultySets": [
+                {"numberOfLoops": 5},
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "motherGooseMystery"
             ],
@@ -13864,6 +14241,10 @@
             "catalogNumber": "AHR-F-006",
             "tragedySet": "anotherHorizonR",
             "daysPerLoop": 4,
+            "difficultySets": [
+                {"numberOfLoops": 5},
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "fairyTaleMurderer"
             ],
@@ -13919,6 +14300,10 @@
             "catalogNumber": "AHR-F-007",
             "tragedySet": "anotherHorizonR",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 8},
+                {"numberOfLoops": 6}
+            ],
             "mainPlot": [
                 "fairyTaleMurderer"
             ],
@@ -13986,6 +14371,9 @@
             "catalogNumber": "AHR-F-009",
             "tragedySet": "anotherHorizonR",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "forbiddenFuture"
             ],
@@ -14049,6 +14437,9 @@
             "catalogNumber": "AHR-F-010",
             "tragedySet": "anotherHorizonR",
             "daysPerLoop": 1,
+            "difficultySets": [
+                {"numberOfLoops": 8}
+            ],
             "mainPlot": [
                 "dimensionalMerger"
             ],
@@ -14091,6 +14482,10 @@
             "catalogNumber": "AHR-F-011",
             "tragedySet": "anotherHorizonR",
             "daysPerLoop": 3,
+            "difficultySets": [
+                {"numberOfLoops": 10},
+                {"numberOfLoops": 8}
+            ],
             "mainPlot": [
                 "fairyTaleMurderer"
             ],
@@ -14157,6 +14552,9 @@
             "catalogNumber": "AHR-F-021",
             "tragedySet": "anotherHorizonR",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 4}
+            ],
             "mainPlot": [
                 "forbiddenFuture"
             ],
@@ -14228,6 +14626,9 @@
             "catalogNumber": "AHR-F-022",
             "tragedySet": "anotherHorizonR",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 5}
+            ],
             "mainPlot": [
                 "fairyTaleMurderer"
             ],
@@ -14289,6 +14690,9 @@
             "catalogNumber": "AHR-F-026",
             "tragedySet": "anotherHorizonR",
             "daysPerLoop": 5,
+            "difficultySets": [
+                {"numberOfLoops": 5}
+            ],
             "mainPlot": [
                 "forbiddenFuture"
             ],
@@ -14385,6 +14789,9 @@
             "catalogNumber": "AHR-F-008",
             "tragedySet": "anotherHorizonR",
             "daysPerLoop": 2,
+            "difficultySets": [
+                {"numberOfLoops": 6}
+            ],
             "mainPlot": [
                 "intoNothingness"
             ],
@@ -14484,8 +14891,13 @@
             "title": "A Tragedy Once More",
             "creator": "林田さん",
             "catalogNumber": "BTX-012",
+            "set": [{"name": "Script Collection 1", "number": 20}],
             "tragedySet": "basicTragedy",
             "daysPerLoop": 6,
+            "difficultySets": [
+                {"numberOfLoops": 4, "difficulty": 2},
+                {"numberOfLoops": 3, "difficulty": 4}
+            ],
             "mainPlot": [
                 "changeOfFuture"
             ],

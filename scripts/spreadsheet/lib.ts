@@ -190,8 +190,8 @@ export function rowToScript(row: Row): Generated {
   if (row.SourceURL) script.source = row.SourceURL;
   {
     // loops (most = easy first) paired with the difficulties of the same position
-    const loops = [row.loopsEasy, row.loopsHard].filter((x, i, a) => x && /^d+$/.test(x) && Number(x) <= 99 && a.indexOf(x) === i).map(Number);
-    const dif = (row.difficulty ?? '').split(/[ /]+/).filter((x) => /^d$/.test(x)).map(Number);
+    const loops = [row.loopsEasy, row.loopsHard].filter((x, i, a) => x && /^\d+$/.test(x) && Number(x) <= 99 && a.indexOf(x) === i).map(Number);
+    const dif = (row.difficulty ?? '').split(/[ /]+/).filter((x) => /^\d$/.test(x)).map(Number);
     if (loops.length) script.difficultySets = loops.map((n, i) => { const d = dif.length === loops.length ? dif[i] : dif.length === 1 ? dif[0] : undefined; return d === undefined ? { numberOfLoops: n } : { numberOfLoops: n, difficulty: d }; });
   }
   if (row.scriptSerial) script.catalogNumber = normalizeSerial(row.scriptSerial);
