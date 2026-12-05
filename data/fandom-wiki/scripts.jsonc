@@ -14479,6 +14479,47 @@
                 "4. The Sennin starts in the Shrine and the Henchman starts in the Hospital."
             ],
             "source": "https://tragedyrooper.fandom.com/zh/wiki/AHR-12"
+        },
+        {
+            "title": "A Tragedy Once More",
+            "creator": "林田さん",
+            "catalogNumber": "BTX-012",
+            "tragedySet": "basicTragedy",
+            "daysPerLoop": 6,
+            "mainPlot": [
+                "changeOfFuture"
+            ],
+            "subPlots": [
+                "loveAffair",
+                "circleFriends"
+            ],
+            "cast": {
+                "girlStudent": "cultist",
+                "classRep": "timeTraveler",
+                "shrineMaiden": "friend",
+                "alien": "lover",
+                "officeWorker": "conspiracyTheorist",
+                "informer": "friend",
+                "popIdol": "person",
+                "patient": "lovedOne",
+                "nurse": "person"
+            },
+            "incidents": [
+                {
+                    "day": 3,
+                    "incident": "spreading",
+                    "culprit": "popIdol"
+                },
+                {
+                    "day": 5,
+                    "incident": "murder",
+                    "culprit": "classRep"
+                }
+            ],
+            "story": "Once, there was a tragedy here.\n\nThe protagonists used wits and bonds, and at times sheer force, to take the tragedy apart, and finally they overcame it.\n\nBut the mastermind did not give up. To cause the tragedy once more, they summoned someone from the future who wishes for it. But the butterfly can no longer spread its wings. A desperate plan to change the future begins.",
+            "mastermindHints": "Several win conditions are provided, but each line is thin, so the structure tends to leak information. Once the Loved One is identified, they can be stopped by the Nurse's ability or by Forbid Intrigue. Murder is hard to aim at a specific target, and it is difficult to kill a Friend who has already been revealed. If you win with the Time Traveler, Goodwill counters end up on many characters.\n\nSo to win you need to satisfy the same win condition twice. Use Spreading to increase the Time Traveler candidates, then win. Use the Loved One only after two or more characters meet the Loved One's condition, so the Loved One cannot be pinned down.\n\nThe roles you can hide for the Final Guess are the Time Traveler, the Lover and the Friend. There are many kinds, but they are often exposed while you try to meet a win condition. Which one to hide depends on how the loops go; you have no choice but to adapt. Using the Shrine Maiden's ability is very dangerous. Do not forget to place Forbid Goodwill on the Shrine Maiden. Even so, these roles can also be exposed by the Alien's ability. Watch whether the protagonists notice.",
+            "description": "\"Once More to Tragedy\" is a script written for mastermind players who are already fairly experienced to use against a beginner protagonist group. Even protagonists on their first play should be able to enjoy it. The difficulty is low, but the protagonists have to make use of the Alien, and must realize how important it is to work out roles from whether characters live or die.",
+            "translator": "Claude (OCR and machine translation, unreviewed)"
         }
     ]
 }
