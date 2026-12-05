@@ -71,12 +71,14 @@
         {
             "title": "Traditional Ensemble Murder",
             "catalogNumber": "BTX-010",
+            "description": "\"Traditional Ensemble Murder\" is a classic script aimed at every kind of player, from beginners to veterans. It packs in many gimmicks that beginners in particular should enjoy, so it also suits a first play. The winning routes are clear and the misdirection is not convoluted, so it can be recommended even to Mastermind players who are not yet used to the game.\n\nThe difficulty is moderately high, so when playing with beginners be sure to allow consultation. If the players are not used to board games and the like, it can also help to set the number of Loops to 5. Against veteran players, on the other hand, you can challenge them to break through in 3 Loops.",
             "creator": "BakaFire",
             "set": [
                 {
                     "name": "Midnight Circle",
                     "number": 2
-                }
+                },
+                {"name": "Script Collection 1", "number": 10}
             ],
             "tragedySet": "basicTragedy",
             "mainPlot": [
@@ -141,12 +143,14 @@
         {
             "title": "The Future Assassin",
             "catalogNumber": "BTX-003",
+            "description": "\"The Future Assassin\" is the script that took the Grand Prize in the script competition. It is not aimed at first-time players, but I strongly recommend it to players who are not yet used to Tragedy Looper and want to take the next step.\n\nSmoking out roles through movement and working out the rules both matter a great deal. The key is the relationship between the Serial Killer and the Time Traveler: once the Serial Killer's existence is discovered, the truth comes out in a chain reaction, and the Protagonists get the thrill of a cascade of deductions.",
             "creator": "unun",
             "set": [
                 {
                     "name": "Midnight Circle",
                     "number": 3
-                }
+                },
+                {"name": "Script Collection 1", "number": 19}
             ],
             "tragedySet": "basicTragedy",
             "mainPlot": [
@@ -603,12 +607,14 @@
         {
             "title": "The Unknowns of the Tragedies in the Academic City",
             "catalogNumber": "MC-006",
+            "description": "\"The Unknowns of the Tragedies in the Academic City\" is a script for intermediate players that uses a slightly unusual special rule. It is best to play Mystery Circle once or twice without special rules first, so that you can really enjoy an unusual script like this one. The difficulty is not that high compared with its impact, so you can play with peace of mind.",
             "creator": "Izayoi",
             "set": [
                 {
                     "name": "Midnight Circle",
                     "number": 10
-                }
+                },
+                {"name": "Script Collection 1", "number": 32}
             ],
             "tragedySet": "mysteryCircle",
             "mainPlot": [
@@ -670,12 +676,14 @@
         {
             "title": "The Festival of Fools",
             "catalogNumber": "MC-010",
+            "description": "“The Festival of Fools” is aimed at intermediate to advanced players. The combination of the rules and an additional Role creates a situation in which no one can tell whether a Private Investigator is present or not. It is an extremely nasty puzzle-type script that exploits this. Another feature is that no character ever dies.\n\nUnless the Protagonists notice one fact that could be called a blind spot, they cannot reach the true ending: a Private Investigator can never be a culprit. It will also be important to work out the Day 3 culprit from the Police Officer’s Goodwill ability. For those who happen to win the Final Guess without noticing any of this, declare: “Your rating is a Good End worth 70 points. You are far from the True End.”",
             "creator": "Satoshi Sawamura",
             "set": [
                 {
                     "name": "Midnight Circle",
                     "number": 11
-                }
+                },
+                {"name": "Script Collection 1", "number": 38}
             ],
             "tragedySet": "mysteryCircle",
             "mainPlot": [
@@ -819,12 +827,14 @@
         {
             "title": "Milestone",
             "catalogNumber": "MC-012",
+            "description": "\"Milestone\" is a script that announces the final curtain of mystery. Only those who have played Mystery Circle to the fullest are qualified to take on this lock. Those with brittle brains, do not come near.",
             "creator": "AKITAGAWA Detective Bureau",
             "set": [
                 {
                     "name": "Midnight Circle",
                     "number": 12
-                }
+                },
+                {"name": "Script Collection 1", "number": 43}
             ],
             "tragedySet": "mysteryCircle",
             "mainPlot": [

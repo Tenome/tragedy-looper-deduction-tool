@@ -513,7 +513,7 @@
                 "informer": "person",
                 "journalist": "person",
                 "popIdol": "person",
-                "patient": "immortalRole",
+                "patient": "deepOne",
                 "nurse": "paranoiac"
             },
             "incidents": [

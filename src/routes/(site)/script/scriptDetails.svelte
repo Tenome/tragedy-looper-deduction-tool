@@ -381,7 +381,7 @@ ${btoa(
       {:else}
         {@const plot = plotsLookup[s[0]]}
         {@const options = s[1] ?? {}}
-        <Translation translationKey={plot.name} />
+        <Translation translationKey={`:${s[0]}:`} link />
         {@render renderOptions(options, [plot])}
       {/if}
     {/snippet}
@@ -543,20 +543,20 @@ ${btoa(
           <br />
           (<Translation translationKey={s.name} />:
           {#if s.type === 'character' && isCharacterId(options[optionName])}
-            <Translation translationKey={charactersLookup[options[optionName]].name} />
+            <Translation translationKey={`:${options[optionName]}:`} link />
           {:else if s.type === 'location' && isLocationName(options[optionName])}
             <Translation translationKey={options[optionName] as LocationName} />
           {:else if s.type.startsWith('role') && isRoleName(options[optionName])}
             {@const splitted = singleRolenames(options[optionName])}
             {#each splitted as optionName}
-              <Translation translationKey={rolesLookup[optionName].name} />
+              <Translation translationKey={`:${optionName}:`} link />
               {#if optionName !== splitted[splitted.length - 1]},
               {/if}
             {/each}
           {:else if s.type === 'plot' && isPlotName(options[optionName])}
-            <Translation translationKey={plotsLookup[options[optionName]].name} />
+            <Translation translationKey={`:${options[optionName]}:`} link />
           {:else if s.type === 'incident' && isIncidentName(options[optionName])}
-            <Translation translationKey={incidentsLookup[options[optionName]].name} />
+            <Translation translationKey={`:${options[optionName]}:`} link />
           {:else if s.type === 'number'}
             {options[optionName]}
           {:else if s.type === 'text' && typeof options[optionName] === 'string'}

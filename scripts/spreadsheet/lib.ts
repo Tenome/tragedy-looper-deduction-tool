@@ -100,7 +100,8 @@ function nameMap(lookup: Record<string, Named>, aliases: Record<string, string> 
 const aliases = {
   characters: { 'Girl Student': 'girlStudent', 'Rich Student': 'richStudent', AI: 'ai' } as Record<string, string>,
   roles: {} as Record<string, string>,
-  plots: { 'Jekyll and Hyd': 'jekyllHyde' } as Record<string, string>,
+  // 'Zombie Powder' (ゾンビパウダー) is the name Script Collection I uses for Haunted Stage's Zombie Apocalypse
+  plots: { 'Jekyll and Hyd': 'jekyllHyde', 'Zombie Powder': 'zombieApocalypse' } as Record<string, string>,
   incidents: {} as Record<string, string>,
 };
 
@@ -268,7 +269,10 @@ export function rowToScript(row: Row): Generated {
     const roleParams: Record<string, string> = {};
     const handleExtra = (extra: string, fromRole: boolean) => {
       let m: RegExpMatchArray | null;
-      if ((m = extra.match(/^∞\s*(\d+)$/))) params['enters on loop'] = Number(m[1]);
+      if (/^haunted stage$/i.test(extra)) {
+        // "Ghost (Haunted Stage)": resolved to the set's own role below
+      }
+      else if ((m = extra.match(/^∞\s*(\d+)$/))) params['enters on loop'] = Number(m[1]);
       else if ((m = extra.match(/^day\s*(\d+)$/i))) params['enters on day'] = Number(m[1]);
       else if ((m = extra.match(/^turf:\s*(.+)$/i)) && locationOf(m[1])) params['Turf'] = locationOf(m[1])!;
       else if ((m = extra.match(/^(?:X\s*=|Paranoia Limit:?)\s*(\d+)$/i)) && specs.includes('Paranoia Limit')) params['Paranoia Limit'] = Number(m[1]);
@@ -305,6 +309,11 @@ export function rowToScript(row: Row): Generated {
     if (!roleId) continue;
     if (roleId === 'marionette' && /horizon|ahr/i.test(String(tragedyId))) roleId = 'marionetteAHR';
     if (roleId === 'gossiper' && /horizon|ahr/i.test(String(tragedyId))) roleId = 'gossip';
+    if (/haunted/i.test(String(tragedyId))) {
+      // Haunted Stage has its own Nightmare, Ghost, Vampire, Werewolf and Zombie ("Ghost (Haunted Stage)")
+      const own = [`${roleId}Haunted`, `${roleId[0].toUpperCase()}${roleId.slice(1)}Haunted`].find((x) => x in lookups.roles);
+      if (own) roleId = own;
+    }
     if (characterId in cast) err(`Cast ${n}: ${charName} is in the cast twice`);
 
     for (const spec of lookups.characters[characterId]?.scriptSpecified ?? []) {
