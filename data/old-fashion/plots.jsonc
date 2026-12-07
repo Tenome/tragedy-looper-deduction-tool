@@ -1,0 +1,199 @@
+{
+    "$schema": "https://tragedy-looper.github.io/plots.schema.json",
+    "plots": [
+        {
+            "id": "beautifulDreamer",
+            "name": "Beautiful Dreamer",
+            "roles": {
+                "keyPerson": 1,
+                "brain": 1,
+                "puppet": 1
+            },
+            "rules": [
+                {
+                    "type": "Loss condition: Tragedy",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "prerequisite": "The Brain is alive and the Key Person has 3+ :intrigue:."
+                }
+            ]
+        },
+        {
+            "id": "endlessStream",
+            "name": "The Endless Stream",
+            "roles": {
+                "brain": 1,
+                "hitman": 1
+            },
+            "rules": [
+                {
+                    "type": "Loss condition: Tragedy",
+                    "timing": [
+                        "Loop End"
+                    ],
+                    "prerequisite": "There are 2+ :intrigue: on the Shrine."
+                }
+            ]
+        },
+        {
+            "id": "replayer",
+            "name": "Replayer",
+            "roles": {
+                "keyPerson": 1
+            },
+            "rules": [
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Day End",
+                        "Last Day"
+                    ],
+                    "prerequisite": "The Turn End phase of the final day.",
+                    "description": "The Protagonists die."
+                },
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Loop Start"
+                    ],
+                    "description": "The final day of the Loop is 1 day earlier than in the previous Loop. This is not announced to the Protagonists."
+                }
+            ]
+        },
+        {
+            "id": "timePatrol",
+            "name": "Time Patrol",
+            "roles": {
+                "terrorist": 1
+            },
+            "rules": [
+                {
+                    "type": "Loss condition: Tragedy",
+                    "timing": [
+                        "Loop End"
+                    ],
+                    "prerequisite": "The Location of the Terrorist (or the Terrorist's corpse) has 2+ :intrigue:."
+                }
+            ]
+        },
+        {
+            "id": "skynetAssassin",
+            "name": "Skynet's Assassin",
+            "roles": {
+                "keyPerson": 1,
+                "terrorist": 1
+            },
+            "rules": []
+        },
+        {
+            "id": "createdWorld",
+            "name": "A Made-Up World",
+            "roles": {
+                "puppet": 1,
+                "friend": 1
+            },
+            "rules": [
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "First Day"
+                    ],
+                    "prerequisite": "At the start of the game.",
+                    "description": "Every Person without a role becomes a Puppet."
+                }
+            ]
+        },
+        {
+            "id": "delorean",
+            "name": "DeLorean",
+            "roles": {
+                "mainLovers": 1,
+                "lovers": 1
+            },
+            "rules": [
+                {
+                    "type": "Loss condition: Tragedy",
+                    "timing": [
+                        "Loop End"
+                    ],
+                    "prerequisite": "The Lovers has 3+ :goodwill:."
+                }
+            ]
+        },
+        {
+            "id": "blueTanukiScheme",
+            "name": "The Blue Tanuki's Scheme",
+            "roles": {
+                "returnerEnemy": 1,
+                "conspiracyTheorist": 1
+            },
+            "rules": [
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Mastermind Ability"
+                    ],
+                    "description": "Place 1 :intrigue: on any Board or Character. (Once per Loop)"
+                }
+            ]
+        },
+        {
+            "id": "lavenderScent",
+            "name": "Scent of Lavender",
+            "roles": {
+                "returnerAlly": 1,
+                "friend": 1
+            },
+            "rules": []
+        },
+        {
+            "id": "prophecyOfRuin",
+            "name": "Prophecy of Ruin",
+            "roles": {
+                "friend": 1,
+                "panicMaker": 1,
+                "conspiracyTheorist": 1
+            },
+            "rules": [
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "description": "Every Character with 4+ :paranoia: dies."
+                }
+            ]
+        },
+        {
+            "id": "patricideParadox",
+            "name": "Patricide Paradox",
+            "roles": {
+                "returnerEnemy": 1,
+                "friend": 1,
+                "panicMaker": 1
+            },
+            "rules": [
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "prerequisite": "Any Friend dies (including during this phase).",
+                    "description": "The Hostile Returner also dies."
+                }
+            ]
+        },
+        {
+            "id": "timeWar",
+            "name": "Time War",
+            "roles": {
+                "puppet": 1,
+                "returnerAlly": 1,
+                "returnerEnemy": 1,
+                "conspiracyTheorist": 1
+            },
+            "rules": []
+        }
+    ]
+}

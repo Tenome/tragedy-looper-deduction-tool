@@ -1,0 +1,42 @@
+{
+    "$schema": "https://tragedy-looper.github.io/tragedys.schema.json",
+    "tragedys": [
+        {
+            "id": "oldFashion",
+            "name": "Old Fashion",
+            "mainPlots": [
+                "beautifulDreamer",
+                "endlessStream",
+                "replayer",
+                "timePatrol",
+                "skynetAssassin"
+            ],
+            "subPlots": [
+                "createdWorld",
+                "delorean",
+                "blueTanukiScheme",
+                "lavenderScent",
+                "prophecyOfRuin",
+                "patricideParadox",
+                "timeWar"
+            ],
+            "numberOfMainPlots": 1,
+            "numberOfSubPlots": 2,
+            "extraRules": [
+                {
+                    "name": "Do not announce the loss reason",
+                    "description": "The Mastermind does not state the reason for a Loop ending. When the Protagonists or the Key Person die, only say that the Protagonists lost. For example, if the Panic Maker (Boy Student), the Key Person (Girl Student) and 2 others are in the same Location and the Key Person dies in the Turn End phase, the Mastermind only says: \"In the Turn End phase, the Girl Student died, and for some reason you lost.\" It is never stated whether the dead Character was the Key Person, whether the Protagonists were killed by a Hitman, or whether it was a special effect of the Replayer. Who was killed is public, because all events happen at the same time. Working out why they lost is the heart of this set. A Mastermind who finds this too harsh may change it."
+                }
+            ],
+            "incidents": [
+                "murder",
+                "spewingMiasma",
+                "hospitalIncident",
+                "suicide",
+                "warpedSpacetime",
+                "unsettlingRumorOF",
+                "exposure"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,241 @@
+{
+  "$schema": "https://tragedy-looper.github.io/scripts.schema.json",
+  "scripts": [
+    {
+      "title": "Who Killed Cock Robin?",
+      "creator": "Yukikaze",
+      "difficultySets": [
+        {
+          "numberOfLoops": 5
+        }
+      ],
+      "catalogNumber": "OF-001",
+      "set": [
+        {
+          "name": "Old Fashion",
+          "number": 1
+        }
+      ],
+      "tragedySet": "oldFashion",
+      "daysPerLoop": 7,
+      "mainPlot": [
+        "skynetAssassin"
+      ],
+      "subPlots": [
+        "prophecyOfRuin",
+        "delorean"
+      ],
+      "cast": {
+        "boyStudent": "lovers",
+        "girlStudent": "terrorist",
+        "richStudent": "panicMaker",
+        "shrineMaiden": "person",
+        "policeOfficer": "person",
+        "officeWorker": "keyPerson",
+        "informer": "conspiracyTheorist",
+        "doctor": "friend",
+        "patient": "mainLovers"
+      },
+      "incidents": [
+        {
+          "day": 2,
+          "incident": "murder",
+          "culprit": "richStudent"
+        },
+        {
+          "day": 3,
+          "incident": "murder",
+          "culprit": "shrineMaiden"
+        },
+        {
+          "day": 4,
+          "incident": "murder",
+          "culprit": "girlStudent"
+        },
+        {
+          "day": 7,
+          "incident": "hospitalIncident",
+          "culprit": "informer"
+        }
+      ],
+      "translator": "Claude (machine translation, unreviewed)",
+      "specialRules": [
+        "Swap the initial locations of the Doctor and the Boy Student."
+      ]
+    },
+    {
+      "title": "Love Is Destiny, Destiny Is Death",
+      "creator": "Yukikaze",
+      "difficultySets": [
+        {
+          "numberOfLoops": 4
+        }
+      ],
+      "catalogNumber": "OF-004",
+      "set": [
+        {
+          "name": "Old Fashion",
+          "number": 4
+        }
+      ],
+      "tragedySet": "oldFashion",
+      "daysPerLoop": 5,
+      "mainPlot": [
+        "beautifulDreamer"
+      ],
+      "subPlots": [
+        "patricideParadox",
+        "lavenderScent"
+      ],
+      "cast": {
+        "boyStudent": "keyPerson",
+        "girlStudent": "friend",
+        "richStudent": "brain",
+        "shrineMaiden": "returnerAlly",
+        "policeOfficer": "returnerEnemy",
+        "officeWorker": "person",
+        "informer": "puppet",
+        "doctor": "panicMaker",
+        "patient": "friend"
+      },
+      "incidents": [
+        {
+          "day": 3,
+          "incident": "suicide",
+          "culprit": "shrineMaiden"
+        },
+        {
+          "day": 5,
+          "incident": "hospitalIncident",
+          "culprit": "patient"
+        }
+      ],
+      "translator": "Claude (machine translation, unreviewed)"
+    },
+    {
+      "title": "Long Live Lord Computer",
+      "creator": "Yukikaze",
+      "difficultySets": [
+        {
+          "numberOfLoops": 5
+        }
+      ],
+      "catalogNumber": "OF-002",
+      "set": [
+        {
+          "name": "Old Fashion",
+          "number": 2
+        }
+      ],
+      "tragedySet": "oldFashion",
+      "daysPerLoop": 8,
+      "mainPlot": [
+        "replayer"
+      ],
+      "subPlots": [
+        "prophecyOfRuin",
+        "createdWorld"
+      ],
+      "cast": {
+        "boyStudent": "puppet",
+        "girlStudent": "puppet",
+        "richStudent": "friend",
+        "shrineMaiden": "puppet",
+        "policeOfficer": "puppet",
+        "officeWorker": "panicMaker",
+        "informer": "keyPerson",
+        "doctor": "friend",
+        "patient": "conspiracyTheorist"
+      },
+      "incidents": [
+        {
+          "day": 2,
+          "incident": "spewingMiasma",
+          "culprit": "richStudent"
+        },
+        {
+          "day": 3,
+          "incident": "warpedSpacetime",
+          "culprit": "doctor"
+        },
+        {
+          "day": 4,
+          "incident": "exposure",
+          "culprit": "shrineMaiden"
+        },
+        {
+          "day": 5,
+          "incident": "hospitalIncident",
+          "culprit": "patient"
+        },
+        {
+          "day": 7,
+          "incident": "suicide",
+          "culprit": "informer"
+        }
+      ],
+      "mastermindHints": "Trigger Spewing Miasma as often as possible and use it as a bluff.\nLoop 1: kill the Key Person at once with the Panic Maker.\nLoop 2: suicide.\nLoop 3: work hard to kill them.\nLoop 4: Hospital Incident.\nLoop 5: use Spewing Miasma to make the Protagonists mistake the Key Person for the Terrorist or the Hitman.",
+      "translator": "Claude (machine translation, unreviewed)"
+    },
+    {
+      "title": "The Melancholy of the Time Patrol",
+      "creator": "Yukikaze",
+      "difficultySets": [
+        {
+          "numberOfLoops": 4
+        }
+      ],
+      "catalogNumber": "OF-003",
+      "set": [
+        {
+          "name": "Old Fashion",
+          "number": 3
+        }
+      ],
+      "tragedySet": "oldFashion",
+      "daysPerLoop": 7,
+      "mainPlot": [
+        "timePatrol"
+      ],
+      "subPlots": [
+        "delorean",
+        "blueTanukiScheme"
+      ],
+      "cast": {
+        "boyStudent": "person",
+        "girlStudent": "lovers",
+        "richStudent": "mainLovers",
+        "shrineMaiden": "person",
+        "policeOfficer": "returnerEnemy",
+        "officeWorker": "person",
+        "informer": "person",
+        "doctor": "terrorist",
+        "patient": "person"
+      },
+      "incidents": [
+        {
+          "day": 2,
+          "incident": "murder",
+          "culprit": "officeWorker"
+        },
+        {
+          "day": 4,
+          "incident": "exposure",
+          "culprit": "shrineMaiden"
+        },
+        {
+          "day": 6,
+          "incident": "spewingMiasma",
+          "culprit": "informer"
+        },
+        {
+          "day": 7,
+          "incident": "suicide",
+          "culprit": "girlStudent"
+        }
+      ],
+      "mastermindHints": "Trigger the miasma incident and win with the Terrorist without giving the Protagonists any information.\nUse Exposure to put Goodwill on the Lovers.\nPut Paranoia on the Boy Student, use the Conspiracy Theorist to move it, move the Boy Student to the Girl Student, and put Intrigue on the Rich Man’s Daughter.\nThe Girl Student commits suicide.\nPut Intrigue and Paranoia on the Main Lovers. With Intrigue on the Terrorist, the Loop ends without the Protagonists learning why.\nMake the Day 2 Murder kill either the Shrine Maiden or the Informer.",
+      "translator": "Claude (machine translation, unreviewed)"
+    }
+  ]
+}

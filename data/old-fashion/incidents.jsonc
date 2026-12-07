@@ -1,0 +1,32 @@
+{
+    "$schema": "https://tragedy-looper.github.io/incidents.schema.json",
+    "incidents": [
+        {
+            "id": "spewingMiasma",
+            "name": "Spewing Miasma",
+            "effect": [
+                {
+                    "description": "Place 1 :intrigue: on the Culprit's Location and 1 :intrigue: on one other Location."
+                }
+            ]
+        },
+        {
+            "id": "warpedSpacetime",
+            "name": "Warped Spacetime",
+            "effect": [
+                {
+                    "description": "On the next day, the Mastermind may place 4 cards, while the Protagonists can place cards with only 2 characters (the Leader cannot place cards)."
+                }
+            ]
+        },
+        {
+            "id": "unsettlingRumorOF",
+            "name": "Unsettling Rumor (Old Fashion)",
+            "effect": [
+                {
+                    "description": "Place 2 :paranoia: on every Character in the same Location as the Culprit."
+                }
+            ]
+        }
+    ]
+}

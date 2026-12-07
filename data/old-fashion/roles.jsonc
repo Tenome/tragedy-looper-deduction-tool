@@ -1,0 +1,168 @@
+{
+    "$schema": "https://tragedy-looper.github.io/roles.schema.json",
+    "roles": [
+        {
+            "id": "terrorist",
+            "name": "Terrorist",
+            "goodwillRefusel": "Optional",
+            "abilities": [
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "prerequisite": "There are 2+ :intrigue: in this Location.",
+                    "description": "Kill one Character in this Location."
+                }
+            ]
+        },
+        {
+            "id": "hitman",
+            "name": "Hitman",
+            "goodwillRefusel": "Optional",
+            "abilities": [
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "prerequisite": "This Character has 3+ :intrigue:.",
+                    "description": "Kill the Protagonists."
+                },
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "prerequisite": "There are 3+ :intrigue: in the same Location as this Character.",
+                    "description": "Kill the Protagonists."
+                }
+            ]
+        },
+        {
+            "id": "puppet",
+            "name": "Puppet",
+            "goodwillRefusel": "Optional",
+            "abilities": [
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Always"
+                    ],
+                    "description": "Once this Character dies, it remains a corpse in all following Loops."
+                },
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Always"
+                    ],
+                    "description": "If this Character ignores Goodwill, it dies. If this Character has 4+ :goodwill:, it must always ignore Goodwill (absolute Goodwill refusal)."
+                },
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "prerequisite": "There is a Character with 4+ :goodwill: in the same Location as this Character.",
+                    "description": "Kill that Character."
+                }
+            ]
+        },
+        {
+            "id": "returnerAlly",
+            "name": "Allied Returner",
+            "abilities": [
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Loop Start"
+                    ],
+                    "prerequisite": "This Character survived the previous Loop and had 3+ :goodwill:.",
+                    "description": "Keep all counters on this Character from the previous Loop."
+                }
+            ]
+        },
+        {
+            "id": "returnerEnemy",
+            "name": "Hostile Returner",
+            "max": 1,
+            "goodwillRefusel": "Optional",
+            "abilities": [
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Card resolve"
+                    ],
+                    "description": "Nullify the effect of one card placed by the Protagonists in the same Location. (Once per Loop)"
+                },
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Loop Start"
+                    ],
+                    "prerequisite": "This Character survived the previous Loop and had 3+ :goodwill:.",
+                    "description": "Keep all counters on this Character from the previous Loop."
+                }
+            ]
+        },
+        {
+            "id": "mainLovers",
+            "name": "Main Lovers",
+            "abilities": [
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "On character death"
+                    ],
+                    "prerequisite": "A Lovers character dies.",
+                    "description": "Place 6 :paranoia: on this Character."
+                },
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "prerequisite": "This Character has 1+ :intrigue: and 3+ :paranoia:.",
+                    "description": "Kill the Protagonists."
+                }
+            ]
+        },
+        {
+            "id": "lovers",
+            "name": "Lovers",
+            "abilities": [
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "On character death"
+                    ],
+                    "prerequisite": "The Main Lovers character dies.",
+                    "description": "Place 6 :paranoia: on this Character."
+                }
+            ]
+        },
+        {
+            "id": "panicMaker",
+            "name": "Panic Maker",
+            "goodwillRefusel": "Optional",
+            "abilities": [
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "prerequisite": "There are 3+ other Characters in the same Location as this Character.",
+                    "description": "Kill one of them. You cannot kill a Character that this Character killed with this ability in a previous Loop. (Once per Loop)"
+                },
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "prerequisite": "There are no other Characters in the same Location as this Character.",
+                    "description": "This Character dies."
+                }
+            ]
+        }
+    ]
+}
