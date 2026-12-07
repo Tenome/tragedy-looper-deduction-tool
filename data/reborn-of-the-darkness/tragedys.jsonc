@@ -1,0 +1,72 @@
+{
+    "$schema": "https://tragedy-looper.github.io/tragedys.schema.json",
+    "tragedys": [
+        {
+            "id": "rebornOfTheDarkness",
+            "name": "Reborn of the Darkness",
+            "mainPlots": [
+                "captureOfVessel",
+                "creepingBlade",
+                "endOfConfusion",
+                "collapseOfFourSeals",
+                "feastOfSlaughter",
+                "cradleOfParasites"
+            ],
+            "subPlots": [
+                "bosomFriend",
+                "chainsForRebel",
+                "nightForTwo",
+                "mindControl",
+                "anythingDelivered",
+                "maskedPlay",
+                "houseOfWax",
+                "heroicLegend"
+            ],
+            "numberOfMainPlots": 1,
+            "numberOfSubPlots": 2,
+            "extraRules": [
+                {
+                    "name": "Role IDs",
+                    "description": "When writing a script, give each Character with a role other than Person a unique number from 0 to N, where N is the number of such Characters minus 1; this is the \"Role ID\". The maximum N is 7 (at most 8 roles other than Person, including the role given by an Irregular). The Character with the highest Role ID must be a Soul Prison or an Avatar. The Role ID is written on the Mastermind's sheet."
+                },
+                {
+                    "name": "Ex Gauge: Mastermind loss condition",
+                    "description": "All roles other than Person have abilities marked with a \"★\". Whenever a Character uses a \"★\" ability, the Mastermind may place a counter of any kind (Paranoia, Intrigue or Goodwill) on the Ex Gauge space with the same number as that Character's Role ID (this is optional). The Ex Gauge is never reset during the game. At the end of the final Loop, before the Final Guess, if the number of counters on the Ex Gauge is less than the number of Characters with a role other than Person, the Mastermind loses and the Protagonists win."
+                },
+                {
+                    "name": "Confirmed and uncertain roles",
+                    "description": "Each Rule X has exactly one \"confirmed role\" that is always added, and 0 to 3 \"uncertain roles\". When a Rule X is chosen, you may add at most one of its uncertain roles to the script, or none. Two Rule Xs are still chosen, so Rule X adds between 2 and 4 roles. The Irregular's ability is changed to: \"Instead of becoming a Person, this Character becomes any role that cannot be added by the chosen rules.\" An Irregular cannot be given a role that Rule Y adds, a confirmed role of a Rule X, or an uncertain role of a Rule X in the script."
+                },
+                {
+                    "name": "Ex cards and Boards",
+                    "description": "Before each Loop, in the Character placement phase, place the 4 Ex cards face down: Ex card A near the Hospital, B near the Shrine, C near the City and D near the School. Each Ex card \"corresponds\" to its Board. Ex cards can be flipped face up during the game when conditions are met; this is called \"revealing\" a card, and a revealed card is in the \"revealed state\". A \"revealed Ex Board\" is a Board whose Ex card is revealed."
+                },
+                {
+                    "name": "Judgment (all Characters)",
+                    "description": "All Characters in the script gain this ability. Judgment: [Goodwill 4] Once per Loop, usable only on the final day of each Loop. The Leader names one role. If this Character's current role matches the named role, the Mastermind reveals this Character's role. If it does not match, the Protagonists lose and the Loop ends immediately. This ability cannot be refused by Ignore Goodwill or Absolutely Ignore Goodwill."
+                },
+                {
+                    "name": "Face-down state",
+                    "description": "Character cards can become \"face-down\" during the game. A face-down Character has all Movement cards placed on it nullified in the Action Resolution Phase, and all of its abilities (both Character and role abilities) are nullified and cannot be used. It also no longer causes Incidents of which it is the Culprit. In the Day Start phase, if a face-up Character other than the face-down one with 3+ :goodwill: is in the same Location as a face-down Character, the Leader may declare that the effect ends; if so, one face-down Character is turned face up. A face-down Character is not a corpse. A Character that is dead and face-down stays face-down and cannot be turned face up."
+                },
+                {
+                    "name": "Seal",
+                    "description": "The Mastermind may reveal a card in hand and declare that it will not be returned to the hand or used in the Mastermind Action step for the rest of the Loop. This is called \"Sealing\". Some abilities require a specific card to be Sealed as a condition of use; to use them, the card named by the ability must be Sealed. During the Action Resolution Phase, a card placed on the board may also be Sealed, but only if it is face up (a face-down card cannot be declared Sealed)."
+                }
+            ],
+            "incidents": [
+                "murder",
+                "increasingUnease",
+                "suicide",
+                "hospitalIncident",
+                "farawayMurder",
+                "missingPersonRD",
+                "disseminationRD",
+                "closedCircle",
+                "massSuicide",
+                "planChangeRD",
+                "pandemicRD"
+            ]
+        }
+    ]
+}

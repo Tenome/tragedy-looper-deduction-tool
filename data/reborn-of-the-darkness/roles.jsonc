@@ -1,0 +1,384 @@
+{
+    "$schema": "https://tragedy-looper.github.io/roles.schema.json",
+    "roles": [
+        {
+            "id": "soulPrison",
+            "name": "Soul Prison",
+            "abilities": [
+                {
+                    "type": "Loss condition: Tragedy",
+                    "timing": [
+                        "On character death"
+                    ],
+                    "prerequisite": "This character dies.",
+                    "description": "★ The Protagonists lose and the Loop ends immediately."
+                },
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Mastermind Ability"
+                    ],
+                    "description": "Place 1 :paranoia:, 1 :intrigue: or 1 :goodwill: on another Character in the same Location as this Character. (Once per Loop)"
+                }
+            ]
+        },
+        {
+            "id": "avatar",
+            "name": "Avatar",
+            "goodwillRefusel": "Optional",
+            "tags": [
+                "immortal"
+            ],
+            "abilities": [
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Always"
+                    ],
+                    "description": "This Character cannot die."
+                },
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Mastermind Ability"
+                    ],
+                    "prerequisite": "To use this ability, you must Seal a Forbid Goodwill card.",
+                    "description": "★ Remove 0 to 2 :goodwill: from one Character in the same Location as this Character. (Seal: Forbid Goodwill)"
+                },
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "prerequisite": "This Character has 4+ :intrigue:.",
+                    "description": "★ Kill the Protagonists."
+                }
+            ]
+        },
+        {
+            "id": "agentRD",
+            "name": "Agent (Reborn of the Darkness)",
+            "goodwillRefusel": "Mandatory",
+            "abilities": [
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Card resolve"
+                    ],
+                    "description": "★ Nullify Forbid Intrigue cards placed on Characters in the same Location as this Character, or on the Board this Character is on. (Use after Movement cards are resolved.)"
+                },
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Card resolve"
+                    ],
+                    "prerequisite": "To use this ability, you must Seal a Move Diagonally card.",
+                    "description": "★ Nullify Forbid Movement cards placed on Characters in the same Location as this Character. (Use before Movement cards are resolved.) (Seal: Move Diagonally)"
+                },
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Card resolve"
+                    ],
+                    "prerequisite": "To use this ability, you must Seal a Forbid Paranoia card.",
+                    "description": "★ Treat Forbid Paranoia cards placed on Characters on the same Board as this Character as Move Vertically or Move Horizontally instead of their normal effect. (Use before Movement cards are resolved.) (Seal: Forbid Paranoia)"
+                }
+            ]
+        },
+        {
+            "id": "paralyzer",
+            "name": "Paralyzer",
+            "abilities": [
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Mastermind Ability"
+                    ],
+                    "prerequisite": "There are 1 or 2 revealed Ex cards, and this Character is on a revealed Ex Board.",
+                    "description": "★ Flip face-down one Character on a revealed Ex Board."
+                }
+            ]
+        },
+        {
+            "id": "assassin",
+            "name": "Assassin",
+            "goodwillRefusel": "Optional",
+            "abilities": [
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "prerequisite": "There is a Soul Prison with 2+ :intrigue: in the same Location as this Character.",
+                    "description": "★ You may kill that Soul Prison."
+                },
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "prerequisite": "There is a Character with 3+ :intrigue: in the same Location as this Character.",
+                    "description": "You may kill one of those Characters."
+                },
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "prerequisite": "There is a Character with 4+ :paranoia: in the same Location as this Character.",
+                    "description": "★ You may kill one of those Characters."
+                }
+            ]
+        },
+        {
+            "id": "brainRD",
+            "name": "Brain (Reborn of the Darkness)",
+            "goodwillRefusel": "Optional",
+            "abilities": [
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Mastermind Ability"
+                    ],
+                    "description": "★ You may place 1 :intrigue: on one Character in the same Location as this Character, or on the Board this Character is on."
+                }
+            ]
+        },
+        {
+            "id": "darkBishop",
+            "name": "Dark Bishop",
+            "goodwillRefusel": "Mandatory",
+            "abilities": [
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Mastermind Ability"
+                    ],
+                    "description": "★ Choose one revealed Ex Board. If it has no :intrigue:, you may place 1 :intrigue: on that Board. Or, if there is a Character on that Board with no :intrigue:, you may place 1 :intrigue: on one such Character."
+                }
+            ]
+        },
+        {
+            "id": "tempter",
+            "name": "Tempter",
+            "goodwillRefusel": "Mandatory",
+            "abilities": [
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Incident step"
+                    ],
+                    "prerequisite": "A Character who is the Culprit of an Incident is in the same Location as this Character.",
+                    "description": "Treat that Character's Paranoia Limit as 1 lower."
+                },
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Mastermind Ability"
+                    ],
+                    "prerequisite": "To use this ability, you must Seal a Forbid Paranoia card.",
+                    "description": "★ Move 1 :paranoia: from a Character with 1+ :paranoia: in the same Location as this Character to another Character. (Seal: Forbid Paranoia)"
+                }
+            ]
+        },
+        {
+            "id": "bomber",
+            "name": "Bomber",
+            "max": 1,
+            "abilities": [
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "prerequisite": "The total of :paranoia: and :intrigue: on all Characters in the same Location as this Character is 12 or more.",
+                    "description": "★ Kill the Protagonists."
+                }
+            ]
+        },
+        {
+            "id": "bestFriend",
+            "name": "Best Friend",
+            "max": 1,
+            "goodwillRefusel": "Optional",
+            "abilities": [
+                {
+                    "type": "Loss condition: Tragedy",
+                    "timing": [
+                        "Loop End"
+                    ],
+                    "prerequisite": "This Character is dead at the end of the Loop.",
+                    "description": "★ Reveal this Character's role. The Protagonists lose."
+                },
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Loop Start"
+                    ],
+                    "prerequisite": "This Character's role has been revealed at some point.",
+                    "description": "Place 2 :goodwill: on this Character."
+                },
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Mastermind Ability"
+                    ],
+                    "description": "★ You may place 1 :goodwill: on one Character in the same Location as this Character."
+                }
+            ]
+        },
+        {
+            "id": "serialKillerRD",
+            "name": "Serial Killer (Reborn of the Darkness)",
+            "max": 1,
+            "abilities": [
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "prerequisite": "There is exactly 1 other Character in the same Location as this Character.",
+                    "description": "★ That Character dies."
+                }
+            ]
+        },
+        {
+            "id": "conspiracyTheoristRD",
+            "name": "Conspiracy Theorist (Reborn of the Darkness)",
+            "max": 1,
+            "abilities": [
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Mastermind Ability"
+                    ],
+                    "description": "★ You may place 1 :paranoia: on one Character in the same Location as this Character."
+                }
+            ]
+        },
+        {
+            "id": "carrier",
+            "name": "Carrier",
+            "max": 1,
+            "abilities": [
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Mastermind Ability"
+                    ],
+                    "prerequisite": "To use this ability, you must Seal a Paranoia -1 card. (Once per Loop)",
+                    "description": "★ Move one Character with 1+ :intrigue: on the same Board as this Character to an adjacent Board. Or, move one Character with 1+ :intrigue: on a Board adjacent to this Character's Board to this Character's Board. (Seal: Paranoia -1)"
+                }
+            ]
+        },
+        {
+            "id": "persona",
+            "name": "Persona",
+            "max": 1,
+            "abilities": [
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Always"
+                    ],
+                    "prerequisite": "There are 2+ :intrigue: on the School.",
+                    "description": "This Character gains the first ability of the Soul Prison. This does not change the role name."
+                },
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Always"
+                    ],
+                    "prerequisite": "There are 2+ :intrigue: on the City.",
+                    "description": "This Character gains the first ability of the Misleader. This does not change the role name."
+                },
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Always"
+                    ],
+                    "prerequisite": "There are 2+ :intrigue: on the Shrine.",
+                    "description": "This Character gains the first ability of the Avatar. This does not change the role name."
+                },
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Mastermind Ability"
+                    ],
+                    "prerequisite": "One of the first three abilities of this role is active.",
+                    "description": "★ You may place a counter on the Ex Gauge space matching this Character's Role ID."
+                }
+            ]
+        },
+        {
+            "id": "dollMaker",
+            "name": "Doll Maker",
+            "max": 1,
+            "abilities": [
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Mastermind Ability"
+                    ],
+                    "prerequisite": "The Character is in the same Location as this Character.",
+                    "description": "★ Flip face-down one Character who is of the opposite sex from this Character's point of view and has 5 or more counters of any type on them."
+                }
+            ]
+        },
+        {
+            "id": "fanaticRD",
+            "name": "Fanatic (Reborn of the Darkness)",
+            "abilities": [
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "prerequisite": "There are 2+ Fanatics in the same Location as this Character, and the number of Fanatics is equal to or greater than the number of non-Fanatics.",
+                    "description": "Kill one Character who is not a Fanatic. This ability can be used only once per Board per Turn."
+                },
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Always"
+                    ],
+                    "prerequisite": "The current Day is [Days per Loop ÷ 2 (rounded up) + 1] or later.",
+                    "description": "This Character gains the ability \"Absolutely Ignore Goodwill\"."
+                },
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Mastermind Ability"
+                    ],
+                    "description": "★ Place 1 :intrigue: or 1 :paranoia: on a Person in the same Location as this Character. (Only once per Turn, across all Fanatics.)"
+                }
+            ]
+        },
+        {
+            "id": "hero",
+            "name": "Hero",
+            "abilities": [
+                {
+                    "type": "Script creation",
+                    "description": "There must be a Character whose role is Avatar."
+                },
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Loop End"
+                    ],
+                    "prerequisite": "The end of the first Loop.",
+                    "description": "Reveal this Character's role."
+                },
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Goodwill ablility step"
+                    ],
+                    "prerequisite": "This Character's role has been revealed at some point, and this Character has 3+ :goodwill:.",
+                    "description": "The Leader may declare use of this ability and nominate one Character in the same Location as this Character. If the nominated Character is the Avatar, the Mastermind is defeated immediately. If not, the Mastermind may place up to 3 :intrigue: in total on any targets. (Once per Loop)"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,317 @@
+{
+    "$schema": "https://tragedy-looper.github.io/plots.schema.json",
+    "plots": [
+        {
+            "id": "captureOfVessel",
+            "name": "Capture of the Vessel",
+            "roles": {
+                "soulPrison": 1,
+                "agentRD": 1,
+                "paralyzer": 1
+            },
+            "rules": [
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "prerequisite": "The Soul Prison and the Agent are on the same Board.",
+                    "description": "You may reveal any one Ex card."
+                },
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "prerequisite": "The Soul Prison and an Agent with 2+ :intrigue: are on diagonally opposite Boards.",
+                    "description": "You may reveal any one Ex card."
+                },
+                {
+                    "type": "Loss condition: Tragedy",
+                    "timing": [
+                        "Loop End"
+                    ],
+                    "prerequisite": "All 4 Ex cards are revealed."
+                }
+            ]
+        },
+        {
+            "id": "creepingBlade",
+            "name": "The Creeping Blade",
+            "roles": {
+                "soulPrison": 1,
+                "assassin": 1,
+                "brainRD": 1
+            },
+            "rules": [
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "description": "You may reveal any one Ex card. (Limit 1 per Turn)"
+                }
+            ]
+        },
+        {
+            "id": "endOfConfusion",
+            "name": "The End of Confusion",
+            "roles": {
+                "soulPrison": 1,
+                "darkBishop": 1,
+                "tempter": 1
+            },
+            "rules": [
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "description": "Only 1 Ex card can be revealed."
+                },
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "prerequisite": "An Incident occurred this Turn.",
+                    "description": "You may reveal any one Ex card."
+                },
+                {
+                    "type": "Loss condition: Tragedy",
+                    "timing": [
+                        "Loop End"
+                    ],
+                    "prerequisite": "All 4 Ex cards are revealed."
+                }
+            ]
+        },
+        {
+            "id": "collapseOfFourSeals",
+            "name": "Collapse of the Four Pillar Seals",
+            "roles": {
+                "avatar": 1,
+                "agentRD": 1,
+                "brainRD": 1
+            },
+            "rules": [
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "description": "You may reveal the Ex card matching the Board the Agent is on."
+                },
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "prerequisite": "The Board diagonally opposite the Board the Agent is on has 2+ :intrigue:.",
+                    "description": "You may reveal the Ex card of that Board."
+                },
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "description": "Only 1 Ex card can be revealed per Turn End step."
+                },
+                {
+                    "type": "Loss condition: Tragedy",
+                    "timing": [
+                        "Loop End"
+                    ],
+                    "prerequisite": "All 4 Ex cards are revealed."
+                }
+            ]
+        },
+        {
+            "id": "feastOfSlaughter",
+            "name": "Feast of Slaughter",
+            "roles": {
+                "avatar": 1,
+                "assassin": 1,
+                "tempter": 1
+            },
+            "rules": [
+                {
+                    "type": "Loss condition: Tragedy",
+                    "timing": [
+                        "Loop End"
+                    ],
+                    "prerequisite": "There are corpses of at least half of the Characters in the script."
+                },
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "description": "You may reveal any one Ex card. (Limit 1 per Turn)"
+                }
+            ]
+        },
+        {
+            "id": "cradleOfParasites",
+            "name": "Cradle of Parasites",
+            "roles": {
+                "avatar": 1,
+                "paralyzer": 1,
+                "darkBishop": 1
+            },
+            "rules": [
+                {
+                    "type": "Loss condition: Tragedy",
+                    "timing": [
+                        "Loop End"
+                    ],
+                    "prerequisite": "A face-down Character has 2+ :intrigue:."
+                },
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "description": "You may reveal the Ex card matching a Board that has 4 or more Characters. (Limit 1 per Turn)"
+                }
+            ]
+        },
+        {
+            "id": "bosomFriend",
+            "name": "Bosom Friend",
+            "roles": {
+                "bestFriend": 1
+            },
+            "rules": [
+                {
+                    "type": "Script creation",
+                    "description": "Uncertain roles: you may add at most one of Bomber, Carrier or Persona to the script, or none."
+                }
+            ]
+        },
+        {
+            "id": "chainsForRebel",
+            "name": "Chains for the Rebel",
+            "roles": {
+                "bestFriend": 1
+            },
+            "rules": [
+                {
+                    "type": "Script creation",
+                    "description": "Uncertain roles: you may add at most one of Misleader or Doll Maker to the script, or none."
+                },
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Loop Start"
+                    ],
+                    "description": "Choose 2 Characters (dead or alive) who had 4+ :goodwill: at the end of the previous Loop and flip them face-down. (If only 1 Character had 4+ :goodwill:, flip that one.)"
+                }
+            ]
+        },
+        {
+            "id": "nightForTwo",
+            "name": "Night for Two Alone",
+            "roles": {
+                "serialKillerRD": 1
+            },
+            "rules": [
+                {
+                    "type": "Script creation",
+                    "description": "Uncertain roles: you may add at most one of Best Friend or Persona to the script, or none."
+                }
+            ]
+        },
+        {
+            "id": "mindControl",
+            "name": "Mind Control",
+            "roles": {
+                "conspiracyTheoristRD": 1
+            },
+            "rules": [
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Always"
+                    ],
+                    "prerequisite": "A Person has 1 :intrigue: and 2+ :paranoia:, or 2+ :intrigue:.",
+                    "description": "That Person's role changes to Fanatic."
+                },
+                {
+                    "type": "Loss condition: Tragedy",
+                    "timing": [
+                        "Loop End"
+                    ],
+                    "prerequisite": "At least half of the living Characters (rounded up) are Fanatics."
+                }
+            ]
+        },
+        {
+            "id": "anythingDelivered",
+            "name": "We Deliver Anything",
+            "roles": {
+                "carrier": 1
+            },
+            "rules": [
+                {
+                    "type": "Script creation",
+                    "description": "Uncertain roles: you may add at most one of Bomber or Serial Killer to the script, or none."
+                }
+            ]
+        },
+        {
+            "id": "maskedPlay",
+            "name": "Masked Play",
+            "roles": {
+                "persona": 1
+            },
+            "rules": [
+                {
+                    "type": "Script creation",
+                    "description": "Uncertain roles: you may add at most one of Bomber or Misleader to the script, or none."
+                }
+            ]
+        },
+        {
+            "id": "houseOfWax",
+            "name": "House of Wax",
+            "roles": {
+                "dollMaker": 1
+            },
+            "rules": [
+                {
+                    "type": "Script creation",
+                    "description": "Uncertain roles: you may add at most one of Misleader, Carrier or Persona to the script, or none."
+                },
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Day Start"
+                    ],
+                    "description": "Place 1 :paranoia: on each face-down Character."
+                },
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "prerequisite": "A face-down Character has 5+ :paranoia:.",
+                    "description": "Kill that Character."
+                }
+            ]
+        },
+        {
+            "id": "heroicLegend",
+            "name": "Heroic Legend",
+            "roles": {
+                "hero": 1
+            },
+            "rules": [
+                {
+                    "type": "Script creation",
+                    "description": "Uncertain roles: you may add at most one of Bomber, Best Friend or Misleader to the script, or none."
+                }
+            ]
+        }
+    ]
+}

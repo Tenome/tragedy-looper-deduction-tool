@@ -1,0 +1,42 @@
+{
+    "$schema": "https://tragedy-looper.github.io/incidents.schema.json",
+    "incidents": [
+        {
+            "id": "missingPersonRD",
+            "name": "Missing Person (Reborn of the Darkness)",
+            "effect": [
+                {
+                    "description": "Move the Culprit to any Board. Then place 1 :intrigue: on the Board the Culprit is on."
+                }
+            ]
+        },
+        {
+            "id": "disseminationRD",
+            "name": "Dissemination",
+            "effect": [
+                {
+                    "description": "Remove 2 :goodwill: from one Character and place 2 :goodwill: on another Character."
+                }
+            ]
+        },
+        {
+            "id": "planChangeRD",
+            "name": "Change of Plans",
+            "effect": [
+                {
+                    "description": "Remove 2 :intrigue: from one Board or Character with 2+ :intrigue:, and place 1 :intrigue: on another Board or Character. (If there is no such target, the Incident occurs but nothing happens.)"
+                }
+            ]
+        },
+        {
+            "id": "pandemicRD",
+            "name": "Pandemic",
+            "effect": [
+                {
+                    "prerequisite": "The Culprit has 2+ :intrigue:.",
+                    "description": "Kill all Characters other than the Culprit who match the chosen group (Adults or Students) and are not on the Culprit's Board. When writing the script, choose either \"Adult\" or \"Student\" and note it next to the Incident name."
+                }
+            ]
+        }
+    ]
+}

@@ -12,11 +12,13 @@
             },
             "rules": [
                 {
-                    "type": "Loss condition: Tragedy",
+                    "type": "Mandatory",
                     "timing": [
-                        "Loop End"
+                        "Day End",
+                        "Last Day"
                     ],
-                    "prerequisite": "When the Loop ends—if the :keyPerson: is not in the initial starting location of the :subHeroine:, the :keyPerson: dies."
+                    "prerequisite": "The :keyPerson: is not in the initial starting location of the :subHeroine:.",
+                    "description": "The :keyPerson: dies."
                 },
                 {
                     "type": "Mandatory",
