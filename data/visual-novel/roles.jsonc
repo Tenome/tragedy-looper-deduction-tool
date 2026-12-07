@@ -33,7 +33,7 @@
                     "timing": [
                         "Day End"
                     ],
-                    "prerequisite": "The :creature: has at least 5 :intrigue:",
+                    "prerequisite": "The :creature: has at least 4 :intrigue:",
                     "description": "Kill the Protagonist."
                 }
             ]
@@ -48,7 +48,7 @@
                     "timing": [
                         "Card resolve"
                     ],
-                    "description": "Ignore all :intrigue: Counters placed on the Location where this Character is, as well as on any other Characters in the same Location."
+                    "description": "Ignore \"Forbid Intrigue\" Actions set on Characters in the same Location as this Character, as well as on the Location this Character is in."
                 },
                 {
                     "type": "Mandatory",
@@ -89,7 +89,7 @@
                     "timing": [
                         "Day End"
                     ],
-                    "prerequisite": "3+ :paranoia:, or 1+ :intrigue:",
+                    "prerequisite": "3+ :paranoia: and 1+ :intrigue:",
                     "description": "Kill the Protagonist."
                 },
                 {
