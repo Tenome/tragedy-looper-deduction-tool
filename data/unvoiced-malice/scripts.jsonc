@@ -1,0 +1,472 @@
+{
+  //"$schema": "https://tragedy-looper.github.io/scripts.schema.json",
+  // For dev purposes
+  "$schema": "../scripts.schema.json",
+  "scripts": [
+    {
+      "title": "An Ordinary Clergyman",
+      "creator": "东野K",
+      "difficultySets": [
+        {
+          "numberOfLoops": 4,
+          "difficulty": 1
+        },
+        {
+          "numberOfLoops": 3,
+          "difficulty": 2
+        }
+      ],
+      "catalogNumber": "UM-F-001",
+      "set": [
+        {
+          "name": "Unvoiced Malice",
+          "number": 1
+        }
+      ],
+      "tragedySet": "unvoicedMalice",
+      "daysPerLoop": 4,
+      "mainPlot": [
+        "placeProtect"
+      ],
+      "subPlots": [
+        "doorNotToBeOpened",
+        "childrenNotReturn"
+      ],
+      "cast": {
+        "teacher": "keyPerson",
+        "journalist": "cultist",
+        "boyStudent": "troublemakerUM",
+        "classRep": "agitatorUM",
+        "nurse": "piedPiperUM",
+        "officeWorker": "person",
+        "shrineMaiden": "person",
+        "henchman": "person"
+      },
+      "incidents": [
+        {
+          "day": 2,
+          "incident": "illegalDumping",
+          "culprit": "boyStudent"
+        },
+        {
+          "day": 3,
+          "incident": "serialMurder",
+          "culprit": "henchman"
+        },
+        {
+          "day": 4,
+          "incident": "pactWithDevil",
+          "culprit": "teacher"
+        }
+      ],
+      "story": "Who on earth started calling teachers \"saints\"? A teacher is, at heart, nothing more than a human being. Humans naturally get angry, naturally get tired, naturally make mistakes. It is only for the sake of those younger than themselves, those with a future ahead of them, that teachers put on the mask of \"teacher\" in line with their duty. There are simply few among the inexperienced children clever enough to notice.\n\nShe, too, was one of those ordinary people. But as with many teachers, because of the environment surrounding the profession, she too became a commonplace saint, devoted to her children.\n\nTo protect the children's school, she would not hesitate even to sell her soul to a devil. Yet the devil has betrayed her and is about to take the very children she truly wanted to protect. She must be saved before that happens. Without commonplace saints who strive to protect the next generation, this world has no future.",
+      "mastermindHints": "Use the Cultist and The Door That Must Not Be Opened to build up Intrigue counters at the School. Go for Illegal Dumping actively. If you start the Henchman at the School, the Culprits of all Incidents gather there, which makes the Agitator's ability easy to use. However, Goodwill counters become more likely to be placed on characters at the School, so watch out for the Troublemaker's Mandatory ability.\n\nOn day 1 of Loop 1, set Paranoia +1 on the Henchman and the Boy Student, and Intrigue +1 on the School. If the Protagonists stack Paranoia -1, do not hesitate to use the Agitator's ability. Either way, the Mastermind cannot afford to keep the Agitator's identity hidden.\n\nIf, as a result of using Mastermind abilities and so on, both the Paranoia +1 on the Boy Student and the Intrigue +1 on the School go through, trigger Illegal Dumping as it is, and keep the School at two Intrigue counters, for example by setting Forbid Paranoia on the Teacher.\n\nIf that looks difficult, either push Intrigue +2 onto the School using the Cultist, or aim to kill the Key Person with Serial Murder. If you are aiming for a win through the Children Who Never Return rule, you can exploit the fact that triggering Contract with the Devil while the School has an Intrigue counter always lets you place an Intrigue counter on the Boy or Girl. However, be aware that ignoring Action Cards raises the Extra Gauge, and that Goodwill abilities can reduce Paranoia counters.\n\nThe Pied Piper is very easy to hide, so the Mastermind has the advantage in the Final Guess. Even so, be careful that the Shrine Maiden's Goodwill ability and Serial Murder can narrow down the candidates for the Pied Piper.",
+      "description": "\"A Commonplace Saint\" is a script aimed at people playing UM for the first time. It has no difficult CS and the number of Roles to hide is kept small, so it is especially recommended not only for Protagonists new to UM but also for anyone acting as Mastermind in UM for the first time.\n\nIf even one of the Protagonists or the Mastermind is new to UM, be sure to allow Consultation. Then, once the Agitator's identity has been revealed, it is a good idea to have the Protagonists also keep an eye on the Agitator's Mandatory ability. That way the Mastermind can concentrate on the Troublemaker's Mandatory ability.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "Erason",
+      "creator": "km",
+      "difficultySets": [
+        {
+          "numberOfLoops": 4,
+          "difficulty": 2
+        },
+        {
+          "numberOfLoops": 3,
+          "difficulty": 3
+        }
+      ],
+      "catalogNumber": "UM-F-002",
+      "set": [
+        {
+          "name": "Unvoiced Malice",
+          "number": 2
+        }
+      ],
+      "tragedySet": "unvoicedMalice",
+      "daysPerLoop": 5,
+      "mainPlot": [
+        "erasedMemories"
+      ],
+      "subPlots": [
+        "quellTheMob",
+        "problemChildTorment"
+      ],
+      "cast": {
+        "policeOfficer": "keyPerson",
+        "officeWorker": "eraser",
+        "youngGirl": "friend",
+        "forensicSpecialist": "conspiracyTheorist",
+        "doctor": "troublemakerUM",
+        "classRep": "agitatorUM",
+        "boyStudent": "sniper",
+        "richStudent": "person",
+        "informer": "person"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "serialMurder",
+          "culprit": "officeWorker"
+        },
+        {
+          "day": 3,
+          "incident": "accusation",
+          "culprit": "richStudent"
+        },
+        {
+          "day": 5,
+          "incident": "serialMurder",
+          "culprit": "officeWorker"
+        }
+      ],
+      "story": "It is a baffling case. The coworkers who looked into a certain office worker's suspicious behavior have gone missing one after another. It has been several months since I took charge of this case, and I am close to catching the culprit's tail... Oh well, the opponent is just a humble office worker after all. If I do things the way I always do, I will be fine.\n\nCome to think of it, I have hardly been able to get home lately. My daughter's birthday is next month, so I had better wrap this case up soon. That's it: once this job is done, I will take a long vacation and give my family some attention. There was a hot spring inn my wife wanted to visit. A trip with just the family is not bad once in a while. I can already picture how happy they will be.\n\nAll right, you just wait, office worker. This is checkmate.",
+      "mastermindHints": "In Loop 1, aim to kill the Key Person with the day 1 Serial Murder. I recommend Paranoia +1 on the Office Worker, Forbid Goodwill on the Forensic Specialist, and, as the other move, Intrigue +2 on the Police Officer. If it succeeds, you can set up the CS of Beyond Oblivion. However, if the Protagonists set Goodwill +1 on the Office Worker, one option is to not use the Conspiracy Theorist's ability, use the plan for Loop 2 onward ahead of schedule, and switch to killing a Protagonist with the Eraser's ability.\n\nFrom Loop 2 on, aim to kill a Protagonist by ignoring the Action Cards set on the Office Worker. If you have room, before killing the Protagonist, place Paranoia counters on characters centered on the students to lure out a Protagonist Paranoia -1, and ignore that Paranoia -1 with the Agitator's ability; this lets you delay the identification of the Eraser. At timings where you can disguise the Office Worker as the Troublemaker or the Agitator, ignore Action Cards actively. Placing an Intrigue counter on a suitable character to make them look like the Avenger is also a good idea. Note, however, that if you have not killed a Protagonist by day 4, the Sniper's ability must be resolved by force during the Turn End Phase of the final day.\n\nIf the Extra Gauge is 1 or higher, you can also aim for a win through Those Who Quell the Rioters. Since you can also trigger Serial Murder on the final day, it is good to prepare this as insurance as well.\n\nThe Roles to hide for the Final Guess are around the Friend, the Conspiracy Theorist and the Sniper. If you place the Office Worker and the Boy Student in adjacent areas, you can hide the Sniper's existence. Killing the Friend requires a Protagonist Action Card, so keep killing the Friend as a last resort.",
+      "description": "\"Erason\" is the ideal script for understanding the characteristics of the Eraser. It is built so that the Protagonists will want to set Action Cards on the Eraser, and killing a Protagonist with the Eraser's ability is the core of the script.\n\nThe Sniper, a Role with powerful surprise-attack potential, also appears here together with Immortality. When hiding the Sniper, be careful that the Mastermind does not set too many Movement Cards on characters.\n\nStill, doesn't this detective plant a few too many death flags, all things considered? > Story",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "Broken glasses",
+      "creator": "コ-",
+      "difficultySets": [
+        {
+          "numberOfLoops": 4,
+          "difficulty": 3
+        },
+        {
+          "numberOfLoops": 3,
+          "difficulty": 4
+        }
+      ],
+      "catalogNumber": "UM-F-003",
+      "set": [
+        {
+          "name": "Unvoiced Malice",
+          "number": 3
+        }
+      ],
+      "tragedySet": "unvoicedMalice",
+      "daysPerLoop": 5,
+      "mainPlot": [
+        "countdownToDespair"
+      ],
+      "subPlots": [
+        "quellTheMob",
+        "doorNotToBeOpened"
+      ],
+      "cast": {
+        "classRep": "eraser",
+        "transferStudent": [
+          "cultist",
+          {
+            "enters on day": 3
+          }
+        ],
+        "ai": "agitatorUM",
+        "patient": "sniper",
+        "popIdol": "troublemakerUM",
+        "journalist": "person",
+        "blackCat": "person",
+        "mysteryBoy": "serialKiller"
+      },
+      "incidents": [
+        {
+          "day": 2,
+          "incident": "accusation",
+          "culprit": "classRep"
+        },
+        {
+          "day": 3,
+          "incident": "illegalDumping",
+          "culprit": "journalist"
+        },
+        {
+          "day": 4,
+          "incident": "pactWithDevil",
+          "culprit": "blackCat"
+        },
+        {
+          "day": 5,
+          "incident": "hospitalIncident",
+          "culprit": "transferStudent"
+        }
+      ],
+      "story": "She was very kind-hearted and adored by everyone. A single misaligned button gave rise to the next mistake, and in time brought great despair to the world around her. Even the electronic machine that had always guided her to the best answer whenever she lost her way in life could not stop this tragedy.\n\nIt all began with her lover being hospitalized. After touching the darkness of the world, his mind fell ill and he came to hate the world itself. Eventually he took up a gun, seeking revenge on that vague entity called society. To keep her lover from piling up any more sins, she resolved to destroy the world together with him.\n\nHer friends knew that her way was wrong. But they too had faintly realized that, like her, the world had to be set right. Her best friends, the girls, turned everything into an enemy and cooperated with her. The boy in her class also threw himself into a bloody war of blood for blood for her sake.\n\nWho could have shown her another way? Her true face can no longer be seen behind her broken glasses, and there is no longer any way to know the pain of her heart, shattered into pieces.",
+      "mastermindHints": "In Loop 1, place Intrigue counters on the School board and, combined with abilities that raise the Extra Gauge, aim for a win through the Countdown to Despair. However, it is better not to trigger the Accusation Incident yet. If the A.I.'s Goodwill ability is used, the Protagonists can lower the Extra Gauge, so if it looks like the A.I.'s Goodwill ability will be used, set Forbid Goodwill or keep plenty of Intrigue counters on the School.\n\nOn day 1, set Paranoia +1 on the Journalist, Intrigue +1 on the School, and a bluff card on the Hospital. The aim is to put two or more Intrigue counters on the School using your hand and Illegal Dumping, and to get the Extra Gauge raised by 1 through some ability. That lets you make the Protagonists chase the possibility of every defeat condition related to Rule Y. If you have room to place one more Intrigue counter on the Shrine too, the Black Cat can also make them chase the possibility of the Eraser.\n\nIn Loop 2, aim to kill a Protagonist with the Eraser. When the Protagonists try to stop the Accusation Incident they will always have to set an Action Card on the Class Rep, so use that. However, if the Protagonists set Goodwill +2 on the Class Rep in Loop 1, you may bring your plan forward and take this winning line in Loop 1.\n\nIn Loop 3, use the pressure of your moves so far to aim for a Protagonist kill through the Hospital Incident. But since there is no Conspiracy Theorist, the number of counters needed to meet the conditions is extremely severe.\n\nThe Protagonists basically cannot touch the Eraser, so if the Mastermind moves the Class Rep somewhere, the Sniper's existence can be hidden. The Final Guess therefore favors the Mastermind, but the road to get there is extremely harsh. Do not hesitate to use the other Mastermind abilities.",
+      "description": "\"Broken glasses\" is an introductory UM script focused on the tug of war over the Extra Gauge. Every Mastermind ability that ignores the Protagonists' Action Cards appears, so you can experience nearly every ability that interferes with the Extra Gauge.\n\nBe careful, though. If the Protagonists sink into the darkness of despair while closing in on the truth, the Mastermind is driven into a corner as well. When the Countdown to Despair is closing in on the Protagonists, it is closing in on the Mastermind too.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "At the End of Despair",
+      "creator": "km",
+      "difficultySets": [
+        {
+          "numberOfLoops": 4,
+          "difficulty": 4
+        },
+        {
+          "numberOfLoops": 3,
+          "difficulty": 5
+        }
+      ],
+      "catalogNumber": "UM-F-004",
+      "set": [
+        {
+          "name": "Unvoiced Malice",
+          "number": 4
+        }
+      ],
+      "tragedySet": "unvoicedMalice",
+      "daysPerLoop": 6,
+      "mainPlot": [
+        "oathOfTheAvenger"
+      ],
+      "subPlots": [
+        "signalOfMassHypnos",
+        "doorNotToBeOpened"
+      ],
+      "cast": {
+        "boyStudent": "avenger",
+        "informer": "friend",
+        "shrineMaiden": "agitatorUM",
+        "richStudent": "troublemakerUM",
+        "officeWorker": "person",
+        "journalist": "person",
+        "transferStudent": [
+          "person",
+          {
+            "enters on day": 4
+          }
+        ],
+        "scientist": "person",
+        "henchman": "person"
+      },
+      "incidents": [
+        {
+          "day": 3,
+          "incident": "suicide",
+          "culprit": "boyStudent"
+        },
+        {
+          "day": 4,
+          "incident": "pactWithDevil",
+          "culprit": "scientist"
+        },
+        {
+          "day": 5,
+          "incident": "serialMurder",
+          "culprit": "officeWorker"
+        },
+        {
+          "day": 6,
+          "incident": "copycatCrime",
+          "culprit": "henchman"
+        }
+      ],
+      "story": "Ha... hahaha... That's enough... I'm tired...\nThere is nothing good about living in a world like this.\nI'm out of here, damn it...!\n\nHuh? What are you lot...\nYou can't possibly be idiots playing the righteous hero, thinking of stopping my suicide?\nThen why the hell did you only show up now!\nDon't screw with me! You did nothing while I was suffering, and now you want to act like good people!\n\nYou just have to get in my way, huh...\nDamn it, why does everything always get in my way like this!\nFine then. I'll take you all to hell with me!",
+      "mastermindHints": "In Loop 1, use the Agitator to aim to make the Boy Student commit suicide. Place Paranoia counters centered on the Boy Student while moving the Shrine Maiden to the School. If the Protagonists set Paranoia -1 on the Boy Student by day 3, do not hesitate to use the Agitator's ability. Also, after successfully having the Boy Student commit suicide, trigger one of the later Incidents to increase the Avenger candidates, and advance the disguise as Those Who Quell the Rioters or Children Who Never Return. For that reason, when in doubt, place Paranoia counters on the Scientist and put the Henchman at the School.\n\nFrom Loop 2 on, the Protagonists should act to stop the Boy Student's suicide. Judging by how the Protagonists are acting, choose whether to place Paranoia counters or Intrigue counters on the Boy Student, and aim to win through one of two options: an Incident occurring or a Protagonist being killed. If the suicide is prevented you will keep placing Intrigue counters on the Boy Student, but keep in mind that Extra Gauge increases from The Door That Must Not Be Opened and the Agitator's ability also help with killing a Protagonist.\n\nTreat killing the Friend as a last resort. If the two options above look certain to be blocked, aim for the kill through Serial Murder, Copycat Killer, or the Avenger from Intrigue +2.\n\nEven if all Roles are revealed, as long as Rule X is not confirmed you can disguise Persons as Role holders. If you can hide the Signal of Mass Hypnosis, behave as if a Pied Piper exists; if you can hide The Door That Must Not Be Opened, behave as if a Conspiracy Theorist or another Friend exists. Keep an eye on the number of Goodwill counters on the Informer.",
+      "description": "\"At the End of Despair\" is a script built around a PP that presses the Protagonists with two kinds of defeat conditions: the Avenger's Incident occurring and a Protagonist being killed. Besides managing the Mandatory abilities of the Troublemaker and the Agitator, the Mastermind is also asked to pull off the Boy Student's PP and the CS of disguising Person characters as Role holders. Enjoy the psychological battle between the Mastermind and the Protagonists.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "Children Dancing in the Dark",
+      "creator": "びやあき",
+      "difficultySets": [
+        {
+          "numberOfLoops": 4,
+          "difficulty": 4
+        },
+        {
+          "numberOfLoops": 3,
+          "difficulty": 5
+        }
+      ],
+      "catalogNumber": "UM-F-005",
+      "set": [
+        {
+          "name": "Unvoiced Malice",
+          "number": 5
+        }
+      ],
+      "tragedySet": "unvoicedMalice",
+      "daysPerLoop": 4,
+      "mainPlot": [
+        "beyondOblivion"
+      ],
+      "subPlots": [
+        "isolatedInstitutionPsychoUM",
+        "problemChildTorment"
+      ],
+      "cast": {
+        "boyStudent": "avenger",
+        "alien": "serialKiller",
+        "patient": "therapist",
+        "nurse": "therapist",
+        "girlStudent": "paranoiacUM",
+        "policeOfficer": "conspiracyTheorist",
+        "henchman": "troublemakerUM",
+        "richStudent": "friend"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "suicide",
+          "culprit": "henchman"
+        },
+        {
+          "day": 3,
+          "incident": "cryOfResentment",
+          "culprit": "richStudent"
+        },
+        {
+          "day": 4,
+          "incident": "accusation",
+          "culprit": "girlStudent"
+        }
+      ],
+      "story": "A madman's whispers rob boys and girls of their sanity and turn them into avengers.\n\nThe madman whispers: \"Your father, your mother fell ill because of that girl's father.\"\n\nThe children dancing in the dark at school were not abducted.\n\nThey were egged on, and chose of their own will to vanish into the darkness.\n\nCan you save her before their blades reach her?",
+      "mastermindHints": "In Loop 1, cause the Suicide and win by killing the Friend on the final day. Doing so keeps the role of the Henchman who committed suicide unknown, and you can hide the breakdown of the rules. Place the Henchman in the City at the start so that the Conspiracy Theorist's ability can place a Paranoia counter. On Day 1 I recommend Paranoia +1 on the Rich Man's Daughter and the Henchman, and Forbid Goodwill on the Boy Student. At a suitable moment, place 2 Intrigue counters on the Rich Man's Daughter. Cry of Resentment is very useful for reliably killing the Friend on the final day. To prepare for what comes later, end the loop with the Extra Gauge at 2 or less.\n\nFrom Loop 2 onward the Extra Gauge starts at 1 because of Isolated Institution Psycho, so you can hide the Troublemaker without even making it commit suicide. The Protagonists will probably set Forbid Intrigue on the Rich Man's Daughter, so spread Intrigue among the boys and girls, centered on the Boy Student. If the Protagonists are wary of Children Who Do Not Return, they may trigger Cry of Resentment themselves. In that case you can raise the Extra Gauge with Cry of Resentment and Accusation, increase the Avenger candidates, and then kill a Protagonist. However, if you do so, be careful about the Troublemaker's Mandatory ability again in the next loop.\n\nFrom Loop 3 onward the rules and role breakdown will have been narrowed down considerably, so on top of your previous PP, also work on keeping up your CS.\n\nThe role to hide for the Final Guess is the second Therapist. Of course, if you have managed to hide the Henchman's role until the late game, keep aiming for the Suicide and for concealing the rules and roles. However, the Protagonists will try to deduce the rules and breakdown from various angles starting from the Mandatory abilities. Be careful.",
+      "description": "\"Children Dancing in the Dark\" is a script that aims to conceal the rules by hiding the Troublemaker, a role that is easy to expose, with Suicide and Isolated Institution Psycho. There are no Persons, every character holds a role, and almost every role has some Mandatory ability, so the Protagonists get to experience the chain of deductions that is the real appeal of UM in the middle of the game.\n\nOn the other hand, it is very important for the Protagonists to keep track of which roles each character has been confirmed NOT to have. Whether or not consultation is allowed, it is a good idea for the Protagonists to divide up who sorts out which role.\n\nFor the Mastermind too, because of the Therapists in particular, this script requires more care in handling Mandatory abilities than earlier scripts. Check the Closed Sheet (an \"!\" mark is written for any Mandatory ability that needs attention in a given phase), and play carefully even if it takes time until you get used to it.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "A Perfect Day for Sightseeing",
+      "creator": "びやあき",
+      "difficultySets": [
+        {
+          "numberOfLoops": 5,
+          "difficulty": 6
+        },
+        {
+          "numberOfLoops": 4,
+          "difficulty": 7
+        }
+      ],
+      "catalogNumber": "UM-F-006",
+      "set": [
+        {
+          "name": "Unvoiced Malice",
+          "number": 6
+        }
+      ],
+      "tragedySet": "unvoicedMalice",
+      "daysPerLoop": 5,
+      "mainPlot": [
+        "erasedMemories"
+      ],
+      "subPlots": [
+        "quellTheMob",
+        "isolatedInstitutionPsychoUM"
+      ],
+      "cast": {
+        "nurse": "keyPerson",
+        "patient": "eraser",
+        "boss": [
+          "sniper",
+          {
+            "Turf": "Shrine"
+          }
+        ],
+        "henchman": "agitatorUM",
+        "shrineMaiden": "conspiracyTheorist",
+        "informer": "paranoiacUM",
+        "alien": "therapist",
+        "blackCat": "person"
+      },
+      "incidents": [
+        {
+          "day": 1,
+          "incident": "pactWithDevil",
+          "culprit": "henchman"
+        },
+        {
+          "day": 2,
+          "incident": "illegalDumping",
+          "culprit": "patient"
+        },
+        {
+          "day": 3,
+          "incident": "cryOfResentment",
+          "culprit": "informer"
+        },
+        {
+          "day": 5,
+          "incident": "ushiNoKokuMairi",
+          "culprit": "shrineMaiden"
+        }
+      ],
+      "story": "A woman who had been a researcher at an organization was suspected of industrial espionage, and her memory was erased.\n\nGiven a false everyday life as a nurse, she spends her days with an inexplicable unease in her heart. The organization keeps her under surveillance and lets her roam free in order to make the fullest use of her as a spy.\n\nShe took a long weekend to enjoy some sightseeing and let her hair down, but a crosshair was always fixed on her. If anything ever happened to bring back her memory, the organization would erase her at once.\n\nThere is no time left.",
+      "mastermindHints": "In the opening, on Day 1 set Intrigue +1 on boys and girls, and use Pact with the Devil to lead the Protagonist Leader to hesitate over which target to remove an Intrigue counter from. Make the Patient, who is the Eraser, ignore only Paranoia -1 and Forbid Intrigue, to delay the Protagonists from pinning down the breakdown. The Nurse is very troublesome because she nullifies Forbid Goodwill, so move her to deal with it.\n\nIn Loop 1, place 2 Intrigue counters on the City and aim either to kill the Key Person or to kill a Protagonist with Ushi no Koku Mairi. On Day 1, set Paranoia +1 on the Patient and the Alien and Intrigue +1 on the Shrine Maiden, then see how the Protagonists react to whether Pact with the Devil can place a second Intrigue counter on the Shrine. If an Intrigue counter can be placed on the Shrine, keep going for Ushi no Koku Mairi while watching the number of Goodwill counters on the Shrine Maiden; if not, shift toward killing the Key Person. When killing the Key Person, placing 2 Intrigue counters lets you also make Beyond Oblivion a CS. Further, by hinting at Children Who Do Not Return, lay groundwork for Loop 2 onward.\n\nFrom Loop 2 onward, the main aim is to kill a Protagonist with the Eraser's ability. Start the Henchman in the Hospital, move the Nurse to cause Illegal Dumping, and when the Protagonists set an action card on the Patient, ignore it with the Eraser's ability. Combined with the additional rule of Isolated Institution Psycho, the Extra Gauge should then reach 2, so set Intrigue +2 on a character who is an Avenger candidate and kill a Protagonist right away.\n\nFor the Final Guess, the Sniper and the Therapist are very easy to hide. In addition, have the Conspiracy Theorist use her ability in an area with as many characters as possible, and delay the Protagonists' identification of the breakdown as much as you can.",
+      "description": "\"Perfect Day for Sightseeing ~ sight seeing ~\" is a high-difficulty script with excellent concealment of the rules through CS. Its character placement and incident setup make the Protagonists want to set action cards on the Patient, who is the Eraser; the rule breakdown seems identifiable yet stays hard to pin down; and the misdirection makes the PP look rock-solid at first glance. A script built with thorough knowledge of the UM set and even the Protagonists' psychology in mind: it can only be called brilliant.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    },
+    {
+      "title": "To the Strong",
+      "creator": "ぶ-太郎&东野K",
+      "difficultySets": [
+        {
+          "numberOfLoops": 5,
+          "difficulty": 6
+        },
+        {
+          "numberOfLoops": 4,
+          "difficulty": 8
+        }
+      ],
+      "catalogNumber": "UM-F-007",
+      "set": [
+        {
+          "name": "Unvoiced Malice",
+          "number": 7
+        }
+      ],
+      "tragedySet": "unvoicedMalice",
+      "daysPerLoop": 6,
+      "mainPlot": [
+        "placeProtect"
+      ],
+      "subPlots": [
+        "doorNotToBeOpened",
+        "childrenNotReturn"
+      ],
+      "cast": {
+        "richStudent": "keyPerson",
+        "policeOfficer": "cultist",
+        "nurse": "troublemakerUM",
+        "boyStudent": "agitatorUM",
+        "forensicSpecialist": "piedPiperUM",
+        "informer": "person",
+        "popIdol": "person",
+        "alien": "person",
+        "mysteryBoy": "conspiracyTheorist"
+      },
+      "incidents": [
+        {
+          "day": 2,
+          "incident": "increasingUnease",
+          "culprit": "boyStudent"
+        },
+        {
+          "day": 3,
+          "incident": "copycatCrime",
+          "culprit": "informer"
+        },
+        {
+          "day": 5,
+          "incident": "cryOfResentment",
+          "culprit": "alien"
+        },
+        {
+          "day": 6,
+          "incident": "serialMurder",
+          "culprit": "popIdol"
+        }
+      ],
+      "story": "For a long time, \"I\" have watched over the beginning of this tragedy world. Many of those who took their \"first step\" into the tragedy world looked somewhat anxious, but they were sometimes surprised, sometimes troubled, and in the end full of excitement and joy, and, immature though they still were, they shone.\n\nSome of them grew so remarkably that they no longer needed to meet \"me\" directly, and many took the \"first step\" as just a waypoint and flew straight out into the wide tragedy world. Of course, that was also a great joy to \"me\".\n\nNow, \"I\" face them anew. They have made a wonderful leap since their \"first step\", travelled a wider world, gained many companions, and acquired a confidence backed by countless experiences and knowledge. \"I\" stand against these strong ones with the same name as before, but on a stage that is different from before. \"I\" am savoring this joy, this emotion, right now.\n\nStrong ones!! This script is a word of congratulation from \"me\" to you, the strong. \"I\" ask one thing of you: just as you once experienced it yourselves, show the \"first step\" to the many more who are about to set foot in the tragedy world.\n\n\"I\" am always there. \"I\" watch over how the strong of today guide the strong of tomorrow.",
+      "mastermindHints": "Many elements have been built in to raise the difficulty. There is not enough space to list them all, but some are given below. Use them as a reference for your play as Mastermind and stage the tragedy as you wish. Of course, none of these elements are absolute, depending on the Goodwill abilities the Protagonists use, so be careful.\n\nIf you cause Cry of Resentment and set Intrigue +2 on the School on the final day, you are guaranteed to win. In that case the Extra Gauge is at least 1, so from the Protagonists' side it cannot be told apart from Countdown to Despair. The same can be done with Copycat. The Rich Man's Daughter, whom the Alien would probably target as an Eraser candidate, is the Key Person. The culprit of Increasing Unease is the Agitator. The Conspiracy Theorist and the culprit of Increasing Unease start in the same area. The Intrigue counters generated by Increasing Unease can be placed on the culprit of Copycat as well as on children. Other incidents can be chained off Increasing Unease. This makes a CS of Oath of the Avenger possible. If someone dies in the Serial Murder, the Protagonists cannot fully rule out the existence of a Sniper. The Forensic Specialist has no chance of learning the role of a corpse produced by the Serial Murder. If you set a card on the School, the Protagonists are forced to stack Forbid Intrigue there. The Agitator does not have a once-per-loop-limited Goodwill ability. The number of Goodwill counters needed to use the Cultist's Goodwill ability is large. The Nurse, who can be a CS for the Cultist, does not refuse Goodwill abilities.\n\nAs an aside, the first sample script in this book has A Place to Protect, which also appears in FS, as its Main Plot, so its difficulty is very low. The rules chosen must surely be easy.",
+      "description": "\"To the Strong\" is an extremely difficult script. It features every kind of CS that exploits the amount of information, strong PP from Increasing Unease, reading each other's Intrigue, and maneuvering that makes full use of Goodwill abilities. But the high difficulty is not limited to the Protagonists. The Mastermind too must always read one move ahead on the state of the Goodwill and Paranoia counters and think about how to stage the tragedy. Take it on with resolve.",
+      "translator": "Claude (OCR and machine translation, unreviewed)"
+    }
+  ]
+}

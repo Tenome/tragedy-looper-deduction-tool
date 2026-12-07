@@ -1,0 +1,184 @@
+{
+    "$schema": "https://tragedy-looper.github.io/plots.schema.json",
+    // For dev purposes
+    //"$schema": "../plots.schema.json",
+    "plots": [
+        {
+            "id": "erasedMemories",
+            "name": "Erased Memories",
+            "roles": {
+                "keyPerson": 1,
+                "eraser": 1
+            },
+            "rules": [
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Card resolve"
+                    ],
+                    "description": "Forbid Goodwill set on the Key Person is nullified."
+                },
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Day End",
+                        "Last Day"
+                    ],
+                    "prerequisite": "The Turn End step of the final day, and the Key Person has 2 or fewer :goodwill:.",
+                    "description": "You may kill the Key Person."
+                }
+            ]
+        },
+        {
+            "id": "countdownToDespair",
+            "name": "Countdown to Despair",
+            "roles": {
+                "eraser": 1,
+                "cultist": 1,
+                "agitatorUM": 1
+            },
+            "rules": [
+                {
+                    "type": "Loss condition: Tragedy",
+                    "timing": [
+                        "Loop End"
+                    ],
+                    "prerequisite": "The Eraser's initial area has (3 - X) or more :intrigue:. X is the current value of the Extra Gauge. (If the Extra Gauge is 3 or more, the Protagonists always lose.)"
+                }
+            ]
+        },
+        {
+            "id": "beyondOblivion",
+            "name": "Beyond Oblivion",
+            "roles": {
+                "avenger": 1,
+                "therapist": 1,
+                "serialKiller": 1
+            },
+            "rules": [
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Always"
+                    ],
+                    "prerequisite": "An adult whose original role is Person has 2 or more :intrigue:.",
+                    "description": "That character gains the additional ability written on the Key Person role."
+                }
+            ]
+        },
+        {
+            "id": "oathOfTheAvenger",
+            "name": "Oath of the Avenger",
+            "roles": {
+                "avenger": 1,
+                "friend": 1
+            },
+            "rules": [
+                {
+                    "type": "Loss condition: Tragedy",
+                    "timing": [
+                        "Loop End"
+                    ],
+                    "prerequisite": "An Incident whose Culprit is the Avenger occurred during this loop."
+                }
+            ]
+        },
+        {
+            "id": "problemChildTorment",
+            "name": "A Problem Child's Torment",
+            "roles": {
+                "friend": 1,
+                "troublemakerUM": 1,
+                "conspiracyTheorist": 1
+            },
+            "rules": []
+        },
+        {
+            "id": "doorNotToBeOpened",
+            "name": "The Door That Must Not Be Opened",
+            "roles": {
+                "troublemakerUM": 1
+            },
+            "rules": [
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Card resolve"
+                    ],
+                    "description": "You may ignore Forbid Intrigue set on characters in the same area as a living Troublemaker, and on the board where a living Troublemaker is.",
+                    "timesPerLoop": 1
+                }
+            ]
+        },
+        {
+            "id": "isolatedInstitutionPsychoUM",
+            "name": "Isolated Institution Psycho (Unvoiced Malice)",
+            "roles": {
+                "therapist": 1,
+                "conspiracyTheorist": 1,
+                "paranoiacUM": 1
+            },
+            "rules": [
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Loop Start"
+                    ],
+                    "prerequisite": "The Extra Gauge was 2 or less at the end of the previous loop.",
+                    "description": "Increase the Extra Gauge by 1."
+                }
+            ]
+        },
+        {
+            "id": "signalOfMassHypnos",
+            "name": "Signal of Mass Hypnos",
+            "roles": {
+                "agitatorUM": 1
+            },
+            "rules": [
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Loop Start"
+                    ],
+                    "prerequisite": "2 or more :intrigue: were on the City at the end of the previous loop.",
+                    "description": "You may increase the Extra Gauge by 1."
+                }
+            ]
+        },
+        {
+            "id": "quellTheMob",
+            "name": "The One Who Quells the Mob",
+            "roles": {
+                "agitatorUM": 1,
+                "sniper": 1
+            },
+            "rules": [
+                {
+                    "type": "Loss condition: Tragedy",
+                    "timing": [
+                        "Loop End"
+                    ],
+                    "prerequisite": "The Extra Gauge is 1 or more and there are 4 or more living characters in the Agitator's initial area."
+                }
+            ]
+        },
+        {
+            "id": "childrenNotReturn",
+            "name": "The Children Who Do Not Return",
+            "roles": {
+                "agitatorUM": 1,
+                "piedPiperUM": 1
+            },
+            "rules": [
+                {
+                    "type": "Loss condition: Tragedy",
+                    "timing": [
+                        "Loop End"
+                    ],
+                    "prerequisite": "The Extra Gauge is 1 or less, and 3 or more Boy or Girl cards (characters or corpses) each have 1 or more :intrigue: and 1 or more :paranoia:."
+                }
+            ]
+        }
+    ]
+}

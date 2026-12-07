@@ -1,0 +1,56 @@
+{
+    "$schema": "https://tragedy-looper.github.io/tragedys.schema.json",
+    // For dev purposes
+    //"$schema": "../tragedys.schema.json",
+    "tragedys": [
+        {
+            "id": "unvoicedMalice",
+            "name": "Unvoiced Malice",
+            "mainPlots": [
+                "erasedMemories",
+                "countdownToDespair",
+                "placeProtect",
+                "beyondOblivion",
+                "oathOfTheAvenger"
+            ],
+            "subPlots": [
+                "problemChildTorment",
+                "hiddenFreak",
+                "doorNotToBeOpened",
+                "isolatedInstitutionPsychoUM",
+                "signalOfMassHypnos",
+                "quellTheMob",
+                "childrenNotReturn"
+            ],
+            "numberOfMainPlots": 1,
+            "numberOfSubPlots": 2,
+            "extraRules": [
+                {
+                    "name": "Extra Gauge: Despair",
+                    "description": "The Extra Gauge shows how much despair the Protagonists feel at having their actions blocked. It mainly increases when a Protagonist's Action Card is ignored during the Action Resolution Phase, and returns to 0 at the start of each loop. The higher it is, the better for the Mastermind. When a Protagonist's Action Card is ignored by a Mastermind ability or Incident effect, the Extra Gauge increases by 1 immediately. If a Mastermind's Action Card is ignored, the Extra Gauge does not change. Cards with \"Goodwill\" in their name that overlap a Forbid Goodwill, cards with \"Paranoia\" in their name that overlap a Forbid Paranoia, and two or more Forbid Intrigue set together do not change the Extra Gauge by themselves; but if those cards become the target of a Mastermind ability, the Extra Gauge increases. The Mastermind is not obliged to disclose details, but the increase of the Extra Gauge tells the Protagonists that an ability was used."
+                },
+                {
+                    "name": "Action Resolution Phase order",
+                    "description": "The Action Resolution Phase proceeds in this order; an Extra Gauge increase happens at the same time as the Action Card is ignored: 1. Resolve the effect of the Incident \"Cry of Resentment\". 2. Mandatory abilities targeting Movement cards. 3. Optional abilities targeting Movement cards. 4. Resolve Movement cards. 5. Mandatory abilities targeting non-Movement cards. 6. Optional abilities targeting non-Movement cards. 7. Resolve non-Movement cards. A card that is already ignored for any reason loses its effect and cannot be the target of another ability that ignores cards."
+                },
+                {
+                    "name": "Action Cards that cannot be ignored",
+                    "description": "No ability that ignores an Action Card can target a card that is already confirmed to be ignored by another ability or Incident effect. As a result, ignoring a single Action Card can never raise the Extra Gauge by 2 or more. Specifically, the following cards cannot be chosen as the target of a Mastermind ability: 1. The card declared with \"Cry of Resentment\". 2. A card ignored by any other ability."
+                }
+            ],
+            "incidents": [
+                "serialMurder",
+                "increasingUnease",
+                "suicide",
+                "illegalDumping",
+                "hospitalIncident",
+                "ushiNoKokuMairi",
+                "cryOfResentment",
+                "executionerUM",
+                "pactWithDevil",
+                "accusation",
+                "copycatCrime"
+            ]
+        }
+    ]
+}

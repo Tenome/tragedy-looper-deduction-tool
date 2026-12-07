@@ -1,0 +1,87 @@
+{
+    "$schema": "https://tragedy-looper.github.io/incidents.schema.json",
+    // For dev purposes
+    //"$schema": "../incidents.schema.json",
+    "incidents": [
+        {
+            "id": "illegalDumping",
+            "name": "Illegal Dumping",
+            "effect": [
+                {
+                    "description": "Place 1 :intrigue: on any one board."
+                }
+            ]
+        },
+        {
+            "id": "ushiNoKokuMairi",
+            "name": "Hour of the Ox Pilgrimage",
+            "effect": [
+                {
+                    "prerequisite": "The Shrine has 2 or more :intrigue:.",
+                    "description": "The Culprit and the Protagonists die."
+                }
+            ]
+        },
+        {
+            "id": "cryOfResentment",
+            "name": "Cry of Resentment",
+            "effect": [
+                {
+                    "description": "Check whether this Incident occurs treating the Culprit's Paranoia Limit as 1 higher."
+                },
+                {
+                    "description": "You may choose one of Forbid Goodwill, Intrigue +2 or Diagonal Movement in your hand and remove it. The removed card cannot be used on any later turn this loop."
+                },
+                {
+                    "prerequisite": "You removed a card.",
+                    "description": "During the next day's Action Resolution Phase, declare one of the set Action Cards and ignore it. This resolves at the very start of the Action Resolution Phase (if a Protagonist's Action Card is ignored, the Extra Gauge increases)."
+                }
+            ]
+        },
+        {
+            "id": "executionerUM",
+            "name": "The Executioner (Unvoiced Malice)",
+            "effect": [
+                {
+                    "description": "Check whether this Incident occurs treating the Culprit's Paranoia Limit as 1 lower."
+                },
+                {
+                    "description": "The Leader chooses one character. That character dies."
+                }
+            ]
+        },
+        {
+            "id": "pactWithDevil",
+            "name": "Pact with the Devil",
+            "effect": [
+                {
+                    "description": "Check whether this Incident occurs treating the Culprit's Paranoia Limit as 1 lower."
+                },
+                {
+                    "description": "The Leader chooses any one card or board and removes 2 :intrigue: from it. Then the Mastermind chooses any other card or board (not the one the Leader chose) and places 1 :intrigue: on it."
+                }
+            ]
+        },
+        {
+            "id": "accusation",
+            "name": "Accusation",
+            "effect": [
+                {
+                    "description": "Learn the Culprit's role and increase the Extra Gauge by 1."
+                }
+            ]
+        },
+        {
+            "id": "copycatCrime",
+            "name": "Copycat Crime",
+            "effect": [
+                {
+                    "description": "When checking whether this Incident occurs, count :intrigue: instead of :paranoia:."
+                },
+                {
+                    "description": "Declare one Incident written on the Open Sheet other than Copycat Crime and resolve its effect. If that effect calls for a decision by the Leader, the Leader makes it as usual."
+                }
+            ]
+        }
+    ]
+}

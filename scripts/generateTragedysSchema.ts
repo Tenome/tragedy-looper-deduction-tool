@@ -485,22 +485,22 @@ function generatePlotsSchema({ roleNames }: Names) {
                         "roles": {
                             "type": "object",
                             "additionalProperties": false,
-                            "properties": {
-                                ...Object.fromEntries(Array.from(roleNames).flatMap(r1 => Array.from(roleNames).map(r2 => r1 != r2 ? `${r1}|${r2}` : r1)).map((role) => [role,
-                                    {
-                                        "oneOf": [
-                                            { "type": "number" },
-                                            {
-                                                "type": "array",
-                                                "items": [
-                                                    { type: 'number' },
-                                                    { type: 'number' },
-                                                ],
-                                                "minItems": 2,
-                                                "maxItems": 2,
-                                            }
-                                        ]
-                                    }] as const)),
+                            // every role id, optionally combined with a second one ("agent|invader"); a pattern keeps the schema small
+                            "patternProperties": {
+                                [`^(${Array.from(roleNames).join('|')})(\\|(${Array.from(roleNames).join('|')}))?$`]: {
+                                    "oneOf": [
+                                        { "type": "number" },
+                                        {
+                                            "type": "array",
+                                            "items": [
+                                                { type: 'number' },
+                                                { type: 'number' },
+                                            ],
+                                            "minItems": 2,
+                                            "maxItems": 2,
+                                        }
+                                    ]
+                                }
                             }
                         },
                         ...scriptSpecified,

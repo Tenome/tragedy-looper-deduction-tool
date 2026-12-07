@@ -208,6 +208,9 @@ export function rowToScript(row: Row): Generated {
   }
   script.tragedySet = tragedyId;
   const tragedy = lookups.tragedys[tragedyId];
+  // Unvoiced Malice re-uses many names with its own rules ("Agitator", "Troublemaker", ...): its versions have a "UM" id suffix
+  const um = <T extends string | undefined>(id: T, lookup: Record<string, unknown>): T =>
+    (tragedyId === 'unvoicedMalice' && id && `${id}UM` in lookup ? `${id}UM` : id) as T;
   if (row.daysPerLoop) script.daysPerLoop = Number(row.daysPerLoop);
   else err('daysPerLoop is empty');
 
@@ -220,7 +223,7 @@ export function rowToScript(row: Row): Generated {
         err(`cannot read plot "${cell}"`);
         return undefined;
       }
-      const id = maps.plots.get(norm(parsed[0]));
+      const id = um(maps.plots.get(norm(parsed[0])), lookups.plots);
       if (!id) {
         err(`unknown plot "${parsed[0]}"`);
         return undefined;
@@ -237,7 +240,7 @@ export function rowToScript(row: Row): Generated {
       );
       return [id, options];
     }
-    const id = maps.plots.get(norm(cell));
+    const id = um(maps.plots.get(norm(cell)), lookups.plots);
     if (!id) err(`unknown plot "${cell}"`);
     return id;
   };
@@ -307,6 +310,7 @@ export function rowToScript(row: Row): Generated {
       }
     }
     if (!roleId) continue;
+    roleId = um(roleId, lookups.roles);
     if (roleId === 'marionette' && /horizon|ahr/i.test(String(tragedyId))) roleId = 'marionetteAHR';
     if (roleId === 'gossiper' && /horizon|ahr/i.test(String(tragedyId))) roleId = 'gossip';
     if (/haunted/i.test(String(tragedyId))) {
@@ -345,11 +349,11 @@ export function rowToScript(row: Row): Generated {
     let incident: string | string[] | undefined;
     if (incCell.startsWith('[')) {
       const parsed = parsePythonish(incCell) as string[] | undefined;
-      const ids = Array.isArray(parsed) ? parsed.map((x) => maps.incidents.get(norm(x))) : [];
+      const ids = Array.isArray(parsed) ? parsed.map((x) => um(maps.incidents.get(norm(x)), lookups.incidents)) : [];
       if (ids.length === 0 || ids.some((x) => !x)) err(`Incident ${n}: cannot read ${incCell}`);
       else incident = ids as string[];
     } else {
-      incident = maps.incidents.get(norm(incCell));
+      incident = um(maps.incidents.get(norm(incCell)), lookups.incidents);
       if (!incident) err(`Incident ${n}: unknown incident "${incCell}"`);
     }
     if (!incident) continue;

@@ -1,0 +1,159 @@
+{
+    "$schema": "https://tragedy-looper.github.io/roles.schema.json",
+    // For dev purposes
+    //"$schema": "../roles.schema.json",
+    "roles": [
+        {
+            "id": "eraser",
+            "name": "Eraser",
+            "goodwillRefusel": "Optional",
+            "tags": [
+                "immortal"
+            ],
+            "abilities": [
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Card resolve"
+                    ],
+                    "description": "You may ignore Action Cards the Protagonists set on this character."
+                },
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "prerequisite": "This character has ignored an Action Card set by the Protagonists during this loop.",
+                    "description": "You may kill the Protagonists."
+                }
+            ]
+        },
+        {
+            "id": "avenger",
+            "name": "Avenger",
+            "goodwillRefusel": "Optional",
+            "abilities": [
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "prerequisite": "A character with 2 or more :intrigue: is in the same area as this character.",
+                    "description": "You may kill that character."
+                },
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Day End"
+                    ],
+                    "prerequisite": "This character has (4 - X) or more :intrigue:. X is the current value of the Extra Gauge.",
+                    "description": "You may kill the Protagonists."
+                }
+            ]
+        },
+        {
+            "id": "agitatorUM",
+            "name": "Agitator (Unvoiced Malice)",
+            "max": 1,
+            "abilities": [
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Card resolve"
+                    ],
+                    "description": "You may ignore one \"Paranoia +1\", \"Paranoia -1\" or \"Forbid Paranoia\" set on a character in the same area as this character or on the board this character is on."
+                },
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "On character death"
+                    ],
+                    "prerequisite": "This character dies.",
+                    "description": "Increase the Extra Gauge by 1."
+                },
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "After Goodwill Ability used"
+                    ],
+                    "prerequisite": "This character has a once-per-loop Goodwill ability and it was used.",
+                    "description": "After it resolves, reveal this character's role. Then the Leader may increase or decrease the Extra Gauge by 1."
+                }
+            ]
+        },
+        {
+            "id": "troublemakerUM",
+            "name": "Troublemaker (Unvoiced Malice)",
+            "max": 1,
+            "abilities": [
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Card resolve"
+                    ],
+                    "description": "Forbid Goodwill set on this character is nullified."
+                },
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Card resolve"
+                    ],
+                    "prerequisite": "The Extra Gauge is 0.",
+                    "description": "Ignore one \"Goodwill +1\" set on another character in the same area as this character (\"Goodwill +2\" cannot be ignored)."
+                }
+            ]
+        },
+        {
+            "id": "paranoiacUM",
+            "name": "Paranoiac (Unvoiced Malice)",
+            "goodwillRefusel": "Mandatory",
+            "abilities": [
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Mastermind Ability"
+                    ],
+                    "description": "You may place 1 :intrigue: or 1 :paranoia: on this character."
+                }
+            ]
+        },
+        {
+            "id": "sniper",
+            "name": "Sniper",
+            "abilities": [
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Card resolve"
+                    ],
+                    "description": "Ignore Mastermind Action Cards with \"Movement\" in their name that are set on this character."
+                },
+                {
+                    "type": "Mandatory",
+                    "timing": [
+                        "Day End",
+                        "Last Day"
+                    ],
+                    "description": "Choose one character on a board adjacent to this character's board. That character dies."
+                }
+            ]
+        },
+        {
+            "id": "piedPiperUM",
+            "name": "Pied Piper (Unvoiced Malice)",
+            "tags": [
+                "immortal"
+            ],
+            "abilities": [
+                {
+                    "type": "Optional",
+                    "timing": [
+                        "Mastermind Ability"
+                    ],
+                    "prerequisite": "This character has 2 or more :intrigue:.",
+                    "description": "Place 1 :intrigue: on one character in the same area as this character."
+                }
+            ]
+        }
+    ]
+}
